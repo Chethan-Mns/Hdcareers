@@ -437,13 +437,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/kgisl-international-bpo-voice-associate.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46234444522",
       "at": "2026-11-29T06:39:26.749304+00:00",
       "telegramMessageId": 763,
       "telegramDeliveredAt": "2026-11-29T06:36:41.169427+00:00",
       "telegramDateIst": "2026-11-29",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspgL4ZVO08dFyQ-1zUBq53kiM_y2g-AmM",
+      "acceptedAt": "2026-11-29T06:39:34.046599+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
