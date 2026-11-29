@@ -5,164 +5,6 @@
   "status": "reviewing",
   "priority": [
     {
-      "id": "amazon-10453457",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "Fresher; 2025 or 2026 graduate",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Amazon requisition 10453457 is open with Apply now and lists 2025/2026 graduate eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-        "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Fresher; 2025 or 2026 graduate",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "Entry-level software engineering role designing, implementing and testing scalable services and customer-facing technology with Amazon engineering teams.",
-        "elig": "Bachelor's degree in computer science, computer engineering or a related field, graduating in 2025 or 2026; programming foundation required.",
-        "resp": [
-          "Design and implement software components and services.",
-          "Write maintainable code and tests and troubleshoot defects.",
-          "Collaborate with engineers on scalable customer solutions."
-        ],
-        "skills": [
-          "Java",
-          "C++",
-          "Python",
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design"
-        ],
-        "workMode": "On-site",
-        "jobId": "10453457",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Amazon requisition 10453457 is open with Apply now and lists 2025/2026 graduate eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "superapp-8829824002",
-      "company": "SuperApp",
-      "role": "Software Engineer, Full-Stack (Early Careers)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/superapp/jobs/8829824002",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "Early career; graduation after May 2024 preferred",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Greenhouse requisition 8829824002 has an active application form and early-career graduation criteria.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "SuperApp",
-        "role": "Software Engineer, Full-Stack (Early Careers)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/superapp/jobs/8829824002",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Early career; graduation after May 2024 preferred",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "SuperApp Greenhouse",
-        "desc": "Early-career full-stack engineering role building product features across backend services, web interfaces and AI-assisted workflows.",
-        "elig": "Recent graduate in computer science, computer engineering, applied mathematics, HCI or a related field; one to two years is preferred, not required.",
-        "resp": [
-          "Build and ship full-stack product features.",
-          "Develop REST services and responsive user interfaces.",
-          "Test, debug and improve product workflows with the engineering team."
-        ],
-        "skills": [
-          "Python",
-          "Go",
-          "React",
-          "REST APIs",
-          "JavaScript",
-          "AI workflows"
-        ],
-        "workMode": "On-site",
-        "jobId": "8829824002",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Greenhouse requisition 8829824002 has an active application form and early-career graduation criteria."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "konecranes-744000143236689",
-      "company": "Konecranes",
-      "role": "Graduate Engineer Trainee, Order Management",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/Konecranes/744000143236689",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "0–1 years; freshers eligible",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 744000143236689 remains active and explicitly permits freshers with 0–1 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Konecranes",
-        "role": "Graduate Engineer Trainee, Order Management",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/Konecranes/744000143236689",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–1 years; freshers eligible",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Konecranes SmartRecruiters",
-        "desc": "Full-time graduate engineering trainee role supporting order management, production planning and ERP-based material and manufacturing coordination.",
-        "elig": "BE or BTech in mechanical or electrical engineering; freshers and candidates with up to one year of experience may apply.",
-        "resp": [
-          "Support order processing and production planning activities.",
-          "Maintain material and order data in ERP systems.",
-          "Coordinate with manufacturing and supply-chain stakeholders."
-        ],
-        "skills": [
-          "MRP",
-          "ERP",
-          "Production planning",
-          "Order management",
-          "Engineering drawings"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000143236689",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 744000143236689 remains active and explicitly permits freshers with 0–1 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
       "id": "commvault-5455201008",
       "company": "Commvault",
       "role": "Engineer-Dev (Indexing C++/SQL)",
@@ -211,9 +53,9 @@
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Commvault Greenhouse requisition 5455201008 is active and states that fresh graduates with 0–2 years are welcome."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "expert-global-743999854179216",
@@ -264,8 +106,8 @@
         "officialEvidence": "Exact SmartRecruiters requisition 743999854179216 is active and lists zero to one year eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "endeavor-743999656865360",
@@ -317,8 +159,8 @@
         "officialEvidence": "Exact SmartRecruiters requisition 743999656865360 is active and identifies the position as a fresher Android opening."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "ey-1764822",
@@ -368,114 +210,9 @@
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact EY requisition published 27 November identifies BCom/MCom freshers for the Ahmedabad analyst role and provides the official application route."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "playto-744000164124850",
-      "company": "Playto Labs",
-      "role": "Business Development Representative (Fresher)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000164124850-business-development-representative-fresher-",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "No prior experience required; 2024–2026 graduates",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 744000164124850 is active and explicitly welcomes 2024–2026 graduates with no prior experience.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Playto Labs",
-        "role": "Business Development Representative (Fresher)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000164124850-business-development-representative-fresher-",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "No prior experience required; 2024–2026 graduates",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Playto Labs SmartRecruiters",
-        "desc": "Fresher business development role qualifying leads, maintaining CRM records and supporting product demonstrations for international markets.",
-        "elig": "Bachelor's degree in business, marketing, commerce or a related field; graduates from 2024 through 2026 with no prior experience may apply.",
-        "resp": [
-          "Research and qualify prospective customers.",
-          "Maintain accurate lead and activity records in the CRM.",
-          "Support outreach, follow-ups and product demonstrations."
-        ],
-        "skills": [
-          "Business development",
-          "Lead qualification",
-          "CRM",
-          "Communication",
-          "Sales research"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000164124850",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 744000164124850 is active and explicitly welcomes 2024–2026 graduates with no prior experience."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "hackerrank-8229735",
-      "company": "HackerRank",
-      "role": "Software Development Engineer Intern",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-      "cat": "internship",
-      "slotType": "intern",
-      "expYears": "Student internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Greenhouse requisition 8229735 has an active submit application and specifies a six-month Bengaluru internship beginning January 2027.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "HackerRank",
-        "role": "Software Development Engineer Intern",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "Student internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "HackerRank Greenhouse",
-        "desc": "Six-month software engineering internship contributing production code, tests and product improvements with HackerRank development teams.",
-        "elig": "Current student or recent graduate in computer science or a related technical discipline able to complete the full-time January–June 2027 internship.",
-        "resp": [
-          "Implement and test software features with engineering mentors.",
-          "Investigate defects and improve code quality.",
-          "Participate in design reviews and team development practices."
-        ],
-        "skills": [
-          "Programming",
-          "Data structures",
-          "Algorithms",
-          "Web development",
-          "Testing",
-          "Git"
-        ],
-        "workMode": "On-site",
-        "jobId": "8229735",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Greenhouse requisition 8229735 has an active submit application and specifies a six-month Bengaluru internship beginning January 2027."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "honeywell-160484",
@@ -526,65 +263,12 @@
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Official Honeywell job inventory contains exact requisition 160484 for a Bengaluru software engineering bachelor's internship."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Public posting inventory contains the exact published job on the official employer or ATS route",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     }
   ],
   "backup": [
-    {
-      "id": "veeva-a89d4ff8",
-      "company": "Veeva Systems",
-      "role": "NetSuite Developer",
-      "loc": "Hyderabad, Telangana, India (Remote)",
-      "apply": "https://jobs.lever.co/veeva/a89d4ff8-b50b-4e56-9b74-0823d2751c66/apply",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "0–1 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Veeva Lever application form is active and provides a zero-to-one-year experience option for the Hyderabad role.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Veeva Systems",
-        "role": "NetSuite Developer",
-        "loc": "Hyderabad, Telangana, India (Remote)",
-        "apply": "https://jobs.lever.co/veeva/a89d4ff8-b50b-4e56-9b74-0823d2751c66/apply",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–1 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Veeva Lever",
-        "desc": "Entry-level NetSuite development role building and supporting business applications, integrations and automation for enterprise operations.",
-        "elig": "Recent graduate with zero to one year of experience and programming, database or enterprise application fundamentals; able to work from India.",
-        "resp": [
-          "Develop and maintain NetSuite customizations and integrations.",
-          "Test changes and troubleshoot application issues.",
-          "Collaborate with business and engineering stakeholders."
-        ],
-        "skills": [
-          "NetSuite",
-          "JavaScript",
-          "SuiteScript",
-          "SQL",
-          "APIs",
-          "Enterprise applications"
-        ],
-        "workMode": "Remote",
-        "jobId": "a89d4ff8-b50b-4e56-9b74-0823d2751c66",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Veeva Lever application form is active and provides a zero-to-one-year experience option for the Hyderabad role."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
     {
       "id": "ramboll-744000163852185",
       "company": "Ramboll",
@@ -634,60 +318,8 @@
         "officialEvidence": "Exact SmartRecruiters requisition 744000163852185 is active for a graduate structural detailing engineer with zero-to-one-year eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "ejobs-71309406",
-      "company": "EJOBS HR Solutions",
-      "role": "Software Engineer Web Application Fresher",
-      "loc": "Thiruvananthapuram, Kerala, India",
-      "apply": "https://jobs.smartrecruiters.com/EJOBS/71309406-software-engineer-web-application-fresher",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "Fresher",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 71309406 is active, role-bound and explicitly states fresher eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "EJOBS HR Solutions",
-        "role": "Software Engineer Web Application Fresher",
-        "loc": "Thiruvananthapuram, Kerala, India",
-        "apply": "https://jobs.smartrecruiters.com/EJOBS/71309406-software-engineer-web-application-fresher",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Fresher",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EJOBS SmartRecruiters",
-        "desc": "Fresher web application engineering role developing and maintaining ASP.NET and C# solutions for an EJOBS client.",
-        "elig": "BTech or MCA graduate with foundational ASP.NET, C#, HTML and SQL Server knowledge; position explicitly accepts freshers.",
-        "resp": [
-          "Develop and maintain web application features.",
-          "Write and troubleshoot C# and SQL code.",
-          "Collaborate with the project team to deliver tested changes."
-        ],
-        "skills": [
-          "ASP.NET",
-          "C#",
-          "HTML",
-          "SQL Server",
-          "Web applications"
-        ],
-        "workMode": "On-site",
-        "jobId": "71309406",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 71309406 is active, role-bound and explicitly states fresher eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "applied-a837cbd6",
@@ -738,9 +370,9 @@
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Official Applied Intuition Ashby inventory contains the exact new-graduate requisition and includes Bengaluru as an eligible location."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Public posting inventory contains the exact published job on the official employer or ATS route",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "kgtiger-91682637",
@@ -791,8 +423,8 @@
         "officialEvidence": "Exact SmartRecruiters requisition 91682637 is active and explicitly invites fresh graduates for the KGiSL international voice process."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "ienergizer-743999741107823",
@@ -843,8 +475,8 @@
         "officialEvidence": "Exact SmartRecruiters requisition 743999741107823 is active and states that undergraduates, graduates and freshers may apply."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     },
     {
       "id": "qad-744000161284809",
@@ -898,131 +530,103 @@
         "officialEvidence": "Exact SmartRecruiters requisition 744000161284809 is active and identifies an apprentice engineer opportunity for fresh IT graduates."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
-    },
-    {
-      "id": "merkle-20675d00",
-      "company": "Merkle Science",
-      "role": "Software Engineer Intern (Frontend)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
-      "cat": "internship",
-      "slotType": "intern",
-      "expYears": "One-year student internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Merkle Science Lever requisition is active for a one-year Bengaluru frontend internship for students graduating in 2027.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Merkle Science",
-        "role": "Software Engineer Intern (Frontend)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "One-year student internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Merkle Science Lever",
-        "desc": "Frontend software engineering internship building responsive product interfaces and integrating web applications with backend APIs.",
-        "elig": "BTech, BE or dual-degree computer science or IT student graduating in 2027 from an eligible institute and able to complete a one-year internship.",
-        "resp": [
-          "Build and improve React-based user interfaces.",
-          "Integrate frontend components with REST APIs.",
-          "Write tests, review code and collaborate with product designers."
-        ],
-        "skills": [
-          "React",
-          "JavaScript",
-          "HTML",
-          "CSS",
-          "REST APIs",
-          "Git"
-        ],
-        "workMode": "Hybrid",
-        "jobId": "20675d00-156c-4f3f-a9bf-4cacee176bc2",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Merkle Science Lever requisition is active for a one-year Bengaluru frontend internship for students graduating in 2027."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-11-29T03:32:02Z"
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
     }
   ],
   "previousBatchReference": "2026-11-28-0900-ist",
   "discoverySummary": "29 Nov automatic daily discovery. Eighteen new exact official-source candidates were retained after URL, requisition, employer-alias, current batch, published and messaging-history screening. Priority meets 6/2/2. Backup is 4/2/2 and leaves two technical slots empty because remaining routes were blocked, senior/experienced, stale-event, or source-inconclusive. Deloitte produced no new verified fresher-eligible requisition.",
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 5,
       "counts": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2,
+        "fresherIT": 3,
+        "nonIT": 1,
+        "training": 1,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0
+        "fresherIT": 3,
+        "nonIT": 1,
+        "training": 1
       }
     },
     "backup": {
-      "size": 8,
+      "size": 5,
       "counts": {
-        "fresherIT": 4,
+        "fresherIT": 2,
         "nonIT": 2,
-        "training": 2,
+        "training": 1,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 2,
+        "fresherIT": 4,
         "nonIT": 0,
-        "training": 0
+        "training": 1
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
-    "remaining": 2,
-    "watchlistCoverage": {
-      "visited": 17,
-      "notVisited": 70,
-      "blocked": 0
-    },
-    "fallbackEmployerCoverage": {
-      "visited": 15,
-      "blocked": 2
-    },
-    "uniqueExactLiveJobIds": 18,
+    "remaining": 10,
     "duplicateExclusions": [
       "Accenture AIOC-S01674390",
       "Cognizant 00071060591",
       "GE Vernova R5054938",
-      "Cloudepok platform-operations-engineer-i"
+      "Cloudepok platform-operations-engineer-i",
+      {
+        "id": "amazon-10453457",
+        "company": "Amazon",
+        "reason": "already_published",
+        "officialUrl": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition"
+      },
+      {
+        "id": "superapp-8829824002",
+        "company": "SuperApp",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/superapp/jobs/8829824002"
+      },
+      {
+        "id": "konecranes-744000143236689",
+        "company": "Konecranes",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://jobs.smartrecruiters.com/Konecranes/744000143236689"
+      },
+      {
+        "id": "playto-744000164124850",
+        "company": "Playto Labs",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/PlaytoLabs/744000164124850-business-development-representative-fresher-"
+      },
+      {
+        "id": "hackerrank-8229735",
+        "company": "HackerRank",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735"
+      },
+      {
+        "id": "veeva-a89d4ff8",
+        "company": "Veeva Systems",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/veeva/a89d4ff8-b50b-4e56-9b74-0823d2751c66/apply"
+      },
+      {
+        "id": "ejobs-71309406",
+        "company": "EJOBS HR Solutions",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/EJOBS/71309406-software-engineer-web-application-fresher"
+      },
+      {
+        "id": "merkle-20675d00",
+        "company": "Merkle Science",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2"
+      }
     ],
-    "held": [
-      "Deloitte 61058244 title/location conflict",
-      "Google 108281679147082438 exact role not reconfirmed",
-      "Paytm route blocked/inconclusive",
-      "Hevo Data 6cbbe304-e065-4711-bf3e-756795d2bc2a direct route blocked",
-      "Bosch 744000160162110 interview dates passed",
-      "Capgemini 572502 requires more than one year",
-      "Oracle 351677 senior role"
-    ],
-    "expired": [
-      "GE HealthCare R4048338",
-      "GE HealthCare R4047718"
-    ],
-    "excludedCount": 13,
+    "excludedCount": 12,
     "needsFreshDiscovery": true,
-    "note": "Incomplete Backup is reported rather than padded; independent source and editorial preflight remains mandatory."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   },
   "quotaAudit": {
     "requiredPerList": {
