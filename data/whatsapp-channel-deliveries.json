@@ -401,13 +401,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/expert-global-solutions-get-embedded-c-developer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46221259803",
       "at": "2026-11-29T03:38:20.335892+00:00",
       "telegramMessageId": 760,
       "telegramDeliveredAt": "2026-11-29T03:36:01.490912+00:00",
       "telegramDateIst": "2026-11-29",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoStAvEGtUMcGo-16QBq53kiM_y2g-AmA",
+      "acceptedAt": "2026-11-29T03:38:27.655560+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
