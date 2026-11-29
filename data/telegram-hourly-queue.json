@@ -2406,9 +2406,11 @@
     {
       "page": "jobs/qad-apprentice-engineer.html",
       "batchId": "admin-46221002617",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-11-29T03:34:58.035615+00:00",
-      "dueAt": "2026-11-29T08:36:54.186379+00:00"
+      "dueAt": "2026-11-29T08:36:54.186379+00:00",
+      "claimId": "46243446085",
+      "claimedAt": "2026-11-29T08:37:03.494355+00:00"
     }
   ]
 }
