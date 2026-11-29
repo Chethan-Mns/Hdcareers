@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "28 November 2026",
-  "active": 257,
-  "employers": 165,
-  "freshers": 239,
+  "verifiedThrough": "29 November 2026",
+  "active": 262,
+  "employers": 169,
+  "freshers": 244,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 86
+      "count": 87
     },
     {
       "label": "Hyderabad",
@@ -15,15 +15,15 @@
     },
     {
       "label": "Mumbai",
-      "count": 17
+      "count": 18
+    },
+    {
+      "label": "Indore",
+      "count": 11
     },
     {
       "label": "Pune",
       "count": 11
-    },
-    {
-      "label": "Indore",
-      "count": 10
     },
     {
       "label": "Gurugram",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 86
+      "count": 87
     },
     {
       "city": "Hyderabad",
@@ -55,19 +55,19 @@
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 17
+      "count": 18
+    },
+    {
+      "city": "Indore",
+      "lat": 22.7196,
+      "lng": 75.8577,
+      "count": 11
     },
     {
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
       "count": 11
-    },
-    {
-      "city": "Indore",
-      "lat": 22.7196,
-      "lng": 75.8577,
-      "count": 10
     },
     {
       "city": "Gurugram",
@@ -163,14 +163,14 @@
       "logo": "assets/company-icons/hcltech-4735861.png"
     },
     {
+      "name": "Endeavor IT Solution",
+      "count": 6,
+      "logo": "assets/company-owner/endeavor-it-solution.png"
+    },
+    {
       "name": "Cognizant",
       "count": 5,
       "logo": "assets/company-icons/cognizant-8d169ac.png"
-    },
-    {
-      "name": "Endeavor IT Solution",
-      "count": 5,
-      "logo": "assets/company-owner/endeavor-it-solution.png"
     },
     {
       "name": "Google",
@@ -201,43 +201,43 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 51
+      "count": 52
     },
     {
       "label": "SQL",
-      "count": 37
+      "count": 38
     },
     {
       "label": "Java",
-      "count": 33
+      "count": 35
     },
     {
       "label": "Communication",
-      "count": 27
+      "count": 28
     },
     {
       "label": "REST APIs",
-      "count": 23
+      "count": 24
+    },
+    {
+      "label": "JavaScript",
+      "count": 20
+    },
+    {
+      "label": "Problem solving",
+      "count": 19
     },
     {
       "label": "Git",
       "count": 19
     },
     {
-      "label": "JavaScript",
-      "count": 19
-    },
-    {
-      "label": "Problem solving",
-      "count": 18
-    },
-    {
       "label": "Linux",
-      "count": 16
+      "count": 17
     },
     {
       "label": "Documentation",
-      "count": 14
+      "count": 15
     },
     {
       "label": "C++",
@@ -248,34 +248,34 @@
       "count": 12
     },
     {
-      "label": "Attention to detail",
+      "label": "AWS",
       "count": 11
     },
     {
-      "label": "Algorithms",
+      "label": "Attention to detail",
       "count": 11
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 130
+      "count": 132
     },
     {
       "label": "nonit",
-      "count": 65
+      "count": 67
     },
     {
       "label": "internship",
       "count": 50
     },
     {
-      "label": "experienced",
+      "label": "apprenticeship",
       "count": 5
     },
     {
-      "label": "apprenticeship",
-      "count": 4
+      "label": "experienced",
+      "count": 5
     },
     {
       "label": "campus",
@@ -453,11 +453,15 @@
     },
     {
       "date": "2026-11-24",
-      "count": 10
+      "count": 9
     },
     {
       "date": "2026-11-28",
       "count": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 6
     }
   ]
 }
