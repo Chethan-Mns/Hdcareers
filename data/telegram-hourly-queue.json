@@ -2386,25 +2386,26 @@
     {
       "page": "jobs/kgisl-international-bpo-voice-associate.html",
       "batchId": "admin-46221002617",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-11-29T03:34:58.035615+00:00",
-      "dueAt": "2026-11-29T06:36:26.758103+00:00",
       "claimId": "46234240431",
-      "claimedAt": "2026-11-29T06:36:38.227013+00:00"
+      "claimedAt": "2026-11-29T06:36:38.227013+00:00",
+      "messageId": 763,
+      "deliveredAt": "2026-11-29T06:36:41.169427+00:00"
     },
     {
       "page": "jobs/ienergizer-customer-support-executive.html",
       "batchId": "admin-46221002617",
       "status": "pending",
       "queuedAt": "2026-11-29T03:34:58.035615+00:00",
-      "dueAt": "2026-11-29T07:36:26.758103+00:00"
+      "dueAt": "2026-11-29T07:36:41.169427+00:00"
     },
     {
       "page": "jobs/qad-apprentice-engineer.html",
       "batchId": "admin-46221002617",
       "status": "pending",
       "queuedAt": "2026-11-29T03:34:58.035615+00:00",
-      "dueAt": "2026-11-29T08:36:26.758103+00:00"
+      "dueAt": "2026-11-29T08:36:41.169427+00:00"
     }
   ]
 }
