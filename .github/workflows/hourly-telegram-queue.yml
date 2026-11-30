@@ -25,6 +25,7 @@ jobs:
   send-one:
     concurrency:
       group: main-job-data-publish
+      queue: max
       cancel-in-progress: false
     runs-on: ubuntu-latest
     outputs:
@@ -69,6 +70,14 @@ jobs:
             git commit -m "Record hourly Telegram delivery result"
             git push origin HEAD:main
           fi
+      - name: Mirror confirmed Telegram post directly to WhatsApp under the same publishing lock
+        if: success() && steps.claim.outputs.claimed == 'true'
+        continue-on-error: true
+        env:
+          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
+          WHAPI_CHANNEL_ID: ${{ secrets.WHAPI_CHANNEL_ID }}
+          WAHA_CHANNEL_ENABLED: ${{ vars.WAHA_CHANNEL_ENABLED }}
+        run: bash scripts/mirror_whapi_after_telegram.sh
       - name: Wake Whapi Channel mirror after confirmed hourly Telegram send
         if: success() && steps.claim.outputs.claimed == 'true'
         env:
@@ -77,7 +86,7 @@ jobs:
         run: |
           # Whapi mirror checks owner-approved config and Telegram receipt before sending.
           gh workflow run whapi-channel-mirror.yml --ref main ||
-            echo "::warning::WhatsApp wake not dispatched; 15-minute fallback remains active."
+            echo "::warning::WhatsApp wake not dispatched; five-minute fallback remains active."
       - name: Notify Android about confirmed Telegram job delivery
         if: success() && steps.claim.outputs.claimed == 'true'
         env:
@@ -102,15 +111,16 @@ jobs:
           path: |
             data/telegram-hourly-queue.json
             data/telegram-deliveries.json
+            data/whatsapp-channel-deliveries.json
           if-no-files-found: ignore
           retention-days: 30
 
   wake-next:
     needs: send-one
-    if: ${{ needs.send-one.result == 'success' && (needs.send-one.outputs.claimed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.relay)) }}
+    if: ${{ needs.send-one.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
-    # Newer confirmed deliveries cancel obsolete sleepers, not active publishers.
+    # A successful scheduled no-op can also rearm a lost timer; no lock while sleeping.
     concurrency:
       group: telegram-due-wakeup
       cancel-in-progress: true

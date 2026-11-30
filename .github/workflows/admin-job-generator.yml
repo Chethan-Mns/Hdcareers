@@ -20,6 +20,7 @@ permissions:
 
 concurrency:
   group: main-job-data-publish
+  queue: max
   cancel-in-progress: false
 
 jobs:
@@ -200,6 +201,14 @@ jobs:
           done
           echo "::error::Could not persist Telegram receipts; download workflow evidence before retry."
           exit 1
+      - name: Mirror confirmed Telegram post directly to WhatsApp under the same publishing lock
+        if: success()
+        continue-on-error: true
+        env:
+          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
+          WHAPI_CHANNEL_ID: ${{ secrets.WHAPI_CHANNEL_ID }}
+          WAHA_CHANNEL_ENABLED: ${{ vars.WAHA_CHANNEL_ENABLED }}
+        run: bash scripts/mirror_whapi_after_telegram.sh
       - name: Wake WhatsApp Channel mirror after saving Telegram delivery receipts
         if: success()
         env:
@@ -269,6 +278,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: admin-telegram-delivery-evidence
-          path: data/telegram-deliveries.json
+          path: |
+            data/telegram-deliveries.json
+            data/telegram-hourly-queue.json
+            data/whatsapp-channel-deliveries.json
           if-no-files-found: ignore
           retention-days: 30

@@ -1,0 +1,36 @@
+name: HD Careers delivery cancellation recovery
+on:
+  workflow_run:
+    workflows:
+      - Admin Direct Publish
+      - Hourly Telegram Job Announcements
+      - HD Careers WhatsApp Channel Mirror (Whapi.Cloud)
+    types: [completed]
+permissions:
+  contents: read
+  actions: write
+jobs:
+  recover-cancelled:
+    if: github.event.workflow_run.conclusion == 'cancelled' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Inspect durable pending jobs without making a delivery claim
+        id: tg
+        run: python3 scripts/hourly_telegram.py wake
+      - name: Inspect WhatsApp receipt backlog without making a delivery claim
+        id: wa
+        run: python3 scripts/whapi_channel_relay.py wake
+      - name: Rearm Telegram if pending verified jobs remain
+        if: steps.tg.outputs.armed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run hourly-telegram-queue.yml --ref main --field relay=true
+      - name: Rearm WhatsApp if a confirmed Telegram receipt remains
+        if: steps.wa.outputs.armed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run whapi-channel-mirror.yml --ref main

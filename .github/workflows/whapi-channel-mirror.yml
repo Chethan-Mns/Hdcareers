@@ -7,7 +7,7 @@ on:
       - data/whapi-channel-config.json
   schedule:
     # Mirror Telegram-confirmed deliveries. GitHub cron may be delayed.
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       verify_only:
@@ -19,12 +19,12 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: main-job-data-publish
-  cancel-in-progress: false
-
 jobs:
   mirror:
+    concurrency:
+      group: main-job-data-publish
+      queue: max
+      cancel-in-progress: false
     # Posting is gated by the owner configuration below.
     outputs:
       enabled: ${{ steps.configured.outputs.enabled }}

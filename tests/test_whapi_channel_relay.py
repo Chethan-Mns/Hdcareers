@@ -69,6 +69,40 @@ class WhapiChannelRelayTests(unittest.TestCase):
         self.assertIsNone(m.claim_limited(doc,tg,jobs,(start+timedelta(minutes=90)).isoformat(),"early3"))
         self.assertEqual(m.claim_limited(doc,tg,jobs,(start+timedelta(minutes=122)).isoformat(),"third"),pages[2])
 
+    def test_paired_hourly_receipt_does_not_inherit_whatsapp_delay(self):
+        first = datetime(2026, 11, 30, 3, 37, tzinfo=timezone.utc)
+        next_tg = first + timedelta(hours=1)
+        previous_wa = first + timedelta(minutes=4)
+        page = "jobs/paired-next.html"
+        doc = {"version":1,"activationAt":(first-timedelta(days=1)).isoformat(),
+               "items":{"jobs/paired-first.html":{"status":"provider_accepted",
+                        "telegramDeliveredAt":first.isoformat(),"acceptedAt":previous_wa.isoformat(),
+                        "channelId":m.APPROVED_CHANNEL}}}
+        tg = {"next":{"page":page,"channel":"@HD_Careers","status":"delivered",
+                      "messageId":200,"deliveredAt":next_tg.isoformat()}}
+        jobs = {page:{"page":page,"status":"active"}}
+        self.assertEqual(m.next_wake_seconds(doc,tg,jobs,next_tg.isoformat()),0)
+        self.assertEqual(m.claim_limited(doc,tg,jobs,next_tg.isoformat(),"paired"),page)
+
+    def test_paired_recovery_floor_and_uncertain_claim(self):
+        first = datetime(2026, 11, 30, 3, 37, tzinfo=timezone.utc)
+        next_tg = first + timedelta(hours=1)
+        page = "jobs/paired-next.html"
+        doc = {"version":1,"activationAt":(first-timedelta(days=1)).isoformat(),
+               "items":{"jobs/paired-first.html":{"status":"provider_accepted",
+                        "telegramDeliveredAt":first.isoformat(),"acceptedAt":next_tg.isoformat(),
+                        "channelId":m.APPROVED_CHANNEL}}}
+        tg = {"next":{"page":page,"channel":"@HD_Careers","status":"delivered",
+                      "messageId":200,"deliveredAt":next_tg.isoformat()}}
+        jobs = {page:{"page":page,"status":"active"}}
+        self.assertEqual(m.next_wake_seconds(doc,tg,jobs,next_tg.isoformat()),120)
+        self.assertIsNone(m.claim_limited(doc,tg,jobs,next_tg.isoformat(),"early"))
+        doc["items"]["jobs/paired-first.html"]["status"]="uncertain"
+        self.assertEqual(m.next_wake_seconds(doc,tg,jobs,next_tg.isoformat()),3600)
+        doc["items"]["jobs/paired-first.html"]["status"]="provider_accepted"
+        due = next_tg + timedelta(minutes=2)
+        self.assertEqual(m.claim_limited(doc,tg,jobs,due.isoformat(),"recovered"),page)
+
     def test_old_todays_backlog_not_mirrored_tomorrow(self):
         today=datetime(2026,11,24,3,40,tzinfo=timezone.utc)
         yesterday=today-timedelta(days=1)

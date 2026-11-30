@@ -95,11 +95,14 @@ def telegram_ist_day(iso_time):
     return stamp.astimezone(IST).date().isoformat() if stamp else None
 
 
-def next_channel_due(doc):
-    """Receipt-based channel cooldown; independent of the Telegram queue.
+def next_channel_due(doc, tg=None, jobs=None, now=None):
+    """Use Telegram's confirmed hourly cadence for paired channel delivery.
 
-    An ambiguous Whapi send consumes its slot, preventing an accidental burst
-    if the provider accepted the post but its response was lost.
+    Keep the one-hour receipt cooldown for bursts, legacy receipts without
+    timestamps, and uncertain provider outcomes. When the next confirmed
+    Telegram receipt itself is at least one hour newer than the previous
+    WhatsApp post's Telegram receipt, do not carry WhatsApp latency forward.
+    A two-minute recovery floor prevents an instant catch-up burst.
     """
     accepted = []
     for item in doc.get("items", {}).values():
@@ -109,9 +112,34 @@ def next_channel_due(doc):
             continue
         time = shared.parse(item.get("acceptedAt") or item.get("failedAt") or item.get("at"))
         if time:
-            accepted.append(time)
-    return max(accepted) + timedelta(hours=1) if accepted else None
-
+            accepted.append((time, item))
+    if not accepted:
+        return None
+    last, prior = max(accepted, key=lambda x: x[0])
+    fallback = last + timedelta(hours=1)
+    prior_tg = shared.parse(prior.get("telegramDeliveredAt"))
+    if (prior.get("status") != "provider_accepted" or prior_tg is None
+            or tg is None or jobs is None or now is None):
+        return fallback
+    activation = shared.parse(doc.get("activationAt"))
+    if activation is None:
+        return fallback
+    today = now.astimezone(IST).date().isoformat()
+    pending = []
+    for row in tg.values():
+        if not isinstance(row, dict) or row.get("status") != "delivered" \
+                or row.get("channel") != "@HD_Careers" or not row.get("messageId"):
+            continue
+        page = str(row.get("page") or "")
+        stamp = shared.parse(row.get("deliveredAt"))
+        if (not stamp or stamp <= activation or telegram_ist_day(row.get("deliveredAt")) != today
+                or page in doc.get("items", {}) or not shared.PAGE_RE.fullmatch(page)):
+            continue
+        if jobs.get(page, {}).get("status") == "active":
+            pending.append(stamp)
+    if pending and min(pending) >= prior_tg + timedelta(hours=1):
+        return max(last + timedelta(minutes=2), min(pending))
+    return fallback
 
 def claim_limited(doc, tg, jobs, at, run):
     """Mirror one live job per hour, only on its Telegram receipt's IST date.
@@ -126,7 +154,7 @@ def claim_limited(doc, tg, jobs, at, run):
            for x in doc.get("items", {}).values()):
         print("WhatsApp previous claim still in-flight; no additional send")
         return None
-    due = next_channel_due(doc)
+    due = next_channel_due(doc, tg, jobs, now)
     if due and now < due:
         print("WhatsApp hourly slot not due until", due.isoformat())
         return None
@@ -199,7 +227,7 @@ def next_wake_seconds(doc, tg, jobs, at):
             break
     if not pending:
         return None
-    due=next_channel_due(doc)
+    due=next_channel_due(doc, tg, jobs, now)
     return max(0,int((due-now).total_seconds()+0.9999)) if due else 0
 
 
