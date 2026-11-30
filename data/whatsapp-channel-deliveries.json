@@ -497,13 +497,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/paytm-payments-services-talent-acquisition-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46456568997",
       "at": "2026-11-30T15:59:26.445844+00:00",
       "telegramMessageId": 768,
       "telegramDeliveredAt": "2026-11-30T15:59:02.621000+00:00",
       "telegramDateIst": "2026-11-30",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Pspe83dztHlr5xc-1ywBq53kiM_y2g-Amg",
+      "acceptedAt": "2026-11-30T15:59:34.337320+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
