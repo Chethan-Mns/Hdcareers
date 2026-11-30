@@ -1,292 +1,408 @@
 {
-  "batchId": "2026-11-29-0900-ist",
-  "generatedAt": "2026-11-29T03:32:02Z",
-  "updatedAt": "2026-11-29T03:32:02Z",
+  "batchId": "2026-11-30-0900-ist",
+  "generatedAt": "2026-11-30T03:35:19.780Z",
+  "updatedAt": "2026-11-30T03:35:19.780Z",
   "status": "reviewing",
+  "discoveryReport": {
+    "policy": "verified-auto-publish; downstream selector only",
+    "watchlistCoverage": {
+      "visited": 7,
+      "notVisited": 80,
+      "blocked": 0,
+      "visitedEmployers": [
+        "Deloitte",
+        "KPMG",
+        "EY",
+        "PwC",
+        "Accenture",
+        "Cognizant",
+        "Capgemini"
+      ]
+    },
+    "fallbackEmployersVisited": 13,
+    "distinctEmployersStaged": 8,
+    "stagedCandidates": 8,
+    "exclusions": {
+      "duplicates": 0,
+      "expired": 1,
+      "heldOrSourceUnconfirmed": 6
+    },
+    "deloitte": "Deloitte: no new verified fresher-eligible role",
+    "categoryCounts": {
+      "priority": {
+        "technical": 2,
+        "nonit": 2,
+        "internshipOrApprenticeship": 2
+      },
+      "backup": {
+        "technical": 1,
+        "nonit": 1,
+        "internshipOrApprenticeship": 0
+      }
+    },
+    "categoryShortfalls": {
+      "priority": {
+        "technical": 4,
+        "nonit": 0,
+        "internshipOrApprenticeship": 0
+      },
+      "backup": {
+        "technical": 5,
+        "nonit": 1,
+        "internshipOrApprenticeship": 2
+      }
+    },
+    "notes": [
+      "The retired 20 October sample was not reused.",
+      "All eight requisition IDs returned no matches in current default-branch repository code search before staging.",
+      "Blocked Lever pages remain pending independent source-availability preflight and cannot publish unless the workflow records recent source-active evidence."
+    ]
+  },
   "priority": [
     {
-      "id": "commvault-5455201008",
-      "company": "Commvault",
-      "role": "Engineer-Dev (Indexing C++/SQL)",
-      "loc": "Bengaluru or Hyderabad, India",
-      "apply": "https://job-boards.greenhouse.io/commvault/jobs/5455201008",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "0–2 years; fresh graduates welcome",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Commvault Greenhouse requisition 5455201008 is active and states that fresh graduates with 0–2 years are welcome.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Commvault",
-        "role": "Engineer-Dev (Indexing C++/SQL)",
-        "loc": "Bengaluru or Hyderabad, India",
-        "apply": "https://job-boards.greenhouse.io/commvault/jobs/5455201008",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years; fresh graduates welcome",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Commvault Greenhouse",
-        "desc": "Entry-level development role contributing to indexing and data-platform components through C++ and SQL implementation, testing and debugging.",
-        "elig": "Recent graduate in computer science or a related engineering discipline with zero to two years of experience and strong programming fundamentals.",
-        "resp": [
-          "Develop and maintain indexing and data-management components.",
-          "Write tests, diagnose defects and improve reliability.",
-          "Collaborate on design and code reviews with senior engineers."
-        ],
-        "skills": [
-          "C++",
-          "SQL",
-          "Data structures",
-          "Algorithms",
-          "Debugging",
-          "Testing"
-        ],
-        "workMode": "Hybrid",
-        "jobId": "5455201008",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Commvault Greenhouse requisition 5455201008 is active and states that fresh graduates with 0–2 years are welcome."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "expert-global-743999854179216",
-      "company": "Expert Global Solutions",
-      "role": "GET Embedded C Developer",
-      "loc": "Aurangabad, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/ExpertGlobalSolutionsPvtLtd/743999854179216-get-embedded-c-developer",
+      "id": "fretron-743999812282138",
+      "company": "Fretron Private Ltd.",
+      "role": "Technical Engineer",
+      "loc": "Gurugram, Haryana, India",
+      "apply": "https://jobs.smartrecruiters.com/FretronPrivateLtd/743999812282138-technical-engineer",
       "cat": "it",
       "slotType": "technical",
       "expYears": "0–1 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 743999854179216 is active and lists zero to one year eligibility.",
+      "verificationReason": "Exact Fretron SmartRecruiters requisition 743999812282138 loaded on 30 Nov 2026 as a full-time Gurugram role requiring BTech IT/CS and 0–1 years.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Expert Global Solutions",
-        "role": "GET Embedded C Developer",
-        "loc": "Aurangabad, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/ExpertGlobalSolutionsPvtLtd/743999854179216-get-embedded-c-developer",
+        "company": "Fretron Private Ltd.",
+        "role": "Technical Engineer",
+        "loc": "Gurugram, Haryana, India",
+        "apply": "https://jobs.smartrecruiters.com/FretronPrivateLtd/743999812282138-technical-engineer",
         "cat": "it",
         "expType": "fresher",
         "expYears": "0–1 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Expert Global Solutions SmartRecruiters",
-        "desc": "Graduate engineer trainee position developing and testing embedded C software for engineering products and supporting debugging and documentation.",
-        "elig": "BE, BTech, MCA, MSc or MCS in computer science, IT, electronics, electrical, instrumentation or a related discipline; zero to one year.",
+        "sourceName": "Fretron SmartRecruiters",
+        "desc": "Entry-level technical engineering role developing platform features, testing software requirements, diagnosing production issues and supporting customers through scripts and APIs.",
+        "elig": "BTech in Information Technology or Computer Science with zero to one year of experience and programming, debugging, database and REST API fundamentals.",
         "resp": [
-          "Develop and test embedded C modules.",
-          "Debug software issues and document technical results.",
-          "Work with engineering teams on requirements and integration."
+          "Develop features with the product development team.",
+          "Test functional and quality requirements and diagnose root causes.",
+          "Use scripts, Postman and APIs to resolve issues and coordinate with cross-functional teams."
         ],
         "skills": [
-          "Embedded C",
-          "C programming",
-          "Microcontrollers",
-          "Debugging",
-          "Software testing"
-        ],
-        "workMode": "On-site",
-        "jobId": "743999854179216",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 743999854179216 is active and lists zero to one year eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "endeavor-743999656865360",
-      "company": "Endeavor IT Solution",
-      "role": "Android Developer Openings (Fresher)",
-      "loc": "Indore, Madhya Pradesh, India",
-      "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999656865360-android-developer-openings-fresher-",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "0–2 years; freshers eligible",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 743999656865360 is active and identifies the position as a fresher Android opening.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Endeavor IT Solution",
-        "role": "Android Developer Openings (Fresher)",
-        "loc": "Indore, Madhya Pradesh, India",
-        "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999656865360-android-developer-openings-fresher-",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years; freshers eligible",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Endeavor IT Solution SmartRecruiters",
-        "desc": "Entry-level Android development role implementing mobile application features, integrating APIs and supporting testing across the development lifecycle.",
-        "elig": "BE, BTech, MCA or BCA graduate with Android development fundamentals; freshers and candidates with up to two years may apply.",
-        "resp": [
-          "Develop and maintain Android application features.",
-          "Integrate REST APIs and handle JSON data.",
-          "Test, debug and document mobile application changes."
-        ],
-        "skills": [
-          "Android SDK",
-          "Java",
+          "JavaScript",
+          "Node.js",
           "REST APIs",
+          "Postman",
+          "MongoDB",
+          "MySQL",
           "JSON",
-          "Mobile development",
-          "SDLC"
+          "Debugging"
         ],
         "workMode": "On-site",
-        "jobId": "743999656865360",
+        "jobId": "743999812282138",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 743999656865360 is active and identifies the position as a fresher Android opening."
+        "officialEvidence": "Exact Fretron SmartRecruiters requisition 743999812282138 loaded on 30 Nov 2026 as a full-time Gurugram role requiring BTech IT/CS and 0–1 years."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
     },
     {
-      "id": "ey-1764822",
-      "company": "EY",
-      "role": "Analyst, Business Consulting Risk – Process & Controls",
-      "loc": "Ahmedabad, Gujarat, India",
-      "apply": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-%26-Controls-Ahmedabad-GJ-380059/1461243033/",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact EY requisition published 27 November identifies BCom/MCom freshers for the Ahmedabad analyst role and provides the official application route.",
-      "postedDate": "27 Nov 2026",
-      "job": {
-        "company": "EY",
-        "role": "Analyst, Business Consulting Risk – Process & Controls",
-        "loc": "Ahmedabad, Gujarat, India",
-        "apply": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-%26-Controls-Ahmedabad-GJ-380059/1461243033/",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Entry-level business consulting risk role supporting process reviews, internal controls documentation, testing and client deliverables.",
-        "elig": "BCom or MCom graduate eligible as a fresher, with analytical ability, communication skills and interest in risk, process and controls consulting.",
-        "resp": [
-          "Document business processes and control activities.",
-          "Support risk and controls testing and analysis.",
-          "Prepare accurate workpapers and client-ready deliverables."
-        ],
-        "skills": [
-          "Process controls",
-          "Risk analysis",
-          "Documentation",
-          "Microsoft Office",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "1764822",
-        "postedDate": "27 Nov 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact EY requisition published 27 November identifies BCom/MCom freshers for the Ahmedabad analyst role and provides the official application route."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "honeywell-160484",
-      "company": "Honeywell",
-      "role": "Intern Bachelors Software Eng",
+      "id": "hevo-6cbbe304",
+      "company": "Hevo Data",
+      "role": "SDE I",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.honeywell.com/en/sites/Honeywell/job/160484/",
-      "cat": "internship",
-      "slotType": "intern",
-      "expYears": "Currently enrolled bachelor's student",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Official Honeywell job inventory contains exact requisition 160484 for a Bengaluru software engineering bachelor's internship.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Honeywell",
-        "role": "Intern Bachelors Software Eng",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.honeywell.com/en/sites/Honeywell/job/160484/",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "Currently enrolled bachelor's student",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Honeywell Careers",
-        "desc": "Software engineering internship supporting application development, code reviews, testing and collaborative delivery of Honeywell technology solutions.",
-        "elig": "Currently enrolled in a bachelor's program in software engineering, computer science or a closely related field with programming fundamentals.",
-        "resp": [
-          "Develop and test software under engineering guidance.",
-          "Participate in code reviews and defect resolution.",
-          "Document work and collaborate with cross-functional teams."
-        ],
-        "skills": [
-          "Java",
-          "Python",
-          "C++",
-          "Software development",
-          "Testing",
-          "Code review"
-        ],
-        "workMode": "On-site",
-        "jobId": "160484",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Official Honeywell job inventory contains exact requisition 160484 for a Bengaluru software engineering bachelor's internship."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    }
-  ],
-  "backup": [
-    {
-      "id": "ramboll-744000163852185",
-      "company": "Ramboll",
-      "role": "Graduate Detailing Engineer, Structural",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000163852185",
+      "apply": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
       "cat": "it",
       "slotType": "technical",
       "expYears": "0–1 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 744000163852185 is active for a graduate structural detailing engineer with zero-to-one-year eligibility.",
+      "verificationReason": "Exact Hevo Data Lever requisition 6cbbe304-e065-4711-bf3e-756795d2bc2a was indexed on 30 Nov 2026 for full-time SDE I in Bengaluru and states 0–1 years; direct fetch was blocked, so independent Lever inventory preflight is required.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Hevo Data",
+        "role": "SDE I",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–1 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Hevo Data Lever",
+        "desc": "Entry-level backend engineering role implementing SaaS connectors and REST components, debugging data-pipeline code and contributing tested, documented features under mentorship.",
+        "elig": "BTech in Computer Science or equivalent with zero to one year of software-development experience and proficiency in Java, TypeScript or Python plus data structures and algorithms.",
+        "resp": [
+          "Implement SaaS connectors and small REST API components.",
+          "Debug and optimize data-pipeline code under mentorship.",
+          "Contribute to feature breakdown, testing and technical documentation."
+        ],
+        "skills": [
+          "Java",
+          "TypeScript",
+          "Python",
+          "REST APIs",
+          "Data structures",
+          "Algorithms",
+          "JSON",
+          "Debugging"
+        ],
+        "workMode": "On-site",
+        "jobId": "6cbbe304-e065-4711-bf3e-756795d2bc2a",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
+        "currentVerdict": "official_page_checked_pending_independent_preflight",
+        "officialEvidence": "Exact Hevo Data Lever requisition 6cbbe304-e065-4711-bf3e-756795d2bc2a was indexed on 30 Nov 2026 for full-time SDE I in Bengaluru and states 0–1 years; direct fetch was blocked, so independent Lever inventory preflight is required."
+      },
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
+    },
+    {
+      "id": "ey-1751025",
+      "company": "EY",
+      "role": "Associate Analyst – Transfer Pricing",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://careers.ey.com/ey/job/mumbai-associate-analyst-tax-chs-tax-itts-transfer-pricing-mumbai-mh-400028/1445885733",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "0–1 years (BCom 0–2 years also stated)",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "EY Careers requisition 1751025 loaded with an active Apply route on 30 Nov 2026, dated 7 Nov 2026, and explicitly states 0–1 years plus BCom 0–2 years.",
+      "postedDate": "07 Nov 2026",
+      "job": {
+        "company": "EY",
+        "role": "Associate Analyst – Transfer Pricing",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://careers.ey.com/ey/job/mumbai-associate-analyst-tax-chs-tax-itts-transfer-pricing-mumbai-mh-400028/1445885733",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "0–1 years (BCom 0–2 years also stated)",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "EY Careers",
+        "desc": "Entry-level transfer-pricing tax role preparing documentation, benchmarking international transactions and supporting arm’s-length analyses and client deliverables.",
+        "elig": "Graduate degree preferably in Economics, Finance or Statistics, semi-qualified CA, or Bachelor of Commerce; the official posting states 0–1 years and BCom 0–2 years.",
+        "resp": [
+          "Prepare transfer-pricing documentation and study reports.",
+          "Identify international transactions and support arm’s-length price computations.",
+          "Complete benchmarking studies and deliver accurate client work."
+        ],
+        "skills": [
+          "Transfer pricing",
+          "Tax research",
+          "Benchmarking",
+          "Financial analysis",
+          "Documentation",
+          "Communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "1751025",
+        "postedDate": "07 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
+        "currentVerdict": "official_page_checked_pending_independent_preflight",
+        "officialEvidence": "EY Careers requisition 1751025 loaded with an active Apply route on 30 Nov 2026, dated 7 Nov 2026, and explicitly states 0–1 years plus BCom 0–2 years."
+      },
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
+    },
+    {
+      "id": "playto-744000162251452",
+      "company": "Playto Labs",
+      "role": "Business Development Associate (Freshers)",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.smartrecruiters.com/playtolabs/744000162251452-business-development-associate-freshers-",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Freshers only; 2024–2026 graduates",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Exact Playto Labs SmartRecruiters requisition 744000162251452 loaded on 30 Nov 2026 as a full-time Bengaluru fresher role limited to 2024–2026 graduates.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Playto Labs",
+        "role": "Business Development Associate (Freshers)",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/playtolabs/744000162251452-business-development-associate-freshers-",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "Freshers only; 2024–2026 graduates",
+        "salary": "INR 4–4.25 lakh per year",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Playto Labs SmartRecruiters",
+        "desc": "Fresher business-development role supporting prospect research, lead qualification, proposals, demonstrations, CRM updates and structured follow-up for international customers.",
+        "elig": "Bachelor’s degree in Business, Marketing, Commerce or a related field; only 2024, 2025 and 2026 graduates, with no prior experience required.",
+        "resp": [
+          "Qualify leads through calls, email and social outreach.",
+          "Schedule demos and client follow-ups and support proposal preparation.",
+          "Maintain CRM records and work with product teams on customer queries."
+        ],
+        "skills": [
+          "Business development",
+          "Lead qualification",
+          "CRM",
+          "Communication",
+          "Client coordination",
+          "Time management"
+        ],
+        "workMode": "On-site",
+        "jobId": "744000162251452",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
+        "currentVerdict": "official_page_checked_pending_independent_preflight",
+        "officialEvidence": "Exact Playto Labs SmartRecruiters requisition 744000162251452 loaded on 30 Nov 2026 as a full-time Bengaluru fresher role limited to 2024–2026 graduates."
+      },
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
+    },
+    {
+      "id": "tieto-744000161430078",
+      "company": "Tieto",
+      "role": "Apprentices Program – Tieto Tech Consulting",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.smartrecruiters.com/Tieto2/744000161430078-apprentices-program-tieto-tech-consulting-m-f-d-",
+      "cat": "apprenticeship",
+      "slotType": "intern",
+      "expYears": "Fresh graduates; 12-month apprenticeship",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Exact Tieto SmartRecruiters requisition 744000161430078 loaded on 30 Nov 2026 for a 12-month Bengaluru hybrid apprentice program for eligible 2025/2026 graduates.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Tieto",
+        "role": "Apprentices Program – Tieto Tech Consulting",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/Tieto2/744000161430078-apprentices-program-tieto-tech-consulting-m-f-d-",
+        "cat": "apprenticeship",
+        "expType": "internship/apprenticeship",
+        "expYears": "Fresh graduates; 12-month apprenticeship",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Tieto SmartRecruiters",
+        "desc": "Twelve-month technology apprenticeship giving fresh engineering graduates hands-on work in digital transformation, embedded programming, business analysis and client-facing delivery.",
+        "elig": "BE or BTech in EC/EE, or ME/MTech in EC/EEE, graduating in 2025 or 2026 with at least 65% throughout education.",
+        "resp": [
+          "Contribute to C and C++ programming assignments in client projects.",
+          "Learn technology implementation, analysis and debugging in a consulting environment.",
+          "Collaborate with global teams while completing structured apprenticeship work."
+        ],
+        "skills": [
+          "C",
+          "C++",
+          "Data structures",
+          "Linux",
+          "Operating systems",
+          "Embedded systems",
+          "Git",
+          "Problem solving"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "744000161430078",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
+        "currentVerdict": "official_page_checked_pending_independent_preflight",
+        "officialEvidence": "Exact Tieto SmartRecruiters requisition 744000161430078 loaded on 30 Nov 2026 for a 12-month Bengaluru hybrid apprentice program for eligible 2025/2026 graduates."
+      },
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
+    },
+    {
+      "id": "paytmpayments-72d00195",
+      "company": "Paytm Payments Services",
+      "role": "Talent Acquisition Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.lever.co/paytmpayments/72d00195-7eeb-41df-8d67-e438c898fd92",
+      "cat": "internship",
+      "slotType": "intern",
+      "expYears": "Internship; prior experience not stated",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Exact Paytm Payments Services Lever requisition 72d00195-7eeb-41df-8d67-e438c898fd92 was indexed on 30 Nov 2026 as an on-site Bengaluru internship; direct fetch was blocked, so independent Lever inventory preflight is required.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Paytm Payments Services",
+        "role": "Talent Acquisition Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.lever.co/paytmpayments/72d00195-7eeb-41df-8d67-e438c898fd92",
+        "cat": "internship",
+        "expType": "internship/apprenticeship",
+        "expYears": "Internship; prior experience not stated",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Paytm Payments Services Lever",
+        "desc": "Recruitment internship supporting candidate sourcing and outreach, conversion of prospects, interview scheduling, follow-ups and accurate maintenance of candidate records.",
+        "elig": "Students or recent graduates able to work on-site in Bengaluru with strong communication, candidate-engagement and coordination skills; no prior experience requirement is stated.",
+        "resp": [
+          "Use the provided market database to source and contact candidates.",
+          "Engage prospects and coordinate interview schedules.",
+          "Maintain candidate records and follow-up updates."
+        ],
+        "skills": [
+          "Recruitment",
+          "Candidate sourcing",
+          "Communication",
+          "Interview coordination",
+          "Record keeping",
+          "Email outreach"
+        ],
+        "workMode": "On-site",
+        "jobId": "72d00195-7eeb-41df-8d67-e438c898fd92",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
+        "currentVerdict": "official_page_checked_pending_independent_preflight",
+        "officialEvidence": "Exact Paytm Payments Services Lever requisition 72d00195-7eeb-41df-8d67-e438c898fd92 was indexed on 30 Nov 2026 as an on-site Bengaluru internship; direct fetch was blocked, so independent Lever inventory preflight is required."
+      },
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
+    }
+  ],
+  "backup": [
+    {
+      "id": "ramboll-744000158460509",
+      "company": "Ramboll",
+      "role": "Tekla Modeller / Designer – BIM, Structures",
+      "loc": "Hyderabad, Telangana, India",
+      "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509-tekla-moduler-designer-bim-structures",
+      "cat": "it",
+      "slotType": "technical",
+      "expYears": "0–1 years",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Exact Ramboll SmartRecruiters requisition 744000158460509 loaded on 30 Nov 2026 as a full-time Hyderabad role accepting 0–1 years.",
       "postedDate": "Not Specified",
       "job": {
         "company": "Ramboll",
-        "role": "Graduate Detailing Engineer, Structural",
+        "role": "Tekla Modeller / Designer – BIM, Structures",
         "loc": "Hyderabad, Telangana, India",
-        "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000163852185",
+        "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509-tekla-moduler-designer-bim-structures",
         "cat": "it",
         "expType": "fresher",
         "expYears": "0–1 years",
@@ -294,372 +410,88 @@
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Ramboll SmartRecruiters",
-        "desc": "Graduate structural engineering role producing accurate drawings and models and supporting multidisciplinary design coordination.",
-        "elig": "Bachelor's or master's degree in civil or structural engineering with zero to one year of experience or strong graduate-level fundamentals.",
+        "desc": "Graduate structural-design role producing Tekla models, general-arrangement and shop drawings, bills of materials and coordinated quality-checked engineering deliverables.",
+        "elig": "BTech or BE in Civil or Structural Engineering or a related field with zero to one year of Tekla modelling and steel-structure detailing experience.",
         "resp": [
-          "Prepare structural drawings, details and models.",
-          "Coordinate design information with project engineers.",
-          "Apply quality standards and resolve drawing issues."
+          "Create Tekla models, GA drawings, bills of materials and shop drawings.",
+          "Apply Indian and international steel-detailing standards.",
+          "Review drawings and coordinate production deliverables with engineers."
         ],
         "skills": [
-          "Structural detailing",
+          "Tekla",
           "AutoCAD",
+          "Steel detailing",
+          "BIM",
           "Engineering drawings",
-          "Civil engineering",
+          "IS 800",
           "Quality checks"
         ],
         "workMode": "On-site",
-        "jobId": "744000163852185",
+        "jobId": "744000158460509",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 744000163852185 is active for a graduate structural detailing engineer with zero-to-one-year eligibility."
+        "officialEvidence": "Exact Ramboll SmartRecruiters requisition 744000158460509 loaded on 30 Nov 2026 as a full-time Hyderabad role accepting 0–1 years."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
     },
     {
-      "id": "applied-a837cbd6",
-      "company": "Applied Intuition",
-      "role": "Software Engineer, New Grad 2027",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694",
-      "cat": "it",
-      "slotType": "technical",
-      "expYears": "New graduate; December 2026–Summer 2027",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Official Applied Intuition Ashby inventory contains the exact new-graduate requisition and includes Bengaluru as an eligible location.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Applied Intuition",
-        "role": "Software Engineer, New Grad 2027",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "New graduate; December 2026–Summer 2027",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Applied Intuition Ashby",
-        "desc": "New-graduate software engineering role building production systems and developer tools for autonomous vehicle simulation and validation.",
-        "elig": "BS or MS in computer science, computer engineering, electrical engineering or a related field graduating between December 2026 and summer 2027.",
-        "resp": [
-          "Design and implement production software systems.",
-          "Build tools that improve simulation and validation workflows.",
-          "Test, debug and collaborate with product and engineering teams."
-        ],
-        "skills": [
-          "C++",
-          "Python",
-          "Algorithms",
-          "Systems programming",
-          "Software design",
-          "Testing"
-        ],
-        "workMode": "On-site",
-        "jobId": "a837cbd6-9fe4-4d74-a2dc-84f602c40694",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Official Applied Intuition Ashby inventory contains the exact new-graduate requisition and includes Bengaluru as an eligible location."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "kgtiger-91682637",
-      "company": "KGiSL",
-      "role": "International BPO Voice Associate",
-      "loc": "Coimbatore, Tamil Nadu, India",
-      "apply": "https://jobs.smartrecruiters.com/KGTiger2/91682637-kgisl-hiring-freshers-and-experinced-for-international-bpo-voice",
+      "id": "metro-744000157778959",
+      "company": "METRO/MAKRO",
+      "role": "Associate – Accounts Payable (Fresher)",
+      "loc": "Pune, Maharashtra, India",
+      "apply": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-",
       "cat": "nonit",
       "slotType": "nonit",
-      "expYears": "Fresher eligible",
+      "expYears": "Fresher; 0–1 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 91682637 is active and explicitly invites fresh graduates for the KGiSL international voice process.",
+      "verificationReason": "Exact METRO/MAKRO SmartRecruiters requisition 744000157778959 loaded on 30 Nov 2026 as a Pune hybrid full-time role explicitly requiring a fresher with no work experience.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "KGiSL",
-        "role": "International BPO Voice Associate",
-        "loc": "Coimbatore, Tamil Nadu, India",
-        "apply": "https://jobs.smartrecruiters.com/KGTiger2/91682637-kgisl-hiring-freshers-and-experinced-for-international-bpo-voice",
+        "company": "METRO/MAKRO",
+        "role": "Associate – Accounts Payable (Fresher)",
+        "loc": "Pune, Maharashtra, India",
+        "apply": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-",
         "cat": "nonit",
         "expType": "fresher",
-        "expYears": "Fresher eligible",
+        "expYears": "Fresher; 0–1 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "KG Tiger SmartRecruiters",
-        "desc": "Entry-level customer service role handling international voice interactions, resolving customer questions and maintaining service records.",
-        "elig": "Any graduate with strong spoken English, customer orientation and willingness to work international rotational shifts; freshers are eligible.",
+        "sourceName": "METRO/MAKRO SmartRecruiters",
+        "desc": "Fresher accounts-payable role maintaining master data, processing invoices and payments, preparing SAP FI postings and supporting period-end reports and process improvement.",
+        "elig": "BCom, BBA, BCA or BSc with MBA Finance; basic accounting and computer knowledge, with the official qualifications stating fresher and no work experience.",
         "resp": [
-          "Handle inbound or outbound customer calls professionally.",
-          "Resolve routine customer enquiries and document outcomes.",
-          "Meet service quality and productivity standards."
+          "Maintain master data and process incoming invoices.",
+          "Prepare and transfer postings to SAP FI and process payments.",
+          "Support period-end reporting, ad hoc reports and accounts-payable improvements."
         ],
         "skills": [
-          "Customer service",
-          "Voice process",
-          "English communication",
-          "Problem solving",
-          "Documentation"
-        ],
-        "workMode": "On-site",
-        "jobId": "91682637",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 91682637 is active and explicitly invites fresh graduates for the KGiSL international voice process."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "ienergizer-743999741107823",
-      "company": "iEnergizer",
-      "role": "Customer Support Executive",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/ienergizeritservicespvtltd/743999741107823-customer-support-executive",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher eligible",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 743999741107823 is active and states that undergraduates, graduates and freshers may apply.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "iEnergizer",
-        "role": "Customer Support Executive",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/ienergizeritservicespvtltd/743999741107823-customer-support-executive",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher eligible",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "iEnergizer SmartRecruiters",
-        "desc": "Customer support position assisting users through service interactions, documenting cases and meeting quality targets in a round-the-clock operation.",
-        "elig": "Undergraduate or graduate candidates with clear communication and customer-service skills; freshers are eligible and must accept rotational shifts.",
-        "resp": [
-          "Respond to customer questions and resolve service issues.",
-          "Record case details and follow escalation procedures.",
-          "Maintain quality, attendance and productivity standards."
-        ],
-        "skills": [
-          "Customer support",
-          "Communication",
-          "Issue resolution",
-          "Case documentation",
-          "Teamwork"
-        ],
-        "workMode": "On-site",
-        "jobId": "743999741107823",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 743999741107823 is active and states that undergraduates, graduates and freshers may apply."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
-    },
-    {
-      "id": "qad-744000161284809",
-      "company": "QAD",
-      "role": "Apprentice Engineer",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/QADInc/744000161284809-apprentice-engineer",
-      "cat": "apprenticeship",
-      "slotType": "intern",
-      "expYears": "Fresher apprenticeship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact SmartRecruiters requisition 744000161284809 is active and identifies an apprentice engineer opportunity for fresh IT graduates.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "QAD",
-        "role": "Apprentice Engineer",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/QADInc/744000161284809-apprentice-engineer",
-        "cat": "apprenticeship",
-        "expType": "apprenticeship",
-        "expYears": "Fresher apprenticeship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "QAD SmartRecruiters",
-        "desc": "Technology apprenticeship providing supervised experience in application development, testing, cloud tooling and enterprise software practices.",
-        "elig": "Recent graduate in computer science, IT or a related discipline with foundational programming and database knowledge; fresher apprenticeship.",
-        "resp": [
-          "Support development and testing tasks under mentorship.",
-          "Learn enterprise application and cloud engineering practices.",
-          "Document work and participate in team reviews."
-        ],
-        "skills": [
-          "Java",
-          "C#",
-          "Python",
-          "JavaScript",
-          "SQL",
-          "Linux",
-          "AWS",
-          "CI/CD"
+          "Accounts payable",
+          "Accounting",
+          "SAP FI",
+          "Microsoft Excel",
+          "Microsoft Office",
+          "Invoice processing",
+          "Reporting"
         ],
         "workMode": "Hybrid",
-        "jobId": "744000161284809",
+        "jobId": "744000157778959",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-11-29T03:32:02Z",
+        "currentCheckAt": "2026-11-30T03:35:19.780Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 744000161284809 is active and identifies an apprentice engineer opportunity for fresh IT graduates."
+        "officialEvidence": "Exact METRO/MAKRO SmartRecruiters requisition 744000157778959 loaded on 30 Nov 2026 as a Pune hybrid full-time role explicitly requiring a fresher with no work experience."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-11-29T03:34:28.723424+00:00"
+      "precheckStatus": "pending",
+      "precheckReason": "Fresh exact official requisition staged for independent repository source-availability preflight",
+      "precheckCheckedAt": "2026-11-30T03:35:19.780Z"
     }
-  ],
-  "previousBatchReference": "2026-11-28-0900-ist",
-  "discoverySummary": "29 Nov automatic daily discovery. Eighteen new exact official-source candidates were retained after URL, requisition, employer-alias, current batch, published and messaging-history screening. Priority meets 6/2/2. Backup is 4/2/2 and leaves two technical slots empty because remaining routes were blocked, senior/experienced, stale-event, or source-inconclusive. Deloitte produced no new verified fresher-eligible requisition.",
-  "discoveryAudit": {
-    "priority": {
-      "size": 5,
-      "counts": {
-        "fresherIT": 3,
-        "nonIT": 1,
-        "training": 1,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 3,
-        "nonIT": 1,
-        "training": 1
-      }
-    },
-    "backup": {
-      "size": 5,
-      "counts": {
-        "fresherIT": 2,
-        "nonIT": 2,
-        "training": 1,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 4,
-        "nonIT": 0,
-        "training": 1
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 10,
-    "duplicateExclusions": [
-      "Accenture AIOC-S01674390",
-      "Cognizant 00071060591",
-      "GE Vernova R5054938",
-      "Cloudepok platform-operations-engineer-i",
-      {
-        "id": "amazon-10453457",
-        "company": "Amazon",
-        "reason": "already_published",
-        "officialUrl": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition"
-      },
-      {
-        "id": "superapp-8829824002",
-        "company": "SuperApp",
-        "reason": "already_published",
-        "officialUrl": "https://job-boards.greenhouse.io/superapp/jobs/8829824002"
-      },
-      {
-        "id": "konecranes-744000143236689",
-        "company": "Konecranes",
-        "reason": "previously_reviewed_official_requisition",
-        "officialUrl": "https://jobs.smartrecruiters.com/Konecranes/744000143236689"
-      },
-      {
-        "id": "playto-744000164124850",
-        "company": "Playto Labs",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/PlaytoLabs/744000164124850-business-development-representative-fresher-"
-      },
-      {
-        "id": "hackerrank-8229735",
-        "company": "HackerRank",
-        "reason": "already_published",
-        "officialUrl": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735"
-      },
-      {
-        "id": "veeva-a89d4ff8",
-        "company": "Veeva Systems",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/veeva/a89d4ff8-b50b-4e56-9b74-0823d2751c66/apply"
-      },
-      {
-        "id": "ejobs-71309406",
-        "company": "EJOBS HR Solutions",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/EJOBS/71309406-software-engineer-web-application-fresher"
-      },
-      {
-        "id": "merkle-20675d00",
-        "company": "Merkle Science",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2"
-      }
-    ],
-    "excludedCount": 12,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
-  },
-  "quotaAudit": {
-    "requiredPerList": {
-      "technicalFullTime": 6,
-      "nonTechFullTime": 2,
-      "internshipOrApprenticeship": 2,
-      "total": 10
-    },
-    "priority": {
-      "technicalFullTime": 6,
-      "nonTechFullTime": 2,
-      "internshipOrApprenticeship": 2,
-      "total": 10,
-      "shortfalls": {
-        "technicalFullTime": 0,
-        "nonTechFullTime": 0,
-        "internshipOrApprenticeship": 0
-      }
-    },
-    "backup": {
-      "technicalFullTime": 4,
-      "nonTechFullTime": 2,
-      "internshipOrApprenticeship": 2,
-      "total": 8,
-      "shortfalls": {
-        "technicalFullTime": 2,
-        "nonTechFullTime": 0,
-        "internshipOrApprenticeship": 0
-      }
-    },
-    "distinctEmployers": 18,
-    "oneEmployerPerCandidate": true
-  },
-  "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
-  "publicationPolicy": "Automatic publication authorized only through rank-daily-review-batch.yml and verified-auto-publish.yml after fresh same-day source, content, duplicate and idempotency preflight."
+  ]
 }
