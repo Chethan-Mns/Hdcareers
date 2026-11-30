@@ -101,6 +101,32 @@ class WhapiDailyPipelineTests(unittest.TestCase):
         self.assertIn("scripts/whapi_channel_relay.py send", mirror)
         self.assertIn("WHAPI_CHANNEL_ENABLED: \"true\"", mirror)
 
+    def test_pairing_runs_after_durable_telegram_receipt_and_before_fallback(self):
+        admin = (ROOT / ".github/workflows/admin-job-generator.yml").read_text()
+        hourly = (ROOT / ".github/workflows/hourly-telegram-queue.yml").read_text()
+        for workflow, persisted in ((admin, "Save confirmed Telegram delivery receipts"),
+                                    (hourly, "Persist delivery receipt (or uncertain result)")):
+            self.assertLess(workflow.index(persisted), workflow.index("bash scripts/mirror_whapi_after_telegram.sh"))
+            self.assertLess(workflow.index("bash scripts/mirror_whapi_after_telegram.sh"), workflow.index("gh workflow run whapi-channel-mirror.yml"))
+        shell = (ROOT / "scripts/mirror_whapi_after_telegram.sh").read_text()
+        self.assertLess(shell.index('persist "Persist paired Whapi pre-send claim"'),
+                        shell.index("python3 scripts/whapi_channel_relay.py send"))
+        self.assertIn('persist "Record paired Whapi delivery outcome"', shell)
+
+    def test_shared_lock_queues_instead_of_replacing_pending_publishers(self):
+        names = ["admin-job-generator", "hourly-telegram-queue", "whapi-channel-mirror",
+                 "job-availability", "main-data-publish", "generate-job-pages",
+                 "publish-verified-telegram", "whatsapp-channel-mirror", "refresh-approved-company-logos"]
+        for name in names:
+            workflow = (ROOT / ".github/workflows" / (name + ".yml")).read_text()
+            self.assertRegex(workflow, r"group: main-job-data-publish\n\s+queue: max\n\s+cancel-in-progress: false")
+        wa = (ROOT / ".github/workflows/whapi-channel-mirror.yml").read_text()
+        self.assertNotIn("\nconcurrency:", wa)
+        self.assertLess(wa.index("  mirror:"), wa.index("group: main-job-data-publish"))
+        self.assertIn('group: whapi-hourly-wake\n      cancel-in-progress: false', wa)
+        tg = (ROOT / ".github/workflows/hourly-telegram-queue.yml").read_text()
+        self.assertIn('group: telegram-due-wakeup\n      cancel-in-progress: false', tg)
+
     def test_configuration_and_safe_quota(self):
         cfg = json.loads((ROOT / "data/whapi-channel-config.json").read_text())
         self.assertEqual(cfg["channelId"], m.APPROVED_CHANNEL)

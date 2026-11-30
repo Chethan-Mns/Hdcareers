@@ -117,13 +117,13 @@ jobs:
 
   wake-next:
     needs: send-one
-    if: ${{ needs.send-one.result == 'success' }}
+    if: ${{ needs.send-one.result == 'success' && (needs.send-one.outputs.claimed == 'true' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.relay)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
-    # A successful scheduled no-op can also rearm a lost timer; no lock while sleeping.
+    # Keep an armed timer alive; newer no-ops must not cancel its sleep.
     concurrency:
       group: telegram-due-wakeup
-      cancel-in-progress: true
+      cancel-in-progress: false
     permissions:
       actions: write
       contents: read

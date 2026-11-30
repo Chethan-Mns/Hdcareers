@@ -25,12 +25,12 @@ jobs:
         id: wa
         run: python3 scripts/whapi_channel_relay.py wake
       - name: Rearm Telegram if pending verified jobs remain
-        if: steps.tg.outputs.armed == 'true'
+        if: steps.tg.outputs.armed == 'true' && fromJSON(steps.tg.outputs.delay_seconds || '3601') <= 10
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run hourly-telegram-queue.yml --ref main --field relay=true
       - name: Rearm WhatsApp if a confirmed Telegram receipt remains
-        if: steps.wa.outputs.armed == 'true'
+        if: steps.wa.outputs.armed == 'true' && fromJSON(steps.wa.outputs.delay_seconds || '3601') <= 10
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run whapi-channel-mirror.yml --ref main

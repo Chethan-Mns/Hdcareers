@@ -132,7 +132,7 @@ jobs:
     timeout-minutes: 67
     concurrency:
       group: whapi-hourly-wake
-      cancel-in-progress: true
+      cancel-in-progress: false
     permissions:
       contents: read
       actions: write

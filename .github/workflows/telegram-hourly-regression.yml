@@ -8,6 +8,9 @@ on:
       - 'tests/test_hourly_telegram.py'
       - 'tests/test_hourly_telegram_queue.py'
       - '.github/workflows/telegram-hourly-regression.yml'
+      - '.github/workflows/hourly-telegram-queue.yml'
+      - '.github/workflows/admin-job-generator.yml'
+      - 'scripts/mirror_whapi_after_telegram.sh'
   pull_request:
     branches: [main]
     paths:
@@ -31,6 +34,7 @@ jobs:
           python-version: '3.12'
       - name: Python compile and hourly queue regression
         run: |
+          bash -n scripts/mirror_whapi_after_telegram.sh
           python3 -m py_compile scripts/hourly_telegram.py
           python3 -m unittest discover -s tests -p test_hourly_telegram_queue.py -v
           python3 -m unittest discover -s tests -p test_hourly_telegram.py -v
