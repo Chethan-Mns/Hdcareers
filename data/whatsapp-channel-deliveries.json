@@ -545,13 +545,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/eurofins-pre-sales-business-development-officer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46591977149",
       "at": "2026-12-01T06:38:24.532581+00:00",
       "telegramMessageId": 772,
       "telegramDeliveredAt": "2026-12-01T06:38:22.992847+00:00",
       "telegramDateIst": "2026-12-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoT52QJdpH8JDY-15YBq53kiM_y2g-Amw",
+      "acceptedAt": "2026-12-01T06:38:32.596830+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
