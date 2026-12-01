@@ -1,8 +1,8 @@
 {
   "batchId": "2026-12-01-0900-ist",
   "generatedAt": "2026-12-01T03:35:53.701Z",
-  "updatedAt": "2026-12-01T10:00:37.698Z",
-  "status": "reviewing",
+  "updatedAt": "2026-12-01T10:00:49.987Z",
+  "status": "submitted",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
     "watchlistCoverage": {
@@ -752,5 +752,20 @@
     "excludedCount": 5,
     "needsFreshDiscovery": true,
     "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  },
+  "submittedAt": "2026-12-01T10:00:49.987Z",
+  "publication": {
+    "candidateIds": [
+      "deloitte-61967444"
+    ],
+    "companies": [
+      "Deloitte"
+    ],
+    "urls": [
+      "https://southasiacareers.deloitte.com/job/Mumbai-Management-Trainee-Fresher-Mumbai-Assurance-National-Leadership/61967444/"
+    ],
+    "requestId": "58e060d86ac29c869b7a9e91",
+    "count": 1,
+    "submittedAt": "2026-12-01T10:00:49.987Z"
   }
 }
