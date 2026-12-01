@@ -131,7 +131,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Deloitte South Asia requisition 61967444 loaded on 1 Dec 2026; official title states Management Trainee and Fresher, with AI/ML Engineer duties."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "amazon-10611128",
@@ -183,7 +186,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Amazon Jobs requisition 10611128 loaded on 1 Dec 2026 with an active application route and India locations for 2025/2026 graduates."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "aiprise-4994f7fc-b974-420f-9823-32d6c493f5c2",
@@ -235,59 +241,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact AiPrise Ashby requisition 4994f7fc-b974-420f-9823-32d6c493f5c2 loaded on 1 Dec 2026 with an active application form for Bengaluru."
-      }
-    },
-    {
-      "id": "phonepe-1000000000006393",
-      "company": "PhonePe",
-      "role": "Platform Engineer 1",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/phonepelimited/1000000000006393",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0–2 years; internships and projects accepted",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact PhonePe SmartRecruiters requisition 1000000000006393 loaded on 1 Dec 2026 as a current Bengaluru full-time role accepting 0–2 years and internship/project experience.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "PhonePe",
-        "role": "Platform Engineer 1",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/phonepelimited/1000000000006393",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years; internships and projects accepted",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "PhonePe SmartRecruiters",
-        "desc": "Entry-level platform engineering role operating and automating core infrastructure services and monitoring.",
-        "elig": "Graduate in any discipline with 0–2 years of relevant experience; internships and projects are accepted.",
-        "resp": [
-          "Monitor and maintain platform services and infrastructure.",
-          "Support patching, access, Active Directory and DNS operations.",
-          "Automate routine maintenance and document operational procedures."
-        ],
-        "skills": [
-          "Linux",
-          "Windows",
-          "DNS",
-          "DHCP",
-          "Shell scripting",
-          "Monitoring",
-          "Active Directory",
-          "Troubleshooting"
-        ],
-        "workMode": "On-site",
-        "jobId": "1000000000006393",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-01T03:35:53.701Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact PhonePe SmartRecruiters requisition 1000000000006393 loaded on 1 Dec 2026 as a current Bengaluru full-time role accepting 0–2 years and internship/project experience."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "secfix-59670476-4f25-48a3-a11e-66c7a72416bf",
@@ -338,7 +295,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Secfix Ashby requisition 59670476-4f25-48a3-a11e-66c7a72416bf loaded on 1 Dec 2026 for remote India; it accepts recent graduates with experience gained through internships."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "crux-744000163388419",
@@ -389,57 +349,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact CRUX SmartRecruiters requisition 744000163388419 loaded on 1 Dec 2026 as a current on-site Chennai full-time role explicitly accepting freshers and 0–2 years."
-      }
-    },
-    {
-      "id": "ey-1750438",
-      "company": "EY",
-      "role": "Associate Analyst – Global Compliance & Reporting",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-FS-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1445265533/",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0–1 year",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact EY requisition 1750438 loaded on 1 Dec 2026 with an active application route; the official posting accepts BCom candidates with 0–1 year.",
-      "postedDate": "2026-11-05",
-      "job": {
-        "company": "EY",
-        "role": "Associate Analyst – Global Compliance & Reporting",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-FS-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1445265533/",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Entry-level tax compliance and reporting role supporting financial data preparation, documentation and delivery.",
-        "elig": "BCom graduate with 0–1 year of experience and an interest in tax compliance and financial reporting.",
-        "resp": [
-          "Prepare and review tax-compliance data and supporting documentation.",
-          "Organize financial information for reporting deliverables.",
-          "Coordinate with engagement teams and maintain accurate workpapers."
-        ],
-        "skills": [
-          "Tax compliance",
-          "Financial reporting",
-          "Excel",
-          "Documentation",
-          "Attention to detail",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "1750438",
-        "postedDate": "2026-11-05"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-01T03:35:53.701Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact EY requisition 1750438 loaded on 1 Dec 2026 with an active application route; the official posting accepts BCom candidates with 0–1 year."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "eurofins-744000157959989",
@@ -489,108 +402,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Eurofins SmartRecruiters requisition 744000157959989 loaded on 1 Dec 2026 as a current Bengaluru role for freshers or recent graduates in life-science disciplines."
-      }
-    },
-    {
-      "id": "karya-5469564008",
-      "company": "Karya",
-      "role": "Research Engineering Intern, AI Evaluations",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008?gh_src=Fast+Forward+job+board",
-      "cat": "internship",
-      "slotType": "intern",
-      "expYears": "Students or recent graduates; internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Karya Greenhouse requisition 5469564008 loaded on 1 Dec 2026 with a live application form for a Bengaluru AI-evaluation internship.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern, AI Evaluations",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008?gh_src=Fast+Forward+job+board",
-        "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Students or recent graduates; internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Karya Greenhouse",
-        "desc": "Research-engineering internship creating datasets, evaluation workflows and tooling for responsible AI and language-model assessment.",
-        "elig": "Currently pursuing or recently completed a Bachelor’s or Master’s degree in CS, ML, NLP or a related area.",
-        "resp": [
-          "Build and run dataset and model-inference pipelines.",
-          "Design annotation tasks and quality-control checks.",
-          "Analyze evaluation results and improve research tooling."
-        ],
-        "skills": [
-          "Python",
-          "Pandas",
-          "LLM APIs",
-          "Statistics",
-          "Data quality",
-          "NLP",
-          "Research methods"
-        ],
-        "workMode": "On-site",
-        "jobId": "5469564008",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-01T03:35:53.701Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Karya Greenhouse requisition 5469564008 loaded on 1 Dec 2026 with a live application form for a Bengaluru AI-evaluation internship."
-      }
-    },
-    {
-      "id": "instawork-4706444006",
-      "company": "Instawork",
-      "role": "Hardware Intern – Robotics & AI",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
-      "cat": "internship",
-      "slotType": "intern",
-      "expYears": "Students or recent graduates; internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Instawork Greenhouse requisition 4706444006 loaded on 1 Dec 2026 with a live application form for an on-site Bengaluru internship.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Instawork",
-        "role": "Hardware Intern – Robotics & AI",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
-        "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Students or recent graduates; internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Instawork Greenhouse",
-        "desc": "Hands-on robotics and AI hardware internship supporting prototypes, sensors and deployed device fleets.",
-        "elig": "Pursuing or recently completed a degree or diploma in Mechanical, Mechatronics, Electronics, Electrical or Robotics engineering.",
-        "resp": [
-          "Assemble and test robotics and sensor prototypes.",
-          "Work with Raspberry Pi systems and basic electronics.",
-          "Maintain hardware fleets and document test results."
-        ],
-        "skills": [
-          "Electronics",
-          "Sensors",
-          "Raspberry Pi",
-          "Soldering",
-          "Robotics",
-          "Hardware debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "4706444006",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-01T03:35:53.701Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Instawork Greenhouse requisition 4706444006 loaded on 1 Dec 2026 with a live application form for an on-site Bengaluru internship."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     }
   ],
   "backup": [
@@ -643,57 +458,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Google Careers requisition 126485952255140550 loaded on 1 Dec 2026 as an active Bengaluru early-career 2026-start role; independent preflight must confirm eligibility remains compatible with zero professional experience."
-      }
-    },
-    {
-      "id": "ignatiuz-743999657461569",
-      "company": "Ignatiuz",
-      "role": "Junior Web Developer",
-      "loc": "Indore, Madhya Pradesh, India",
-      "apply": "https://jobs.smartrecruiters.com/Ignatiuzcom/743999657461569-junior-web-developer",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0–2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Ignatiuz SmartRecruiters requisition 743999657461569 loaded on 1 Dec 2026 as a current Indore full-time junior role accepting 0–2 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Ignatiuz",
-        "role": "Junior Web Developer",
-        "loc": "Indore, Madhya Pradesh, India",
-        "apply": "https://jobs.smartrecruiters.com/Ignatiuzcom/743999657461569-junior-web-developer",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Ignatiuz SmartRecruiters",
-        "desc": "Junior web-development role creating and maintaining application features with modern web technologies.",
-        "elig": "Entry-level developer with 0–2 years and foundational web-programming skills.",
-        "resp": [
-          "Develop and maintain web application features.",
-          "Test and debug frontend and backend code.",
-          "Collaborate on requirements and delivery documentation."
-        ],
-        "skills": [
-          "Web development",
-          "JavaScript",
-          "HTML",
-          "CSS",
-          "Databases",
-          "Debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "743999657461569",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-01T03:35:53.701Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Ignatiuz SmartRecruiters requisition 743999657461569 loaded on 1 Dec 2026 as a current Indore full-time junior role accepting 0–2 years."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "endeavor-743999651526185",
@@ -746,7 +514,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Endeavor IT Solution SmartRecruiters requisition 743999651526185 loaded on 1 Dec 2026 as a current Indore fresher role for 0–6 months."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "capitalaim-111076850",
@@ -796,7 +567,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Capital Aim SmartRecruiters requisition 111076850 loaded on 1 Dec 2026 as an active Indore full-time fresher vacancy."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "qad-744000161996879",
@@ -846,7 +620,10 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact QAD SmartRecruiters requisition 744000161996879 loaded on 1 Dec 2026 as a current Mumbai finance apprenticeship explicitly marked for freshers."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     },
     {
       "id": "averydennison-744000158204269",
@@ -895,7 +672,80 @@
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Avery Dennison SmartRecruiters requisition 744000158204269 loaded on 1 Dec 2026 as a current paid six-month Bengaluru internship that accepts freshers with no prior experience."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
     }
-  ]
+  ],
+  "discoveryAudit": {
+    "priority": {
+      "size": 6,
+      "counts": {
+        "fresherIT": 4,
+        "nonIT": 1,
+        "training": 0,
+        "unclassified": 1
+      },
+      "shortfalls": {
+        "fresherIT": 2,
+        "nonIT": 1,
+        "training": 2
+      }
+    },
+    "backup": {
+      "size": 5,
+      "counts": {
+        "fresherIT": 2,
+        "nonIT": 1,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 4,
+        "nonIT": 1,
+        "training": 0
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 11,
+    "duplicateExclusions": [
+      {
+        "id": "phonepe-1000000000006393",
+        "company": "PhonePe",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/phonepelimited/1000000000006393"
+      },
+      {
+        "id": "ey-1750438",
+        "company": "EY",
+        "reason": "already_published",
+        "officialUrl": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-FS-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1445265533/"
+      },
+      {
+        "id": "karya-5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008?gh_src=Fast+Forward+job+board"
+      },
+      {
+        "id": "instawork-4706444006",
+        "company": "Instawork",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/instawork/jobs/4706444006"
+      },
+      {
+        "id": "ignatiuz-743999657461569",
+        "company": "Ignatiuz",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/Ignatiuzcom/743999657461569-junior-web-developer"
+      }
+    ],
+    "excludedCount": 5,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  }
 }
