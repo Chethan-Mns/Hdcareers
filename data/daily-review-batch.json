@@ -1,7 +1,7 @@
 {
   "batchId": "2026-12-01-0900-ist",
   "generatedAt": "2026-12-01T03:35:53.701Z",
-  "updatedAt": "2026-12-01T03:35:53.701Z",
+  "updatedAt": "2026-12-01T10:00:37.698Z",
   "status": "reviewing",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
@@ -88,7 +88,7 @@
       "cat": "it",
       "slotType": "it",
       "expYears": "Fresher; no minimum professional experience stated",
-      "reviewedStatus": "unreviewed",
+      "reviewedStatus": "live",
       "verificationVerdict": "pending_source_preflight",
       "verificationReason": "Exact Deloitte South Asia requisition 61967444 loaded on 1 Dec 2026; official title states Management Trainee and Fresher, with AI/ML Engineer duties.",
       "postedDate": "2026-11-30",
@@ -102,7 +102,7 @@
         "expYears": "Fresher; no minimum professional experience stated",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
-        "status": "unreviewed",
+        "status": "active",
         "sourceName": "Deloitte South Asia Careers",
         "desc": "Entry-level AI/ML engineering role developing agentic AI, LLM and backend solutions for Deloitte Assurance leadership initiatives.",
         "elig": "Bachelor’s or Master’s degree in Computer Science, AI, Data Science or a related field; title explicitly identifies the role as Fresher.",
@@ -125,7 +125,10 @@
         ],
         "workMode": "On-site",
         "jobId": "61967444",
-        "postedDate": "2026-11-30"
+        "postedDate": "2026-11-30",
+        "manualLiveVerifiedAt": "2026-12-01T10:00:37.667Z",
+        "browserVerifiedAt": "2026-12-01T10:00:37.667Z",
+        "verifiedDate": "1 Dec 2026"
       },
       "sourceEvidence": {
         "currentCheckAt": "2026-12-01T03:35:53.701Z",
@@ -134,7 +137,9 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00"
+      "precheckCheckedAt": "2026-12-01T03:36:07.392158+00:00",
+      "reviewedAt": "2026-12-01T10:00:37.667Z",
+      "reviewedBy": "HD Careers Admin"
     },
     {
       "id": "amazon-10611128",
