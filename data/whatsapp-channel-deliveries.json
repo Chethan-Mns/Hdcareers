@@ -557,13 +557,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/google-software-engineer-phd-early-career-networking-2026-start.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46600009013",
       "at": "2026-12-01T07:38:41.032515+00:00",
       "telegramMessageId": 773,
       "telegramDeliveredAt": "2026-12-01T07:38:39.200227+00:00",
       "telegramDateIst": "2026-12-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqyT1nNKcN9egM-17EBq53kiM_y2g-Am0",
+      "acceptedAt": "2026-12-01T07:38:49.073172+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
