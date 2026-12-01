@@ -509,13 +509,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/aiprise-software-engineer-i-frontend.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46569755186",
       "at": "2026-12-01T03:37:38.748659+00:00",
       "telegramMessageId": 769,
       "telegramDeliveredAt": "2026-12-01T03:37:36.978668+00:00",
       "telegramDateIst": "2026-12-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqMnAoiYMzt.DU-188Bq53kiM_y2g-Amk",
+      "acceptedAt": "2026-12-01T03:37:45.466680+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
