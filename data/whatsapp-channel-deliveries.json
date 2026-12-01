@@ -605,13 +605,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/avery-dennison-internship-customer-service.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46638543897",
       "at": "2026-12-01T11:39:41.837283+00:00",
       "telegramMessageId": 777,
       "telegramDeliveredAt": "2026-12-01T11:39:40.122856+00:00",
       "telegramDateIst": "2026-12-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psq5NwMQmmAV76o-1.MBq53kiM_y2g-AnE",
+      "acceptedAt": "2026-12-01T11:39:48.673978+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
