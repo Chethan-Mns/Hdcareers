@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "30 November 2026",
-  "active": 265,
-  "employers": 169,
-  "freshers": 247,
+  "verifiedThrough": "1 December 2026",
+  "active": 274,
+  "employers": 171,
+  "freshers": 256,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 90
+      "count": 94
     },
     {
       "label": "Hyderabad",
@@ -15,11 +15,11 @@
     },
     {
       "label": "Mumbai",
-      "count": 18
+      "count": 19
     },
     {
       "label": "Indore",
-      "count": 11
+      "count": 13
     },
     {
       "label": "Pune",
@@ -35,7 +35,7 @@
     },
     {
       "label": "Chennai",
-      "count": 6
+      "count": 7
     }
   ],
   "cityPins": [
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 90
+      "count": 94
     },
     {
       "city": "Hyderabad",
@@ -55,13 +55,13 @@
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 18
+      "count": 19
     },
     {
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
-      "count": 11
+      "count": 13
     },
     {
       "city": "Pune",
@@ -85,7 +85,7 @@
       "city": "Chennai",
       "lat": 13.0827,
       "lng": 80.2707,
-      "count": 6
+      "count": 7
     },
     {
       "city": "Delhi",
@@ -158,24 +158,24 @@
       "logo": "assets/company-icons/deloitte-b9f6b19.png"
     },
     {
+      "name": "Endeavor IT Solution",
+      "count": 7,
+      "logo": "assets/company-owner/endeavor-it-solution.png"
+    },
+    {
       "name": "HCLTech",
       "count": 7,
       "logo": "assets/company-icons/hcltech-4735861.png"
     },
     {
-      "name": "Endeavor IT Solution",
+      "name": "Google",
       "count": 6,
-      "logo": "assets/company-owner/endeavor-it-solution.png"
+      "logo": "assets/company-approved/google-owner-20261019.svg"
     },
     {
       "name": "Cognizant",
       "count": 5,
       "logo": "assets/company-icons/cognizant-8d169ac.png"
-    },
-    {
-      "name": "Google",
-      "count": 5,
-      "logo": "assets/company-approved/google-owner-20261019.svg"
     },
     {
       "name": "Playto Labs",
@@ -201,77 +201,77 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 52
+      "count": 54
     },
     {
       "label": "SQL",
-      "count": 38
+      "count": 39
     },
     {
       "label": "Java",
-      "count": 35
+      "count": 37
     },
     {
       "label": "Communication",
-      "count": 30
+      "count": 31
     },
     {
       "label": "REST APIs",
-      "count": 24
+      "count": 25
+    },
+    {
+      "label": "JavaScript",
+      "count": 23
+    },
+    {
+      "label": "Problem solving",
+      "count": 21
     },
     {
       "label": "Git",
       "count": 20
     },
     {
-      "label": "Problem solving",
-      "count": 20
-    },
-    {
-      "label": "JavaScript",
-      "count": 20
-    },
-    {
       "label": "Linux",
-      "count": 18
+      "count": 19
+    },
+    {
+      "label": "C++",
+      "count": 15
     },
     {
       "label": "Documentation",
       "count": 15
     },
     {
-      "label": "C++",
+      "label": "Excel",
       "count": 14
     },
     {
-      "label": "Excel",
+      "label": "Algorithms",
       "count": 12
     },
     {
-      "label": "AWS",
-      "count": 11
-    },
-    {
-      "label": "Attention to detail",
+      "label": "HTML",
       "count": 11
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 132
+      "count": 137
     },
     {
       "label": "nonit",
-      "count": 68
+      "count": 70
     },
     {
       "label": "internship",
-      "count": 51
+      "count": 52
     },
     {
       "label": "apprenticeship",
-      "count": 6
+      "count": 7
     },
     {
       "label": "experienced",
@@ -466,6 +466,10 @@
     {
       "date": "2026-11-30",
       "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 9
     }
   ]
 }
