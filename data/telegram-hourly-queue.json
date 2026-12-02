@@ -2569,32 +2569,33 @@
     {
       "page": "jobs/capgemini-corporate-tax-ca-fresher.html",
       "batchId": "admin-46804111166",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-02T03:39:15.191407+00:00",
-      "dueAt": "2026-12-02T05:40:40.378793+00:00",
       "claimId": "46818857252",
-      "claimedAt": "2026-12-02T05:40:50.295228+00:00"
+      "claimedAt": "2026-12-02T05:40:50.295228+00:00",
+      "messageId": 781,
+      "deliveredAt": "2026-12-02T05:40:55.123442+00:00"
     },
     {
       "page": "jobs/webdimensions-business-solutions-php-developer.html",
       "batchId": "admin-46804111166",
       "status": "pending",
       "queuedAt": "2026-12-02T03:39:15.191407+00:00",
-      "dueAt": "2026-12-02T06:40:40.378793+00:00"
+      "dueAt": "2026-12-02T06:40:55.123442+00:00"
     },
     {
       "page": "jobs/tss-consultancy-associate-data-research-analyst.html",
       "batchId": "admin-46804111166",
       "status": "pending",
       "queuedAt": "2026-12-02T03:39:15.191407+00:00",
-      "dueAt": "2026-12-02T07:40:40.378793+00:00"
+      "dueAt": "2026-12-02T07:40:55.123442+00:00"
     },
     {
       "page": "jobs/cloudsek-sde-intern-frontend.html",
       "batchId": "admin-46804111166",
       "status": "pending",
       "queuedAt": "2026-12-02T03:39:15.191407+00:00",
-      "dueAt": "2026-12-02T08:40:40.378793+00:00"
+      "dueAt": "2026-12-02T08:40:55.123442+00:00"
     }
   ]
 }
