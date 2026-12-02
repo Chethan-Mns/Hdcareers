@@ -641,13 +641,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/celonis-associate-technology-consultant-galaxy-graduate-program.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46811538658",
       "at": "2026-12-02T04:40:42.023888+00:00",
       "telegramMessageId": 780,
       "telegramDeliveredAt": "2026-12-02T04:40:40.378793+00:00",
       "telegramDateIst": "2026-12-02",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrT3l5rnAhI6HE-15MBq53kiM_y2g-AnQ",
+      "acceptedAt": "2026-12-02T04:40:49.458243+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
