@@ -141,7 +141,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "sap-744000163610600",
@@ -196,7 +196,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "celonis-8203121003",
@@ -249,7 +249,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "acedezines-743999741052032",
@@ -303,7 +303,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "ey-1765768",
@@ -355,7 +355,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "URLError; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "capgemini-559285",
@@ -407,7 +407,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "deloitte-61998644",
@@ -459,7 +459,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "citi-26997993",
@@ -511,7 +511,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     }
   ],
   "backup": [
@@ -566,7 +566,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "eurofins-744000161242645",
@@ -620,7 +620,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "webdimensions-743999661523697",
@@ -675,7 +675,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "tssconsultancy-744000158666720",
@@ -728,7 +728,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     },
     {
       "id": "cloudsek-6200261004",
@@ -784,7 +784,46 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
+      "precheckCheckedAt": "2026-12-02T03:38:42.688664+00:00"
     }
-  ]
+  ],
+  "discoveryAudit": {
+    "priority": {
+      "size": 8,
+      "counts": {
+        "fresherIT": 4,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 2,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 5,
+      "counts": {
+        "fresherIT": 3,
+        "nonIT": 0,
+        "training": 1,
+        "unclassified": 1
+      },
+      "shortfalls": {
+        "fresherIT": 3,
+        "nonIT": 2,
+        "training": 1
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 13,
+    "duplicateExclusions": [],
+    "excludedCount": 0,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  }
 }
