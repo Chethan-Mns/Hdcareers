@@ -135,7 +135,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact HCLTech requisition 189423 loaded on 2 Dec 2026; it states 0–2 years and explicitly accepts 2025/2026 fresh graduates."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "sap-744000163610600",
@@ -187,7 +190,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact SAP requisition 744000163610600 loaded on 2 Dec 2026 with an active full-time application route; the associate qualification lists a bachelor’s degree and foundational skills without a minimum years requirement."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "celonis-8203121003",
@@ -237,112 +243,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Celonis Greenhouse requisition 8203121003 loaded on 2 Dec 2026 with an active application form and explicit recent-graduate/final-year eligibility."
-      }
-    },
-    {
-      "id": "point72-8893936002",
-      "company": "Point72",
-      "role": "2027 Software Engineer – Campus Graduate Program",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/point72/jobs/8893936002",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Campus graduate; expected degree in 2026",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Point72 Greenhouse requisition 8893936002 loaded on 2 Dec 2026 with an active application form for Bengaluru and explicit 2026 campus-graduate eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Point72",
-        "role": "2027 Software Engineer – Campus Graduate Program",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/point72/jobs/8893936002",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Campus graduate; expected degree in 2026",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Point72 Greenhouse",
-        "desc": "Campus software-engineering role building data, analytics and investment-technology systems.",
-        "elig": "Expected bachelor’s or master’s degree in engineering in 2026 with programming ability in Python, Java, C++ or a similar language.",
-        "resp": [
-          "Build and optimize applications for investment teams.",
-          "Develop scalable data pipelines and analytics systems.",
-          "Contribute to secure cloud-native engineering practices."
-        ],
-        "skills": [
-          "Python",
-          "Java",
-          "C++",
-          "React",
-          "Kafka",
-          "Spark",
-          "AWS",
-          "Kubernetes",
-          "Terraform"
-        ],
-        "workMode": "On-site",
-        "jobId": "8893936002",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Point72 Greenhouse requisition 8893936002 loaded on 2 Dec 2026 with an active application form for Bengaluru and explicit 2026 campus-graduate eligibility."
-      }
-    },
-    {
-      "id": "google-107018346561446598",
-      "company": "Google",
-      "role": "Software Engineer, PhD, Early Career, 2026",
-      "loc": "Bengaluru / Hyderabad, India",
-      "apply": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Early career PhD; no minimum professional years stated",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Google Careers requisition 107018346561446598 loaded on 2 Dec 2026 with an active application route and a 2026 early-career PhD title; no professional-years minimum is stated.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Google",
-        "role": "Software Engineer, PhD, Early Career, 2026",
-        "loc": "Bengaluru / Hyderabad, India",
-        "apply": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Early career PhD; no minimum professional years stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Google Careers",
-        "desc": "Early-career PhD engineering role designing large-scale distributed and AI infrastructure.",
-        "elig": "PhD in Computer Science, Electrical Engineering or related field; software, distributed-systems and programming experience may be academic or research based; available to start full-time in 2026.",
-        "resp": [
-          "Design and implement scalable distributed systems.",
-          "Apply research expertise to production engineering problems.",
-          "Diagnose technical issues and write tested production code."
-        ],
-        "skills": [
-          "C",
-          "C++",
-          "Python",
-          "Java",
-          "Go",
-          "Distributed systems",
-          "Algorithms",
-          "System design"
-        ],
-        "workMode": "On-site",
-        "jobId": "107018346561446598",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Google Careers requisition 107018346561446598 loaded on 2 Dec 2026 with an active application route and a 2026 early-career PhD title; no professional-years minimum is stated."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "acedezines-743999741052032",
@@ -393,7 +297,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Acedezines SmartRecruiters requisition 743999741052032 loaded on 2 Dec 2026 with an active application control; the title and description explicitly say fresher."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "ey-1765768",
@@ -442,7 +349,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact EY requisition 1765768 loaded on 2 Dec 2026, dated 1 Dec 2026, with an active apply route and an explicit MBA/PGDM Finance fresher route."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "URLError; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "capgemini-559285",
@@ -491,7 +401,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Capgemini requisition 559285 loaded on 2 Dec 2026 with an active apply route; the title states CA Fresher and the profile permits 0–1 year."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "deloitte-61998644",
@@ -540,7 +453,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Deloitte South Asia requisition 61998644 loaded on 2 Dec 2026, dated 1 Dec 2026, and remains on the live Deloitte inventory with an exact Intern title."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "citi-26997993",
@@ -589,7 +505,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Citi Careers job request 26997993 loaded on 2 Dec 2026 with an active apply control for Chennai/Pune and an explicit Young Apprentice title."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     }
   ],
   "backup": [
@@ -641,57 +560,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact WSP requisition 100085 loaded on 2 Dec 2026 with an active apply route, Graduate Consultant title and 26 Nov 2026 posting date; no minimum years are stated."
-      }
-    },
-    {
-      "id": "ramboll-744000158460509",
-      "company": "Ramboll",
-      "role": "Tekla Modeler / Designer – BIM, Structures",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0–1 year",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Ramboll SmartRecruiters requisition 744000158460509 loaded on 2 Dec 2026 with an active application control and explicit 0–1 year eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Ramboll",
-        "role": "Tekla Modeler / Designer – BIM, Structures",
-        "loc": "Hyderabad, Telangana, India",
-        "apply": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Ramboll SmartRecruiters",
-        "desc": "Entry-level structural-modeling role producing telecom-tower and steel-detailing deliverables.",
-        "elig": "BTech or BE in Civil or Structural Engineering or related field with 0–1 year in Tekla modeling and steel or telecom-tower detailing.",
-        "resp": [
-          "Create 3D structural models and detailed drawings.",
-          "Prepare GA drawings, bills of materials and shop drawings.",
-          "Coordinate deliverables and review drawings for quality."
-        ],
-        "skills": [
-          "Tekla",
-          "AutoCAD",
-          "BIM",
-          "Steel detailing",
-          "IS 800",
-          "IS 802"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000158460509",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Ramboll SmartRecruiters requisition 744000158460509 loaded on 2 Dec 2026 with an active application control and explicit 0–1 year eligibility."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "eurofins-744000161242645",
@@ -742,60 +614,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact Eurofins SmartRecruiters requisition 744000161242645 loaded on 2 Dec 2026 with an active application control and explicit Fresher / 0–1 Year eligibility."
-      }
-    },
-    {
-      "id": "amgtechnology-84257438",
-      "company": "AMG Technology",
-      "role": "Entry Level Applications Developer",
-      "loc": "India (offshore development office; city not specified)",
-      "apply": "https://jobs.smartrecruiters.com/AMGTECHNOLOGY/84257438-entry-level-applications-developer",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0–1 year",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact AMG Technology SmartRecruiters requisition 84257438 loaded on 2 Dec 2026 with an active application control; the page states an India offshore office and a 0–1 year minimum range.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "AMG Technology",
-        "role": "Entry Level Applications Developer",
-        "loc": "India (offshore development office; city not specified)",
-        "apply": "https://jobs.smartrecruiters.com/AMGTECHNOLOGY/84257438-entry-level-applications-developer",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "AMG Technology SmartRecruiters",
-        "desc": "Entry-level application-development role implementing and testing assigned software components.",
-        "elig": "Technical bachelor’s degree or equivalent experience and 0–1 year; basic programming, relational-database and testing knowledge.",
-        "resp": [
-          "Implement code stubs and assigned application components.",
-          "Prepare and execute unit tests under supervision.",
-          "Perform basic functional analysis and participate in code review."
-        ],
-        "skills": [
-          "Java",
-          "C",
-          "C++",
-          "C#",
-          "VB.NET",
-          "SQL Server",
-          "Oracle",
-          "DB2",
-          "Unit testing"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "84257438",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact AMG Technology SmartRecruiters requisition 84257438 loaded on 2 Dec 2026 with an active application control; the page states an India offshore office and a 0–1 year minimum range."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "webdimensions-743999661523697",
@@ -847,7 +669,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact WebDimensions SmartRecruiters requisition 743999661523697 loaded on 2 Dec 2026 with an active application control and explicit 0–2 year eligibility."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "tssconsultancy-744000158666720",
@@ -897,161 +722,10 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact TSS Consultancy SmartRecruiters requisition 744000158666720 loaded on 2 Dec 2026 with an active application control and explicit fresh-graduate eligibility."
-      }
-    },
-    {
-      "id": "metro-744000157778959",
-      "company": "METRO / MAKRO",
-      "role": "Associate – Accounts Payable (Fresher)",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher; no work experience",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact METRO SmartRecruiters requisition 744000157778959 loaded on 2 Dec 2026 with an active application control and an explicit no-work-experience fresher requirement.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "METRO / MAKRO",
-        "role": "Associate – Accounts Payable (Fresher)",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher; no work experience",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "METRO SmartRecruiters",
-        "desc": "Accounts-payable role processing invoices, payments and standard finance reports.",
-        "elig": "BCom, BBA, BCA or BSc with MBA Finance; the posting explicitly requires a fresher with no work experience.",
-        "resp": [
-          "Process invoices, payments and master-data updates.",
-          "Prepare standard reports and support period-end processing.",
-          "Maintain accounting controls and resolve routine conflicts."
-        ],
-        "skills": [
-          "Accounts payable",
-          "Accounting",
-          "SAP FI",
-          "Excel",
-          "Reporting",
-          "Invoice processing"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000157778959",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact METRO SmartRecruiters requisition 744000157778959 loaded on 2 Dec 2026 with an active application control and an explicit no-work-experience fresher requirement."
-      }
-    },
-    {
-      "id": "playtolabs-744000162249133",
-      "company": "Playto Labs",
-      "role": "Business Development Associate (Fresher)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000162249133-business-development-associate-fresher-",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher; no prior experience required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact Playto Labs SmartRecruiters requisition 744000162249133 loaded on 2 Dec 2026 with an active application control and explicit no-prior-experience fresher eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Playto Labs",
-        "role": "Business Development Associate (Fresher)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000162249133-business-development-associate-fresher-",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher; no prior experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Playto Labs SmartRecruiters",
-        "desc": "Entry-level pre-sales role researching prospects, qualifying leads and supporting demos.",
-        "elig": "Bachelor’s degree in Business, Marketing, Commerce or related field; no prior experience required and training is provided.",
-        "resp": [
-          "Research prospects and qualify leads.",
-          "Schedule demos and maintain CRM opportunity records.",
-          "Support proposals, follow-ups and product-team coordination."
-        ],
-        "skills": [
-          "Business development",
-          "Pre-sales",
-          "CRM",
-          "Lead qualification",
-          "Client communication",
-          "Market research"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000162249133",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact Playto Labs SmartRecruiters requisition 744000162249133 loaded on 2 Dec 2026 with an active application control and explicit no-prior-experience fresher eligibility."
-      }
-    },
-    {
-      "id": "qad-744000161284809",
-      "company": "QAD",
-      "role": "Apprentice – Engineer",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/qadinc/744000161284809",
-      "cat": "apprenticeship",
-      "slotType": "intern",
-      "expYears": "Fresher apprenticeship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact QAD SmartRecruiters requisition 744000161284809 loaded on 2 Dec 2026 with an active application control and explicit Apprentice and Fresher labels.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "QAD",
-        "role": "Apprentice – Engineer",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/qadinc/744000161284809",
-        "cat": "apprenticeship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Fresher apprenticeship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "QAD SmartRecruiters",
-        "desc": "Engineering apprenticeship performing supervised design, development, testing and documentation.",
-        "elig": "BE/BTech, BSc IT, MSc, BCA or MCA; the posting states Number of years: Fresher and limits eligibility to Mumbai residents.",
-        "resp": [
-          "Develop and maintain QAD application components under supervision.",
-          "Translate analysis into code and perform unit and system testing.",
-          "Maintain technical documentation and participate in code review."
-        ],
-        "skills": [
-          "Java",
-          "C#",
-          "Python",
-          "AWS",
-          "JavaScript",
-          "TypeScript",
-          "Linux",
-          "MongoDB",
-          "MySQL",
-          "Git"
-        ],
-        "workMode": "Initial on-site training",
-        "jobId": "744000161284809",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-02T03:42:00.000Z",
-        "currentVerdict": "official_page_checked_pending_independent_preflight",
-        "officialEvidence": "Exact QAD SmartRecruiters requisition 744000161284809 loaded on 2 Dec 2026 with an active application control and explicit Apprentice and Fresher labels."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     },
     {
       "id": "cloudsek-6200261004",
@@ -1104,7 +778,92 @@
         "currentCheckAt": "2026-12-02T03:42:00.000Z",
         "currentVerdict": "official_page_checked_pending_independent_preflight",
         "officialEvidence": "Exact CloudSEK Greenhouse requisition 6200261004 loaded on 2 Dec 2026 with a live application form, education-year field and Submit application control."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     }
-  ]
+  ],
+  "discoveryAudit": {
+    "priority": {
+      "size": 8,
+      "counts": {
+        "fresherIT": 4,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 2,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 5,
+      "counts": {
+        "fresherIT": 3,
+        "nonIT": 0,
+        "training": 1,
+        "unclassified": 1
+      },
+      "shortfalls": {
+        "fresherIT": 3,
+        "nonIT": 2,
+        "training": 1
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 13,
+    "duplicateExclusions": [
+      {
+        "id": "point72-8893936002",
+        "company": "Point72",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/point72/jobs/8893936002"
+      },
+      {
+        "id": "google-107018346561446598",
+        "company": "Google",
+        "reason": "already_published",
+        "officialUrl": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer"
+      },
+      {
+        "id": "ramboll-744000158460509",
+        "company": "Ramboll",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509"
+      },
+      {
+        "id": "amgtechnology-84257438",
+        "company": "AMG Technology",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/AMGTECHNOLOGY/84257438-entry-level-applications-developer"
+      },
+      {
+        "id": "metro-744000157778959",
+        "company": "METRO / MAKRO",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-"
+      },
+      {
+        "id": "playtolabs-744000162249133",
+        "company": "Playto Labs",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/PlaytoLabs/744000162249133-business-development-associate-fresher-"
+      },
+      {
+        "id": "qad-744000161284809",
+        "company": "QAD",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/qadinc/744000161284809"
+      }
+    ],
+    "excludedCount": 7,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  }
 }
