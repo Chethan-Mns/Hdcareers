@@ -2599,11 +2599,12 @@
     {
       "page": "jobs/cloudsek-sde-intern-frontend.html",
       "batchId": "admin-46804111166",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-02T03:39:15.191407+00:00",
-      "dueAt": "2026-12-02T08:41:26.577435+00:00",
       "claimId": "46843628192",
-      "claimedAt": "2026-12-02T08:41:39.500080+00:00"
+      "claimedAt": "2026-12-02T08:41:39.500080+00:00",
+      "messageId": 784,
+      "deliveredAt": "2026-12-02T08:41:42.300834+00:00"
     }
   ]
 }
