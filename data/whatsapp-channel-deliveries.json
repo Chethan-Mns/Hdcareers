@@ -677,13 +677,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/tss-consultancy-associate-data-research-analyst.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "46834685130",
       "at": "2026-12-02T07:41:28.468893+00:00",
       "telegramMessageId": 783,
       "telegramDeliveredAt": "2026-12-02T07:41:26.577435+00:00",
       "telegramDateIst": "2026-12-02",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqMXLASID71CXo-17cBq53kiM_y2g-Anc",
+      "acceptedAt": "2026-12-02T07:41:36.151144+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
