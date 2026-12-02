@@ -1,7 +1,7 @@
 {
-  "batchId": "2026-12-02-0900-ist",
-  "generatedAt": "2026-12-02T03:42:00.000Z",
-  "updatedAt": "2026-12-02T03:42:00.000Z",
+  "batchId": "2026-12-02-0908-ist",
+  "generatedAt": "2026-12-02T03:38:29.162Z",
+  "updatedAt": "2026-12-02T03:38:29.162Z",
   "status": "reviewing",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
@@ -43,11 +43,11 @@
       ]
     },
     "fallbackEmployersVisited": 19,
-    "distinctEmployersStaged": 20,
-    "stagedCandidates": 20,
+    "distinctEmployersStaged": 13,
+    "stagedCandidates": 13,
     "uniqueExactLiveJobIdsFound": 30,
     "exclusions": {
-      "duplicates": 0,
+      "duplicates": 7,
       "expired": 5,
       "heldOrSourceUnconfirmed": 5,
       "experiencedOrIneligible": 10
@@ -55,26 +55,27 @@
     "deloitte": "Deloitte: verified new fresher-eligible internship reserved — requisition 61998644",
     "categoryCounts": {
       "priority": {
-        "technical": 6,
+        "technical": 4,
         "nonit": 2,
         "internshipOrApprenticeship": 2
       },
       "backup": {
-        "technical": 6,
-        "nonit": 2,
-        "internshipOrApprenticeship": 2
+        "technical": 3,
+        "nonit": 0,
+        "internshipOrApprenticeship": 1,
+        "unclassified": 1
       }
     },
     "categoryShortfalls": {
       "priority": {
-        "technical": 0,
+        "technical": 2,
         "nonit": 0,
         "internshipOrApprenticeship": 0
       },
       "backup": {
-        "technical": 0,
-        "nonit": 0,
-        "internshipOrApprenticeship": 0
+        "technical": 3,
+        "nonit": 2,
+        "internshipOrApprenticeship": 1
       }
     },
     "notes": [
@@ -82,7 +83,9 @@
       "All 20 staged requisition identifiers returned no default-branch repository code-search matches before staging; the independent workflow must still complete the full published, archived, queue and ledger duplicate scrub.",
       "Expired Adobe R159791, NTT R-146793, Ericsson 738277, SGS 744000153652789 and Renesas 744000140755095 postings were excluded.",
       "Experienced, contradictory or non-India roles from Wipro, Arm, SAP, Stantec, Bosch, Western Digital, LEONI, Swappit and Renesas were excluded rather than used as quota padding.",
-      "Blocked or non-requisition-bound Microsoft, Oracle, Franklin Templeton, NVIDIA and Proserv results were held; no current Live assertion was created for them."
+      "Blocked or non-requisition-bound Microsoft, Oracle, Franklin Templeton, NVIDIA and Proserv results were held; no current Live assertion was created for them.",
+      "Independent rank scrub excluded seven previously published requisitions: Point72 8893936002, Google 107018346561446598, Ramboll 744000158460509, AMG Technology 84257438, METRO/MAKRO 744000157778959, Playto Labs 744000162249133 and QAD 744000161284809.",
+      "The earlier same-day publisher attempt selected zero and dispatched nothing because its generatedAt timestamp was ahead of the commit. This is a fresh same-day batch from the deduplicated remainder; no old batch was relabelled and no published data or delivery ledger was edited."
     ]
   },
   "priority": [
@@ -783,87 +786,5 @@
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
       "precheckCheckedAt": "2026-12-02T03:35:48.726125+00:00"
     }
-  ],
-  "discoveryAudit": {
-    "priority": {
-      "size": 8,
-      "counts": {
-        "fresherIT": 4,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 2,
-        "nonIT": 0,
-        "training": 0
-      }
-    },
-    "backup": {
-      "size": 5,
-      "counts": {
-        "fresherIT": 3,
-        "nonIT": 0,
-        "training": 1,
-        "unclassified": 1
-      },
-      "shortfalls": {
-        "fresherIT": 3,
-        "nonIT": 2,
-        "training": 1
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 13,
-    "duplicateExclusions": [
-      {
-        "id": "point72-8893936002",
-        "company": "Point72",
-        "reason": "already_published",
-        "officialUrl": "https://job-boards.greenhouse.io/point72/jobs/8893936002"
-      },
-      {
-        "id": "google-107018346561446598",
-        "company": "Google",
-        "reason": "already_published",
-        "officialUrl": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer"
-      },
-      {
-        "id": "ramboll-744000158460509",
-        "company": "Ramboll",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000158460509"
-      },
-      {
-        "id": "amgtechnology-84257438",
-        "company": "AMG Technology",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/AMGTECHNOLOGY/84257438-entry-level-applications-developer"
-      },
-      {
-        "id": "metro-744000157778959",
-        "company": "METRO / MAKRO",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-"
-      },
-      {
-        "id": "playtolabs-744000162249133",
-        "company": "Playto Labs",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/PlaytoLabs/744000162249133-business-development-associate-fresher-"
-      },
-      {
-        "id": "qad-744000161284809",
-        "company": "QAD",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/qadinc/744000161284809"
-      }
-    ],
-    "excludedCount": 7,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
-  }
+  ]
 }
