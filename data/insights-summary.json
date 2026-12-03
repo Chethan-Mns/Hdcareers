@@ -1,33 +1,33 @@
 {
-  "verifiedThrough": "2 December 2026",
-  "active": 281,
-  "employers": 175,
-  "freshers": 263,
+  "verifiedThrough": "3 December 2026",
+  "active": 287,
+  "employers": 178,
+  "freshers": 269,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 96
+      "count": 98
+    },
+    {
+      "label": "Mumbai",
+      "count": 21
     },
     {
       "label": "Hyderabad",
       "count": 21
     },
     {
-      "label": "Mumbai",
-      "count": 20
+      "label": "Indore",
+      "count": 14
     },
     {
-      "label": "Indore",
-      "count": 13
+      "label": "Gurugram",
+      "count": 11
     },
     {
       "label": "Pune",
       "count": 11
-    },
-    {
-      "label": "Gurugram",
-      "count": 10
     },
     {
       "label": "Noida",
@@ -43,7 +43,13 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 96
+      "count": 98
+    },
+    {
+      "city": "Mumbai",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "count": 21
     },
     {
       "city": "Hyderabad",
@@ -52,28 +58,22 @@
       "count": 21
     },
     {
-      "city": "Mumbai",
-      "lat": 19.076,
-      "lng": 72.8777,
-      "count": 20
-    },
-    {
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
-      "count": 13
+      "count": 14
+    },
+    {
+      "city": "Gurugram",
+      "lat": 28.4595,
+      "lng": 77.0266,
+      "count": 11
     },
     {
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
       "count": 11
-    },
-    {
-      "city": "Gurugram",
-      "lat": 28.4595,
-      "lng": 77.0266,
-      "count": 10
     },
     {
       "city": "Noida",
@@ -158,19 +158,24 @@
       "logo": "assets/company-icons/deloitte-b9f6b19.png"
     },
     {
+      "name": "Endeavor IT Solution",
+      "count": 8,
+      "logo": "assets/company-owner/endeavor-it-solution.png"
+    },
+    {
       "name": "HCLTech",
       "count": 8,
       "logo": "assets/company-icons/hcltech-4735861.png"
     },
     {
-      "name": "Endeavor IT Solution",
-      "count": 7,
-      "logo": "assets/company-owner/endeavor-it-solution.png"
-    },
-    {
       "name": "Google",
       "count": 6,
       "logo": "assets/company-approved/google-owner-20261019.svg"
+    },
+    {
+      "name": "Playto Labs",
+      "count": 5,
+      "logo": "assets/company-icons/playto-labs-0ba3a42-e71d639822.svg"
     },
     {
       "name": "Cognizant",
@@ -181,11 +186,6 @@
       "name": "Capgemini",
       "count": 4,
       "logo": "assets/company-icons/capgemini-10eefd0.png"
-    },
-    {
-      "name": "Playto Labs",
-      "count": 4,
-      "logo": "assets/company-icons/playto-labs-0ba3a42-e71d639822.svg"
     },
     {
       "name": "Qualcomm",
@@ -205,7 +205,7 @@
     },
     {
       "label": "SQL",
-      "count": 42
+      "count": 43
     },
     {
       "label": "Java",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Communication",
-      "count": 31
+      "count": 33
     },
     {
       "label": "REST APIs",
@@ -221,7 +221,7 @@
     },
     {
       "label": "JavaScript",
-      "count": 25
+      "count": 26
     },
     {
       "label": "Git",
@@ -236,15 +236,15 @@
       "count": 19
     },
     {
+      "label": "Documentation",
+      "count": 16
+    },
+    {
       "label": "Excel",
       "count": 15
     },
     {
       "label": "C++",
-      "count": 15
-    },
-    {
-      "label": "Documentation",
       "count": 15
     },
     {
@@ -259,19 +259,19 @@
   "categories": [
     {
       "label": "it",
-      "count": 142
+      "count": 144
     },
     {
       "label": "nonit",
-      "count": 71
+      "count": 73
     },
     {
       "label": "internship",
-      "count": 53
+      "count": 54
     },
     {
       "label": "apprenticeship",
-      "count": 7
+      "count": 8
     },
     {
       "label": "experienced",
@@ -473,6 +473,10 @@
     },
     {
       "date": "2026-12-02",
+      "count": 6
+    },
+    {
+      "date": "2026-12-03",
       "count": 6
     }
   ]
