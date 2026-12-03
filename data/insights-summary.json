@@ -1,8 +1,8 @@
 {
   "verifiedThrough": "3 December 2026",
-  "active": 287,
+  "active": 288,
   "employers": 178,
-  "freshers": 269,
+  "freshers": 270,
   "experienced": 15,
   "locations": [
     {
@@ -143,6 +143,11 @@
       "logo": "assets/company-approved/ey.webp"
     },
     {
+      "name": "Deloitte",
+      "count": 11,
+      "logo": "assets/company-icons/deloitte-b9f6b19.png"
+    },
+    {
       "name": "Accenture",
       "count": 11,
       "logo": "assets/company-icons/accenture-05dffab.png"
@@ -151,11 +156,6 @@
       "name": "Amazon",
       "count": 11,
       "logo": "assets/company-approved/amazon-owner-20261019.png"
-    },
-    {
-      "name": "Deloitte",
-      "count": 10,
-      "logo": "assets/company-icons/deloitte-b9f6b19.png"
     },
     {
       "name": "Endeavor IT Solution",
@@ -267,7 +267,7 @@
     },
     {
       "label": "internship",
-      "count": 54
+      "count": 55
     },
     {
       "label": "apprenticeship",
@@ -477,7 +477,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 6
+      "count": 7
     }
   ]
 }
