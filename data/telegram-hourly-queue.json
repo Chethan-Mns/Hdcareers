@@ -2660,9 +2660,11 @@
     {
       "page": "jobs/arista-networks-internal-audit-intern.html",
       "batchId": "admin-47028410325",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-03T03:32:26.699741+00:00",
-      "dueAt": "2026-12-03T08:34:31.263601+00:00"
+      "dueAt": "2026-12-03T08:34:31.263601+00:00",
+      "claimId": "47067741501",
+      "claimedAt": "2026-12-03T08:34:43.833327+00:00"
     },
     {
       "page": "jobs/deloitte-tax-intern-income-tax-laws.html",
