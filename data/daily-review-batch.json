@@ -1,7 +1,7 @@
 {
   "batchId": "2026-12-03-0900-ist",
   "generatedAt": "2026-12-03T03:31:43.008Z",
-  "updatedAt": "2026-12-03T03:31:43.008Z",
+  "updatedAt": "2026-12-03T05:24:25.801Z",
   "status": "reviewing",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
@@ -307,7 +307,7 @@
       "cat": "internship",
       "slotType": "internship",
       "expYears": "Graduate/fresher with no prior experience accepted",
-      "reviewedStatus": "unreviewed",
+      "reviewedStatus": "live",
       "verificationVerdict": "pending_source_preflight",
       "verificationReason": "Exact Deloitte South Asia requisition 60807444 loaded today with Apply now and explicitly accepts graduate freshers with no prior experience.",
       "postedDate": "Not Specified",
@@ -321,7 +321,7 @@
         "expYears": "Graduate/fresher with no prior experience accepted",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
-        "status": "unreviewed",
+        "status": "active",
         "sourceName": "Deloitte South Asia Careers",
         "desc": "Business Tax internship supporting preparation and review of US individual tax returns and related tax documentation.",
         "elig": "Graduate with B.Com or BBM and a basic understanding of US individual tax returns; freshers with no prior experience are accepted.",
@@ -339,7 +339,10 @@
         ],
         "workMode": "On-site",
         "jobId": "60807444",
-        "postedDate": "Not Specified"
+        "postedDate": "Not Specified",
+        "manualLiveVerifiedAt": "2026-12-03T05:24:25.772Z",
+        "browserVerifiedAt": "2026-12-03T05:24:25.772Z",
+        "verifiedDate": "3 Dec 2026"
       },
       "sourceEvidence": {
         "currentCheckAt": "2026-12-03T03:31:43.008Z",
@@ -348,7 +351,9 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00",
+      "reviewedAt": "2026-12-03T05:24:25.772Z",
+      "reviewedBy": "HD Careers Admin"
     },
     {
       "id": "highlevel-27767814-2186-4ec1-94c0-a37f9df286c5",
