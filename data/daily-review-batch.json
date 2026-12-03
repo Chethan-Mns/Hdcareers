@@ -1,8 +1,8 @@
 {
   "batchId": "2026-12-03-0900-ist",
   "generatedAt": "2026-12-03T03:31:43.008Z",
-  "updatedAt": "2026-12-03T05:24:25.801Z",
-  "status": "reviewing",
+  "updatedAt": "2026-12-03T05:24:40.739Z",
+  "status": "submitted",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
     "watchlistCoverage": {
@@ -664,5 +664,20 @@
     "excludedCount": 1,
     "needsFreshDiscovery": true,
     "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  },
+  "submittedAt": "2026-12-03T05:24:40.739Z",
+  "publication": {
+    "candidateIds": [
+      "deloitte-60807444"
+    ],
+    "companies": [
+      "Deloitte"
+    ],
+    "urls": [
+      "https://southasiacareers.deloitte.com/job/Bengaluru-Tax-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/60807444/"
+    ],
+    "requestId": "d9b1c546339ce5f9194dada9",
+    "count": 1,
+    "submittedAt": "2026-12-03T05:24:40.739Z"
   }
 }
