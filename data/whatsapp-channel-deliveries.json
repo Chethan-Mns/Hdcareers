@@ -773,13 +773,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/deloitte-tax-intern-income-tax-laws.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47077423824",
       "at": "2026-12-03T09:35:10.791795+00:00",
       "telegramMessageId": 791,
       "telegramDeliveredAt": "2026-12-03T09:35:08.420820+00:00",
       "telegramDateIst": "2026-12-03",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrF90khBwZnnbA-19EBq53kiM_y2g-An8",
+      "acceptedAt": "2026-12-03T09:35:20.119754+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
