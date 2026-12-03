@@ -737,13 +737,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/highlevel-marketing-operations-apprentice.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47051003197",
       "at": "2026-12-03T06:34:18.588990+00:00",
       "telegramMessageId": 788,
       "telegramDeliveredAt": "2026-12-03T06:34:16.391104+00:00",
       "telegramDateIst": "2026-12-03",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoFvfYHUaFLmH8-1w0Bq53kiM_y2g-Anw",
+      "acceptedAt": "2026-12-03T06:34:25.900556+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
