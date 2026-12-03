@@ -136,9 +136,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Point72 Greenhouse requisition 8893939002 was returned in the current official ATS inventory for Bengaluru and explicitly targets 2026 engineering graduates."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "unsure",
+      "precheckReason": "URLError; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "endeavor-743999658680466",
@@ -188,9 +188,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact SmartRecruiters requisition 743999658680466 loaded during the current run with an active application control and explicitly states fresher eligibility."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "prepsmarter-743999665738758",
@@ -242,61 +242,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact SmartRecruiters requisition 743999665738758 loaded with its active application control and a title explicitly welcoming freshers."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
-    },
-    {
-      "id": "ey-1752209",
-      "company": "EY",
-      "role": "Analyst – Transfer Pricing",
-      "loc": "New Delhi, India",
-      "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-national-tax-itts-transfer-pricing-new-delhi-nati-110037/1446494833",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0–1 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact EY requisition 1752209 loaded during the current run with Apply now, dated 11 Nov 2026, and explicitly states 0–1 years.",
-      "postedDate": "2026-11-11",
-      "job": {
-        "company": "EY",
-        "role": "Analyst – Transfer Pricing",
-        "loc": "New Delhi, India",
-        "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-national-tax-itts-transfer-pricing-new-delhi-nati-110037/1446494833",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "0–1 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Entry-level tax role supporting transfer-pricing analysis, benchmarking, documentation and compliance work for client engagements.",
-        "elig": "Bachelor of Commerce or Post Graduate Diploma in Management with zero to one year of relevant experience.",
-        "resp": [
-          "Support transfer-pricing benchmarking and economic analysis.",
-          "Prepare documentation and assist with compliance requirements.",
-          "Analyze financial statements and business ratios."
-        ],
-        "skills": [
-          "Financial statements",
-          "Transfer pricing",
-          "Ratio analysis",
-          "Documentation",
-          "Microsoft Excel"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "1752209",
-        "postedDate": "2026-11-11"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-03T03:31:43.008Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "Exact EY requisition 1752209 loaded during the current run with Apply now, dated 11 Nov 2026, and explicitly states 0–1 years."
-      },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "playtolabs-744000164124850",
@@ -346,9 +294,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact SmartRecruiters requisition 744000164124850 loaded with active application controls and explicitly states freshers only and no prior experience required."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "deloitte-60807444",
@@ -398,9 +346,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Deloitte South Asia requisition 60807444 loaded today with Apply now and explicitly accepts graduate freshers with no prior experience."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "highlevel-27767814-2186-4ec1-94c0-a37f9df286c5",
@@ -451,9 +399,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact HighLevel Lever requisition was returned in the current official ATS inventory for India as a six-month entry-level apprenticeship."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     }
   ],
   "backup": [
@@ -505,9 +453,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Accor SmartRecruiters requisition 744000163842109 loaded today with an active application control and states 0–1 years."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "weloglobal-affa98bf-9d49-4b66-b57b-aae2c8f1c89c",
@@ -557,9 +505,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Welo Global Lever application route was returned in the current ATS search for Gurugram and states zero to two years of experience."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "arista-744000161218939",
@@ -609,9 +557,9 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Arista SmartRecruiters requisition 744000161218939 loaded with active application controls and explicitly accepts fresh graduates with 0–1 year."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     },
     {
       "id": "weekday-ad3f0bf2-d7e7-4efd-875b-56bc2f2b911f",
@@ -661,9 +609,55 @@
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Exact Weekday Lever requisition was returned in the current official ATS search for India as an internship accepting zero to two years."
       },
-      "precheckStatus": "pending",
-      "precheckReason": "Fresh exact official/ATS route found; repository workflow must independently confirm source-active availability.",
-      "precheckCheckedAt": null
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-03T03:31:55.487781+00:00"
     }
-  ]
+  ],
+  "discoveryAudit": {
+    "priority": {
+      "size": 6,
+      "counts": {
+        "fresherIT": 3,
+        "nonIT": 1,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 3,
+        "nonIT": 1,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 4,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 10,
+    "duplicateExclusions": [
+      {
+        "id": "ey-1752209",
+        "company": "EY",
+        "reason": "already_published",
+        "officialUrl": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-national-tax-itts-transfer-pricing-new-delhi-nati-110037/1446494833"
+      }
+    ],
+    "excludedCount": 1,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  }
 }
