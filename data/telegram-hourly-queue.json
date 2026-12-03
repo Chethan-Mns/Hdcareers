@@ -2650,9 +2650,11 @@
     {
       "page": "jobs/accor-guest-service-associate-ibis-mumbai-bkc.html",
       "batchId": "admin-47028410325",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-03T03:32:26.699741+00:00",
-      "dueAt": "2026-12-03T07:34:16.391104+00:00"
+      "dueAt": "2026-12-03T07:34:16.391104+00:00",
+      "claimId": "47059010671",
+      "claimedAt": "2026-12-03T07:34:28.532560+00:00"
     },
     {
       "page": "jobs/arista-networks-internal-audit-intern.html",
