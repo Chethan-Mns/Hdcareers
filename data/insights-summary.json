@@ -1,17 +1,17 @@
 {
-  "verifiedThrough": "3 December 2026",
-  "active": 288,
-  "employers": 178,
-  "freshers": 270,
+  "verifiedThrough": "4 December 2026",
+  "active": 293,
+  "employers": 182,
+  "freshers": 275,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 98
+      "count": 97
     },
     {
       "label": "Mumbai",
-      "count": 21
+      "count": 22
     },
     {
       "label": "Hyderabad",
@@ -23,11 +23,11 @@
     },
     {
       "label": "Gurugram",
-      "count": 11
+      "count": 12
     },
     {
       "label": "Pune",
-      "count": 11
+      "count": 12
     },
     {
       "label": "Noida",
@@ -43,13 +43,13 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 98
+      "count": 97
     },
     {
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 21
+      "count": 22
     },
     {
       "city": "Hyderabad",
@@ -67,13 +67,13 @@
       "city": "Gurugram",
       "lat": 28.4595,
       "lng": 77.0266,
-      "count": 11
+      "count": 12
     },
     {
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
-      "count": 11
+      "count": 12
     },
     {
       "city": "Noida",
@@ -88,6 +88,12 @@
       "count": 7
     },
     {
+      "city": "Navi Mumbai",
+      "lat": 19.033,
+      "lng": 73.0297,
+      "count": 6
+    },
+    {
       "city": "Delhi",
       "lat": 28.6139,
       "lng": 77.209,
@@ -97,12 +103,6 @@
       "city": "Kolkata",
       "lat": 22.5726,
       "lng": 88.3639,
-      "count": 5
-    },
-    {
-      "city": "Navi Mumbai",
-      "lat": 19.033,
-      "lng": 73.0297,
       "count": 5
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "label": "SQL",
-      "count": 43
+      "count": 44
     },
     {
       "label": "Java",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Communication",
-      "count": 33
+      "count": 34
     },
     {
       "label": "REST APIs",
@@ -225,15 +225,15 @@
     },
     {
       "label": "Git",
-      "count": 21
+      "count": 20
     },
     {
       "label": "Problem solving",
-      "count": 21
+      "count": 20
     },
     {
       "label": "Linux",
-      "count": 19
+      "count": 18
     },
     {
       "label": "Documentation",
@@ -245,7 +245,7 @@
     },
     {
       "label": "C++",
-      "count": 15
+      "count": 14
     },
     {
       "label": "HTML",
@@ -259,19 +259,19 @@
   "categories": [
     {
       "label": "it",
-      "count": 144
+      "count": 146
     },
     {
       "label": "nonit",
-      "count": 73
+      "count": 75
     },
     {
       "label": "internship",
-      "count": 55
+      "count": 57
     },
     {
       "label": "apprenticeship",
-      "count": 8
+      "count": 7
     },
     {
       "label": "experienced",
@@ -465,7 +465,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 3
+      "count": 2
     },
     {
       "date": "2026-12-01",
@@ -478,6 +478,10 @@
     {
       "date": "2026-12-03",
       "count": 7
+    },
+    {
+      "date": "2026-12-04",
+      "count": 6
     }
   ]
 }
