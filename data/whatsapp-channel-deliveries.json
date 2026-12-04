@@ -809,13 +809,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/sutherland-associate-international-voice-process.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47275574763",
       "at": "2026-12-04T05:40:31.222790+00:00",
       "telegramMessageId": 794,
       "telegramDeliveredAt": "2026-12-04T05:40:29.425380+00:00",
       "telegramDateIst": "2026-12-04",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspZ7AE2W1UndoA-13YBq53kiM_y2g-AoI",
+      "acceptedAt": "2026-12-04T05:40:38.711493+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
