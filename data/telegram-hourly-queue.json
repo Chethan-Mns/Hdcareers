@@ -2711,25 +2711,26 @@
     {
       "page": "jobs/weekday-talent-engagement-associate-outbound-recruiting.html",
       "batchId": "admin-47260715186",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-04T03:38:59.639974+00:00",
-      "dueAt": "2026-12-04T06:40:29.425380+00:00",
       "claimId": "47283157022",
-      "claimedAt": "2026-12-04T06:40:40.795964+00:00"
+      "claimedAt": "2026-12-04T06:40:40.795964+00:00",
+      "messageId": 795,
+      "deliveredAt": "2026-12-04T06:40:52.273858+00:00"
     },
     {
       "page": "jobs/sajix-software-solution-business-intelligence-analyst-intern.html",
       "batchId": "admin-47260715186",
       "status": "pending",
       "queuedAt": "2026-12-04T03:38:59.639974+00:00",
-      "dueAt": "2026-12-04T07:40:29.425380+00:00"
+      "dueAt": "2026-12-04T07:40:52.273858+00:00"
     },
     {
       "page": "jobs/optimized-infotech-digital-marketing-trainee-internship.html",
       "batchId": "admin-47260715186",
       "status": "pending",
       "queuedAt": "2026-12-04T03:38:59.639974+00:00",
-      "dueAt": "2026-12-04T08:40:29.425380+00:00"
+      "dueAt": "2026-12-04T08:40:52.273858+00:00"
     }
   ]
 }
