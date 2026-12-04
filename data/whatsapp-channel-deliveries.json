@@ -785,13 +785,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/submer-junior-electrical-engineer-data-centre.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47260715186",
       "at": "2026-12-04T03:40:00.324790+00:00",
       "telegramMessageId": 792,
       "telegramDeliveredAt": "2026-12-04T03:39:58.487268+00:00",
       "telegramDateIst": "2026-12-04",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psofk642Jh1YIz8-15sBq53kiM_y2g-AoA",
+      "acceptedAt": "2026-12-04T03:40:07.971411+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
