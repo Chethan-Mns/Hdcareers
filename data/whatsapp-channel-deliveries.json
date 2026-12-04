@@ -821,13 +821,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/weekday-talent-engagement-associate-outbound-recruiting.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47283157022",
       "at": "2026-12-04T06:40:53.794381+00:00",
       "telegramMessageId": 795,
       "telegramDeliveredAt": "2026-12-04T06:40:52.273858+00:00",
       "telegramDateIst": "2026-12-04",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrKiuOGIAm_cro-1.UBq53kiM_y2g-AoM",
+      "acceptedAt": "2026-12-04T06:41:02.478502+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
