@@ -2741,18 +2741,20 @@
     {
       "page": "jobs/crimson-co-programmer.html",
       "batchId": "admin-47474585216",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-05T03:41:03.844387+00:00",
       "dueAt": "2026-12-05T03:41:03.844387+00:00",
       "claimId": "47474585216",
-      "claimedAt": "2026-12-05T03:41:37.795823+00:00"
+      "claimedAt": "2026-12-05T03:41:37.795823+00:00",
+      "messageId": 798,
+      "deliveredAt": "2026-12-05T03:42:10.764961+00:00"
     },
     {
       "page": "jobs/onedirect-associate-client-care.html",
       "batchId": "admin-47474585216",
       "status": "pending",
       "queuedAt": "2026-12-05T03:41:03.844387+00:00",
-      "dueAt": "2026-12-05T04:41:03.844387+00:00"
+      "dueAt": "2026-12-05T04:42:10.764961+00:00"
     }
   ]
 }
