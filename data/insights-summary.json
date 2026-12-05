@@ -1,17 +1,17 @@
 {
-  "verifiedThrough": "4 December 2026",
-  "active": 293,
-  "employers": 182,
-  "freshers": 275,
+  "verifiedThrough": "5 December 2026",
+  "active": 295,
+  "employers": 184,
+  "freshers": 277,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 97
+      "count": 98
     },
     {
       "label": "Mumbai",
-      "count": 22
+      "count": 23
     },
     {
       "label": "Hyderabad",
@@ -43,13 +43,13 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 97
+      "count": 98
     },
     {
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 22
+      "count": 23
     },
     {
       "city": "Hyderabad",
@@ -201,11 +201,11 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 56
+      "count": 57
     },
     {
       "label": "SQL",
-      "count": 44
+      "count": 45
     },
     {
       "label": "Java",
@@ -259,7 +259,7 @@
   "categories": [
     {
       "label": "it",
-      "count": 146
+      "count": 148
     },
     {
       "label": "nonit",
@@ -482,6 +482,10 @@
     {
       "date": "2026-12-04",
       "count": 6
+    },
+    {
+      "date": "2026-12-05",
+      "count": 2
     }
   ]
 }
