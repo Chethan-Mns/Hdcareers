@@ -1,14 +1,14 @@
 {
-  "batchId": "2026-12-04-0900-ist",
-  "generatedAt": "2026-12-04T03:34:00.000Z",
-  "updatedAt": "2026-12-04T03:34:00.000Z",
+  "batchId": "2026-12-05-0900-ist",
+  "generatedAt": "2026-12-05T03:40:00.000Z",
+  "updatedAt": "2026-12-05T03:40:00.000Z",
   "status": "reviewing",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
     "watchlistCoverage": {
-      "visited": 31,
-      "notVisited": 56,
-      "blocked": 5,
+      "visited": 7,
+      "notVisited": 80,
+      "blocked": 3,
       "visitedEmployers": [
         "Deloitte",
         "KPMG",
@@ -16,44 +16,20 @@
         "PwC",
         "Accenture",
         "Cognizant",
-        "Capgemini",
-        "Infosys",
-        "TCS",
-        "Tech Mahindra",
-        "Wipro",
-        "HCLTech",
-        "IBM",
-        "Oracle",
-        "SAP",
-        "Cisco",
-        "Intel",
-        "Microsoft",
-        "Amazon",
-        "Google",
-        "Adobe",
-        "Qualcomm",
-        "Nokia",
-        "Ericsson",
-        "Siemens",
-        "Bosch",
-        "Citi",
-        "Barclays",
-        "NTT DATA",
-        "NVIDIA",
-        "GE HealthCare"
+        "Capgemini"
       ]
     },
-    "fallbackEmployersVisited": 24,
-    "distinctEmployersStaged": 11,
-    "stagedCandidates": 11,
-    "uniqueExactLiveJobIdsFound": 23,
+    "fallbackEmployersVisited": 28,
+    "distinctEmployersStaged": 13,
+    "stagedCandidates": 13,
+    "uniqueExactLiveJobIdsFound": 26,
     "exclusions": {
-      "duplicates": 12,
+      "duplicates": 13,
       "expired": 1,
-      "heldOrSourceUnconfirmed": 5,
-      "experiencedOrIneligible": 14
+      "heldOrSourceUnconfirmed": 8,
+      "experiencedOrIneligible": 17
     },
-    "deloitte": "Deloitte: verified new fresher-eligible internship reserved — requisition route 62020444 / job requisition ID 115624",
+    "deloitte": "Deloitte: verified new fresher-eligible internship reserved — requisition 62038144",
     "categoryCounts": {
       "priority": {
         "technical": 3,
@@ -61,7 +37,7 @@
         "internshipOrApprenticeship": 2
       },
       "backup": {
-        "technical": 0,
+        "technical": 2,
         "nonit": 2,
         "internshipOrApprenticeship": 2
       }
@@ -73,447 +49,661 @@
         "internshipOrApprenticeship": 0
       },
       "backup": {
-        "technical": 6,
+        "technical": 4,
         "nonit": 0,
         "internshipOrApprenticeship": 0
       }
     },
     "notes": [
-      "The retired 20 October sample and the 3 December batch were not reused.",
-      "Candidates already present in data/jobs.json, prior review records or delivery manifests were excluded before staging.",
-      "The SAP IT Business Systeme internship 744000164034508 displayed an explicit expired notice and was excluded.",
-      "Western Digital and Bosch fresher listings found during discovery were outside India and were not used to pad India quotas.",
-      "Weekday remains pending independent source preflight because the ATS inventory was current but direct page retrieval was inconclusive.",
-      "No internship, trainee or apprenticeship was used to fill a technical full-time slot."
+      "The retired 20 October sample and all previously published exact requisitions were excluded.",
+      "Exact URLs and requisition IDs were checked against current data/jobs.json and repository search for active/archived review records before staging.",
+      "The Ramboll Tekla Moduler / Designer role displayed an explicit expired notice and was excluded.",
+      "Previously published exact requisitions found during discovery included Hevo SDE I, EJOBS Software Engineer, Playto Labs BDR, Fretron Technical Engineer, AMG Entry Level Applications Developer, VizExperts QA Engineer, Ignatiuz Junior Web Developer, Cognizant PE Accounts Payable 00071060591, Capgemini CA Fresher 1447602933 and EY Transfer Pricing 1431351433.",
+      "Accenture AIOC-S01665810 redirected to a generic search page, so it was held rather than treated as live or expired.",
+      "Foreign roles without clear India/international applicant support and roles requiring at least one year were withheld.",
+      "No internship, apprenticeship or trainee role was used to fill a technical full-time slot.",
+      "Only the downstream selector may mark source-active and choose jobs for publication after independent source, content, duplicate and idempotency checks."
     ]
   },
   "priority": [
     {
-      "id": "submer-4948930101",
-      "company": "Submer",
-      "role": "Junior Electrical Engineer – Data Centre",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://job-boards.greenhouse.io/submer/jobs/4948930101",
+      "id": "eurofins-744000161242645",
+      "company": "Eurofins",
+      "role": "Junior Financial Systems Support Engineer (IT Product Support)",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.smartrecruiters.com/Eurofins/744000161242645-it-product-support",
       "cat": "it",
       "slotType": "it",
-      "expYears": "0–2 years; fresh graduates with internships encouraged",
+      "expYears": "Fresher / 0–1 year",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Submer Greenhouse requisition loaded on 4 December 2026 with an Apply control, Mumbai location and explicit 0–2 years/fresh-graduate eligibility.",
+      "verificationReason": "The exact Eurofins SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states Fresher / 0–1 Year, identifies Bengaluru and exposes the application control.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Submer",
-        "role": "Junior Electrical Engineer – Data Centre",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://job-boards.greenhouse.io/submer/jobs/4948930101",
+        "company": "Eurofins",
+        "role": "Junior Financial Systems Support Engineer (IT Product Support)",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/Eurofins/744000161242645-it-product-support",
         "cat": "it",
         "expType": "fresher",
-        "expYears": "0–2 years; fresh graduates with internships encouraged",
+        "expYears": "Fresher / 0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Submer Greenhouse",
-        "desc": "Junior engineering role supporting electrical design, commissioning and delivery of liquid-cooled data-centre infrastructure.",
-        "elig": "BE/B.Tech in Electrical Engineering or a related stream; fresh graduates with relevant internships may apply. ETAP knowledge is mandatory.",
+        "sourceName": "Eurofins SmartRecruiters",
+        "desc": "Entry-level application-support role for the IBM Cognos financial systems stack, combining incident support, reporting, maintenance and basic troubleshooting.",
+        "elig": "Bachelor’s degree in Computer Science, IT, Computer Applications, Finance, Accounting or a related discipline; fresh graduates are encouraged to apply.",
         "resp": [
-          "Prepare electrical layouts, SLDs and panel documentation.",
-          "Support load calculations, protection coordination and commissioning.",
-          "Coordinate with mechanical, controls, manufacturing and project teams."
+          "Assist with user queries, incidents and data discrepancies across Cognos applications.",
+          "Maintain support trackers, documentation and basic reports.",
+          "Support testing, routine maintenance and basic scripting under guidance."
         ],
         "skills": [
-          "Electrical design",
-          "ETAP",
-          "AutoCAD",
-          "LV distribution",
-          "Commissioning"
-        ],
-        "workMode": "Hybrid-friendly",
-        "jobId": "4948930101",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Submer Greenhouse requisition loaded on 4 December 2026 with an Apply control, Mumbai location and explicit 0–2 years/fresh-graduate eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
-    },
-    {
-      "id": "weloglobal-0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "company": "Welo Global",
-      "role": "Associate Testing QA Engineer",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12/apply",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0–1 year option accepted",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Welo Global Lever application form loaded on 4 December 2026, accepted submissions and provided a 0–1 year testing-experience choice for the Gurugram full-time role.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Welo Global",
-        "role": "Associate Testing QA Engineer",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12/apply",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "0–1 year option accepted",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Welo Global Lever",
-        "desc": "Entry-level testing role covering functional, regression, system-level and automation quality assurance for localized software.",
-        "elig": "Applicants able to work from the Gurugram office with zero to one year of testing experience may apply.",
-        "resp": [
-          "Execute functional, regression and system testing.",
-          "Prepare test cases and test plans.",
-          "Use scripting and defect evidence to support quality assurance."
-        ],
-        "skills": [
-          "Functional testing",
-          "Regression testing",
-          "Test cases",
-          "Automation testing",
-          "Scripting"
+          "SQL fundamentals",
+          "IBM Cognos",
+          "Excel",
+          "Application support",
+          "Troubleshooting"
         ],
         "workMode": "On-site",
-        "jobId": "0628962f-fd19-4bf9-92f0-d067e8115a12",
+        "jobId": "744000161242645",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Welo Global Lever application form loaded on 4 December 2026, accepted submissions and provided a 0–1 year testing-experience choice for the Gurugram full-time role."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
+        "officialEvidence": "The exact Eurofins SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states Fresher / 0–1 Year, identifies Bengaluru and exposes the application control."
+      }
     },
     {
-      "id": "deloitte-62020444",
-      "company": "Deloitte",
-      "role": "Intern – Income Tax Laws",
+      "id": "crimson-743999702056345",
+      "company": "Crimson & Co",
+      "role": "Programmer",
       "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/62020444/",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Graduate/fresher with no prior experience accepted",
+      "apply": "https://jobs.smartrecruiters.com/CrimsonAndCo/743999702056345-programmer",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–2 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Deloitte South Asia requisition loaded on 4 December 2026 with Apply now, requisition ID 115624 and explicit graduate/fresher no-prior-experience eligibility.",
+      "verificationReason": "The exact Crimson & Co SmartRecruiters requisition loaded on 5 December 2026 with an application control, Mumbai-office context and explicit 0–2 years eligibility.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Deloitte",
-        "role": "Intern – Income Tax Laws",
+        "company": "Crimson & Co",
+        "role": "Programmer",
         "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/62020444/",
+        "apply": "https://jobs.smartrecruiters.com/CrimsonAndCo/743999702056345-programmer",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Crimson & Co SmartRecruiters",
+        "desc": "Junior programmer role building internal tools, dashboards, reporting automation and RPA solutions for consulting operations.",
+        "elig": "BE/B.Tech in Computer Science or MCA; 0–2 years of experience with emphasis on .NET/C#; SQL knowledge required.",
+        "resp": [
+          "Build and improve internal tools, dashboards and reporting utilities.",
+          "Participate in requirements, development, testing, review and deployment.",
+          "Support RPA projects and translate business needs into programmable logic."
+        ],
+        "skills": [
+          "C#/.NET",
+          "SQL",
+          "Python",
+          "Power BI",
+          "RPA"
+        ],
+        "workMode": "On-site",
+        "jobId": "743999702056345",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Crimson & Co SmartRecruiters requisition loaded on 5 December 2026 with an application control, Mumbai-office context and explicit 0–2 years eligibility."
+      }
+    },
+    {
+      "id": "coral-future-743999883774148",
+      "company": "Coral Future",
+      "role": "Climate Change Associate",
+      "loc": "India",
+      "apply": "https://jobs.smartrecruiters.com/CoralFuture/743999883774148-climate-change-associate",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Fresh graduates encouraged; 2–5 years is a plus, not required",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Coral Future SmartRecruiters requisition loaded on 5 December 2026 as Full-time and India-based, explicitly encourages fresh graduates and exposes the application control.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Coral Future",
+        "role": "Climate Change Associate",
+        "loc": "India",
+        "apply": "https://jobs.smartrecruiters.com/CoralFuture/743999883774148-climate-change-associate",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Fresh graduates encouraged; 2–5 years is a plus, not required",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Coral Future SmartRecruiters",
+        "desc": "Technical climate-project role covering emission-reduction project documentation, analysis, verification and international standards.",
+        "elig": "University degree in Engineering, Science, Economics or a related field; fresh graduates are expressly encouraged to apply.",
+        "resp": [
+          "Prepare technical project documents, feasibility studies and monitoring reports.",
+          "Support validation, registration, verification and issuance cycles for emission-reduction projects.",
+          "Conduct technical and financial analysis and coordinate with project stakeholders."
+        ],
+        "skills": [
+          "Technical writing",
+          "Climate standards",
+          "Project analysis",
+          "Research",
+          "Stakeholder coordination"
+        ],
+        "workMode": "India-based; travel required",
+        "jobId": "743999883774148",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Coral Future SmartRecruiters requisition loaded on 5 December 2026 as Full-time and India-based, explicitly encourages fresh graduates and exposes the application control."
+      }
+    },
+    {
+      "id": "cognizant-00071055731",
+      "company": "Cognizant",
+      "role": "PE – Accounts Payable",
+      "loc": "Pune, Maharashtra, India",
+      "apply": "https://careers.cognizant.com/india-en/jobs/00071055731/pe-accounts-payable/",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Fresher / entry level",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Cognizant’s exact official India requisition was indexed as current during the 5 December 2026 check and explicitly describes an entry-level fresher accounts-payable role in Pune; direct rendering was inconclusive, so downstream source preflight remains mandatory.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Cognizant",
+        "role": "PE – Accounts Payable",
+        "loc": "Pune, Maharashtra, India",
+        "apply": "https://careers.cognizant.com/india-en/jobs/00071055731/pe-accounts-payable/",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "Fresher / entry level",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Cognizant Careers",
+        "desc": "Entry-level procure-to-pay role supporting invoice processing, employee expense validation and accurate payment operations.",
+        "elig": "Fresher role on Cognizant’s official India careers route; candidates need finance-operations accuracy, English communication and working knowledge of office tools.",
+        "resp": [
+          "Process and validate invoices and supporting documents.",
+          "Support procure-to-pay controls and timely payment execution.",
+          "Coordinate with stakeholders to resolve payment and documentation issues."
+        ],
+        "skills": [
+          "Accounts payable",
+          "Invoice processing",
+          "MS Office",
+          "Communication",
+          "Attention to detail"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "00071055731",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Cognizant’s exact official India requisition was indexed as current during the 5 December 2026 check and explicitly describes an entry-level fresher accounts-payable role in Pune; direct rendering was inconclusive, so downstream source preflight remains mandatory."
+      }
+    },
+    {
+      "id": "pwc-197771WD",
+      "company": "PwC India",
+      "role": "Associate – CA Fresher – TC",
+      "loc": "India",
+      "apply": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Associate-CA-fresher-TC_197771WD",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "CA Fresher",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact PwC Workday requisition for Associate – CA fresher – TC was present in current official search results on 5 December 2026; page text was not renderable, so it is staged pending independent source and editorial preflight.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "PwC India",
+        "role": "Associate – CA Fresher – TC",
+        "loc": "India",
+        "apply": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Associate-CA-fresher-TC_197771WD",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "CA Fresher",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "PwC Workday",
+        "desc": "Associate opportunity for newly qualified Chartered Accountants within PwC India’s experienced-careers channel.",
+        "elig": "Qualified Chartered Accountant applying as a fresher; exact detailed degree/batch restrictions must pass downstream source preflight.",
+        "resp": [
+          "Support assigned assurance, tax or consulting workstreams at associate level.",
+          "Prepare accurate analysis and documentation for review.",
+          "Work collaboratively with engagement teams and follow PwC professional standards."
+        ],
+        "skills": [
+          "Accounting",
+          "Financial analysis",
+          "Documentation",
+          "Professional communication",
+          "Teamwork"
+        ],
+        "workMode": "Not Specified",
+        "jobId": "197771WD",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact PwC Workday requisition for Associate – CA fresher – TC was present in current official search results on 5 December 2026; page text was not renderable, so it is staged pending independent source and editorial preflight."
+      }
+    },
+    {
+      "id": "deloitte-62038144",
+      "company": "Deloitte",
+      "role": "Intern – Financial Accounts",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Financial-Accounts-Bengaluru-Finance-%26-Accounts/62038144/",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "Fresher or prior internship exposure",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Deloitte South Asia requisition loaded on 5 December 2026 with Apply now controls, Bengaluru location, internship type and explicit fresher/recent-graduate eligibility.",
+      "postedDate": "02 Dec 2026",
+      "job": {
+        "company": "Deloitte",
+        "role": "Intern – Financial Accounts",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Financial-Accounts-Bengaluru-Finance-%26-Accounts/62038144/",
         "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Graduate/fresher with no prior experience accepted",
+        "expType": "internship",
+        "expYears": "Fresher or prior internship exposure",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Deloitte South Asia Careers",
-        "desc": "Business Tax internship supporting preparation and review of US individual tax returns and related documentation.",
-        "elig": "Graduate with a bachelor’s degree, normally B.Com or BBM, and basic understanding of Form 1040; the posting explicitly accepts freshers with no prior experience.",
+        "desc": "Finance internship supporting reporting, reconciliations, accounts payable/receivable, documentation and basic financial analysis.",
+        "elig": "Pursuing or recently completed B.Com, BBA Finance, M.Com, MBA Finance or equivalent; fresher or candidate with finance/accounting internship exposure.",
         "resp": [
-          "Support preparation and review of Form 1040 returns.",
-          "Review source documents and identify missing information.",
-          "Assist with tax computation and structured data entry."
+          "Support finance reports, MIS and reconciliation activities.",
+          "Assist with AP/AR, invoice validation and payment tracking.",
+          "Maintain documentation and support month-end finance operations."
         ],
         "skills": [
-          "Form 1040",
-          "US individual tax",
-          "Document review",
-          "Tax computation"
+          "Accounting fundamentals",
+          "Excel",
+          "Reconciliation",
+          "Financial reporting",
+          "Attention to detail"
         ],
-        "workMode": "Not Specified",
-        "jobId": "62020444",
+        "workMode": "On-site",
+        "jobId": "62038144",
+        "postedDate": "02 Dec 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Deloitte South Asia requisition loaded on 5 December 2026 with Apply now controls, Bengaluru location, internship type and explicit fresher/recent-graduate eligibility."
+      }
+    },
+    {
+      "id": "sarvam-0a5bf81d-3370-47e6-88f4-14aa5102ba72",
+      "company": "Sarvam AI",
+      "role": "Product User Research Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "Final-year students or graduates within 12 months",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Sarvam AI Ashby requisition was indexed during the current discovery check with Bengaluru, six-month full-time internship and explicit final-year/recent-graduate eligibility; downstream Ashby inventory preflight must reconfirm activity.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Sarvam AI",
+        "role": "Product User Research Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
+        "cat": "internship",
+        "expType": "internship",
+        "expYears": "Final-year students or graduates within 12 months",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Sarvam AI Ashby",
+        "desc": "Six-month product research internship studying user behaviour, identifying product friction and turning findings into actionable design and product insights.",
+        "elig": "Final-year students or graduates within the last 12 months from engineering, psychology, economics, design or social-science backgrounds; full-time Bengaluru availability required.",
+        "resp": [
+          "Conduct user research and usability studies.",
+          "Synthesize findings into actionable product and design insights.",
+          "Collaborate with product, design and engineering teams."
+        ],
+        "skills": [
+          "User research",
+          "Usability testing",
+          "Product analytics",
+          "Communication",
+          "AI tools"
+        ],
+        "workMode": "On-site",
+        "jobId": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Deloitte South Asia requisition loaded on 4 December 2026 with Apply now, requisition ID 115624 and explicit graduate/fresher no-prior-experience eligibility."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
+        "officialEvidence": "The exact Sarvam AI Ashby requisition was indexed during the current discovery check with Bengaluru, six-month full-time internship and explicit final-year/recent-graduate eligibility; downstream Ashby inventory preflight must reconfirm activity."
+      }
     }
   ],
   "backup": [
     {
-      "id": "sutherland-744000132395690",
-      "company": "Sutherland",
-      "role": "Associate – International Voice Process",
-      "loc": "Navi Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/Sutherland/744000132395690-applicant-associate-sr-associate",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Freshers accepted",
+      "id": "onedirect-743999838268374",
+      "company": "OneDirect",
+      "role": "Associate Client Care",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.smartrecruiters.com/Onedirect1/743999838268374-associate-client-care",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–2 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Sutherland SmartRecruiters posting loaded on 4 December 2026 with an active interest control and explicitly states that freshers may apply.",
+      "verificationReason": "The exact OneDirect SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states 0–2 years and exposes the application control.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Sutherland",
-        "role": "Associate – International Voice Process",
-        "loc": "Navi Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/Sutherland/744000132395690-applicant-associate-sr-associate",
-        "cat": "nonit",
+        "company": "OneDirect",
+        "role": "Associate Client Care",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/Onedirect1/743999838268374-associate-client-care",
+        "cat": "it",
         "expType": "fresher",
-        "expYears": "Freshers accepted",
-        "salary": "INR 18,000–40,000 in hand per month depending on experience",
+        "expYears": "0–2 years",
+        "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Sutherland SmartRecruiters",
-        "desc": "Customer-service role handling inbound and outbound interactions for telecom, technology, logistics and mortgage processes.",
-        "elig": "High-school diploma or higher with English communication skills; the posting explicitly welcomes freshers.",
+        "sourceName": "OneDirect SmartRecruiters",
+        "desc": "Entry-level SaaS client-support role involving product issue validation, technical implementation understanding and coordination with engineering teams.",
+        "elig": "0–2 years of experience; strong communication, technical curiosity and willingness to learn a SaaS product.",
         "resp": [
-          "Resolve customer questions across voice, email and chat.",
-          "Troubleshoot service, billing and delivery issues.",
-          "Maintain CRM records and escalate complex cases."
+          "Validate client-reported issues and provide email support.",
+          "Understand product implementation and coordinate root-cause resolution with the technical team.",
+          "Deliver product walkthroughs and maintain client communications."
         ],
         "skills": [
-          "Customer service",
-          "English communication",
-          "CRM",
+          "SaaS support",
           "Troubleshooting",
-          "Sales support"
+          "Client communication",
+          "Product knowledge",
+          "Issue validation"
         ],
         "workMode": "On-site",
-        "jobId": "744000132395690",
+        "jobId": "743999838268374",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Sutherland SmartRecruiters posting loaded on 4 December 2026 with an active interest control and explicitly states that freshers may apply."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
+        "officialEvidence": "The exact OneDirect SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states 0–2 years and exposes the application control."
+      }
     },
     {
-      "id": "weekday-fe3ab683-9a8a-415f-8fbd-b29f493a7ab4",
-      "company": "Weekday",
-      "role": "Talent Engagement Associate – Outbound Recruiting",
-      "loc": "India",
-      "apply": "https://jobs.lever.co/weekdayworks/fe3ab683-9a8a-415f-8fbd-b29f493a7ab4",
+      "id": "hevo-8334030a-d6e3-46cc-96a4-f16c5412ed74",
+      "company": "Hevo Data",
+      "role": "Associate Technical Writer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.lever.co/hevodata/8334030a-d6e3-46cc-96a4-f16c5412ed74",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–2 years; internships or academic writing accepted",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Hevo Data Lever requisition appeared in the current official-source discovery with Bengaluru, full-time status and 0–2 years eligibility; downstream Lever inventory preflight must reconfirm activity.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Hevo Data",
+        "role": "Associate Technical Writer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.lever.co/hevodata/8334030a-d6e3-46cc-96a4-f16c5412ed74",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years; internships or academic writing accepted",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Hevo Data Lever",
+        "desc": "Entry-level docs-as-code role producing and operating technical product documentation for a data-pipeline platform.",
+        "elig": "0–2 years in technical writing, content or a related field; internships and academic writing experience are accepted.",
+        "resp": [
+          "Create and maintain technical product documentation.",
+          "Work in a docs-as-code workflow and collaborate with product and engineering teams.",
+          "Use AI-assisted tooling while validating documentation quality and accuracy."
+        ],
+        "skills": [
+          "Technical writing",
+          "Docs as code",
+          "Git",
+          "Data platforms",
+          "AI-assisted documentation"
+        ],
+        "workMode": "On-site",
+        "jobId": "8334030a-d6e3-46cc-96a4-f16c5412ed74",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Hevo Data Lever requisition appeared in the current official-source discovery with Bengaluru, full-time status and 0–2 years eligibility; downstream Lever inventory preflight must reconfirm activity."
+      }
+    },
+    {
+      "id": "kpmg-30050599",
+      "company": "KPMG Global Services",
+      "role": "Analyst",
+      "loc": "Gurugram, Haryana, India",
+      "apply": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050599",
       "cat": "nonit",
       "slotType": "nonit",
-      "expYears": "Fresh graduate or 0–1 year",
+      "expYears": "Fresher-eligible non-technical graduate",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Weekday Lever requisition was returned in the current official ATS inventory on 4 December 2026 as a full-time India role for fresh graduates or candidates with 0–1 year; it remains pending independent source preflight because direct retrieval was inconclusive.",
+      "verificationReason": "The exact KPMG Global Services Oracle requisition was present in official search results during the 5 December 2026 check and identifies non-technical graduate eligibility; page text was not renderable, so independent source preflight is required.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Weekday",
-        "role": "Talent Engagement Associate – Outbound Recruiting",
-        "loc": "India",
-        "apply": "https://jobs.lever.co/weekdayworks/fe3ab683-9a8a-415f-8fbd-b29f493a7ab4",
+        "company": "KPMG Global Services",
+        "role": "Analyst",
+        "loc": "Gurugram, Haryana, India",
+        "apply": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050599",
         "cat": "nonit",
         "expType": "fresher",
-        "expYears": "Fresh graduate or 0–1 year",
+        "expYears": "Fresher-eligible non-technical graduate",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Weekday Lever",
-        "desc": "Entry-level recruiting outreach role engaging candidates, maintaining hiring pipelines and supporting talent operations.",
-        "elig": "Completed graduation with zero to one year of experience; fresh graduates are accepted.",
+        "sourceName": "KPMG Oracle Recruiting",
+        "desc": "Analyst opening on KPMG Global Services’ official recruiting portal for non-technical graduates.",
+        "elig": "BA or other eligible non-technical graduate; exact degree, batch and role requirements must pass downstream source preflight.",
         "resp": [
-          "Conduct candidate outreach for active hiring requirements.",
-          "Maintain engagement and pipeline records.",
-          "Coordinate candidate follow-ups with recruiting teams."
+          "Support assigned analyst processes and documentation.",
+          "Complete research, analysis and quality checks under team guidance.",
+          "Coordinate with stakeholders and meet defined process standards."
         ],
         "skills": [
-          "Candidate outreach",
-          "Recruiting operations",
+          "Analysis",
+          "Documentation",
           "Communication",
-          "Pipeline management"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "fe3ab683-9a8a-415f-8fbd-b29f493a7ab4",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Weekday Lever requisition was returned in the current official ATS inventory on 4 December 2026 as a full-time India role for fresh graduates or candidates with 0–1 year; it remains pending independent source preflight because direct retrieval was inconclusive."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
-    },
-    {
-      "id": "sajix-744000058602446",
-      "company": "Sajix Software Solution",
-      "role": "Business Intelligence Analyst Intern",
-      "loc": "India",
-      "apply": "https://jobs.smartrecruiters.com/SajixSoftwareSolutionPrivateLimited/744000058602446-business-intelligence-analyst",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Student/recent graduate trainee; no minimum professional experience stated",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Sajix SmartRecruiters posting loaded on 4 December 2026 as an Intern role with an active interest control and no minimum professional experience requirement.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Sajix Software Solution",
-        "role": "Business Intelligence Analyst Intern",
-        "loc": "India",
-        "apply": "https://jobs.smartrecruiters.com/SajixSoftwareSolutionPrivateLimited/744000058602446-business-intelligence-analyst",
-        "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Student/recent graduate trainee; no minimum professional experience stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Sajix SmartRecruiters",
-        "desc": "BI trainee role supporting dashboard development, KPI reporting, stakeholder requirements and data validation in healthcare technology.",
-        "elig": "Bachelor’s degree in Information Systems, Data Science or a related field with basic SQL and interest in business intelligence.",
-        "resp": [
-          "Develop and maintain BI dashboards and reports.",
-          "Translate stakeholder data needs into visualizations.",
-          "Validate data and support integrity checks."
-        ],
-        "skills": [
-          "SQL",
-          "Power BI",
-          "Tableau",
-          "Looker",
-          "Data validation"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "744000058602446",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Sajix SmartRecruiters posting loaded on 4 December 2026 as an Intern role with an active interest control and no minimum professional experience requirement."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
-    },
-    {
-      "id": "optimizedinfotech-743999665634193",
-      "company": "Optimized Infotech",
-      "role": "Digital Marketing Trainee / Internship",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/OptimizedInfotech/743999665634193",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Graduate internship; no prior experience required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Optimized Infotech SmartRecruiters posting loaded on 4 December 2026 as an Intern role with an active interest control and graduate eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Optimized Infotech",
-        "role": "Digital Marketing Trainee / Internship",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/OptimizedInfotech/743999665634193",
-        "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Graduate internship; no prior experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Optimized Infotech SmartRecruiters",
-        "desc": "Three-month graduate internship providing practical exposure to digital marketing, web development and graphic-design work.",
-        "elig": "Graduation is mandatory; the posting is structured as a trainee/internship program without a prior-experience requirement.",
-        "resp": [
-          "Support digital-marketing activities and training assignments.",
-          "Participate in live-project learning.",
-          "Complete structured three-month internship work."
-        ],
-        "skills": [
-          "Digital marketing",
-          "Web development basics",
-          "Graphic design basics",
-          "Teamwork"
+          "MS Office",
+          "Attention to detail"
         ],
         "workMode": "On-site",
-        "jobId": "743999665634193",
+        "jobId": "30050599",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-04T03:34:00.000Z",
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Optimized Infotech SmartRecruiters posting loaded on 4 December 2026 as an Intern role with an active interest control and graduate eligibility."
+        "officialEvidence": "The exact KPMG Global Services Oracle requisition was present in official search results during the 5 December 2026 check and identifies non-technical graduate eligibility; page text was not renderable, so independent source preflight is required."
+      }
+    },
+    {
+      "id": "ey-1455391333",
+      "company": "EY",
+      "role": "Analyst – Global Compliance & Reporting",
+      "loc": "New Delhi, India",
+      "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Fresher",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact EY SuccessFactors requisition loaded on 5 December 2026 with Apply now controls, New Delhi location, Chartered Accountant qualification and explicit Fresher experience.",
+      "postedDate": "07 Nov 2026",
+      "job": {
+        "company": "EY",
+        "role": "Analyst – Global Compliance & Reporting",
+        "loc": "New Delhi, India",
+        "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "Fresher",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "EY Careers",
+        "desc": "Entry-level tax compliance and reporting role supporting income-tax, TDS and withholding-tax analysis and filings.",
+        "elig": "Chartered Accountant; the official posting explicitly lists experience as Fresher.",
+        "resp": [
+          "Prepare and support income-tax returns and related filings.",
+          "Assist with TDS and withholding-tax compliance.",
+          "Analyze tax data, identify compliance gaps and document solutions."
+        ],
+        "skills": [
+          "Direct tax",
+          "TDS",
+          "Withholding tax",
+          "Compliance reporting",
+          "Analytical skills"
+        ],
+        "workMode": "On-site",
+        "jobId": "1455391333",
+        "postedDate": "07 Nov 2026"
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-04T03:38:23.837264+00:00"
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact EY SuccessFactors requisition loaded on 5 December 2026 with Apply now controls, New Delhi location, Chartered Accountant qualification and explicit Fresher experience."
+      }
+    },
+    {
+      "id": "karya-5469564008",
+      "company": "Karya",
+      "role": "Research Engineering Intern – AI Evaluations",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "Current student or recent graduate",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Karya Greenhouse requisition loaded on 5 December 2026 with an Apply form, Bengaluru location and explicit current-student/recent-graduate eligibility.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Karya",
+        "role": "Research Engineering Intern – AI Evaluations",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
+        "cat": "internship",
+        "expType": "internship",
+        "expYears": "Current student or recent graduate",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Karya Greenhouse",
+        "desc": "Research-engineering internship building and operating AI evaluation pipelines, annotation tasks, quality checks and analysis tooling.",
+        "elig": "Currently pursuing or recently completed a Bachelor’s or Master’s in Computer Science, ML, NLP or a related field; Python and data skills required.",
+        "resp": [
+          "Prepare datasets and run model inference and annotation tasks.",
+          "Monitor evaluation pipelines, triage issues and document fixes.",
+          "Build quality checks and analysis tooling for evaluation results."
+        ],
+        "skills": [
+          "Python",
+          "Machine learning",
+          "LLM APIs",
+          "Data analysis",
+          "Debugging"
+        ],
+        "workMode": "On-site",
+        "jobId": "5469564008",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Karya Greenhouse requisition loaded on 5 December 2026 with an Apply form, Bengaluru location and explicit current-student/recent-graduate eligibility."
+      }
+    },
+    {
+      "id": "dnb-a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
+      "company": "Dun & Bradstreet",
+      "role": "Apprentice (R-20025)",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://jobs.lever.co/dnb/a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
+      "cat": "apprenticeship",
+      "slotType": "internship",
+      "expYears": "Apprentice / no prior company experience required",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Dun & Bradstreet Lever application loaded on 5 December 2026 with a Submit application control, Mumbai location and Apprentice work type; the official company inventory also listed the same requisition as active.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Dun & Bradstreet",
+        "role": "Apprentice (R-20025)",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://jobs.lever.co/dnb/a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
+        "cat": "apprenticeship",
+        "expType": "apprenticeship",
+        "expYears": "Apprentice / no prior company experience required",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Dun & Bradstreet Lever",
+        "desc": "Twelve-month operations apprenticeship preparing credit reports, analysing financial statements and maintaining company and rating data.",
+        "elig": "Apprentice opening in Mumbai; candidates must be able to work full-time on-site. Exact academic requirements must pass downstream source preflight.",
+        "resp": [
+          "Prepare credit reports from financial and non-financial information.",
+          "Assess and update credit ratings under internal methodologies.",
+          "Maintain accurate company databases and documentation."
+        ],
+        "skills": [
+          "Financial analysis",
+          "Credit research",
+          "Data accuracy",
+          "Excel",
+          "Written communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-05T03:40:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Dun & Bradstreet Lever application loaded on 5 December 2026 with a Submit application control, Mumbai location and Apprentice work type; the official company inventory also listed the same requisition as active."
+      }
     }
-  ],
-  "discoveryAudit": {
-    "priority": {
-      "size": 3,
-      "counts": {
-        "fresherIT": 2,
-        "nonIT": 0,
-        "training": 1,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 4,
-        "nonIT": 2,
-        "training": 1
-      }
-    },
-    "backup": {
-      "size": 4,
-      "counts": {
-        "fresherIT": 0,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 6,
-        "nonIT": 0,
-        "training": 0
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 7,
-    "duplicateExclusions": [
-      {
-        "id": "konecranes-744000143236689",
-        "company": "Konecranes",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/Konecranes/744000143236689"
-      },
-      {
-        "id": "capitalaim-743999653344895",
-        "company": "Capital Aim Financial Advisory",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/CapitalAimFinancialAdvisoryPvtLtd/743999653344895-vacancy-for-graduates-post-graduates-in-indore-freshers-"
-      },
-      {
-        "id": "wns-743999928318017",
-        "company": "WNS Global Services",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations"
-      },
-      {
-        "id": "gehealthcare-R4049756",
-        "company": "GE HealthCare",
-        "reason": "already_published",
-        "officialUrl": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049756EXTERNALENGLOBAL/Graduate-Engineer-Trainee"
-      }
-    ],
-    "excludedCount": 4,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
-  }
+  ]
 }
