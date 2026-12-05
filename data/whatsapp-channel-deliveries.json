@@ -869,13 +869,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/onedirect-associate-client-care.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47480042994",
       "at": "2026-12-05T04:42:25.054391+00:00",
       "telegramMessageId": 799,
       "telegramDeliveredAt": "2026-12-05T04:42:23.140461+00:00",
       "telegramDateIst": "2026-12-05",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psq2wCgkEC.bjEc-16YBq53kiM_y2g-Aoc",
+      "acceptedAt": "2026-12-05T04:42:32.067003+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
