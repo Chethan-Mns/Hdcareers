@@ -113,7 +113,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Eurofins SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states Fresher / 0–1 Year, identifies Bengaluru and exposes the application control."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "crimson-743999702056345",
@@ -162,7 +165,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Crimson & Co SmartRecruiters requisition loaded on 5 December 2026 with an application control, Mumbai-office context and explicit 0–2 years eligibility."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "coral-future-743999883774148",
@@ -211,7 +217,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Coral Future SmartRecruiters requisition loaded on 5 December 2026 as Full-time and India-based, explicitly encourages fresh graduates and exposes the application control."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "cognizant-00071055731",
@@ -260,7 +269,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Cognizant’s exact official India requisition was indexed as current during the 5 December 2026 check and explicitly describes an entry-level fresher accounts-payable role in Pune; direct rendering was inconclusive, so downstream source preflight remains mandatory."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "pwc-197771WD",
@@ -309,7 +321,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact PwC Workday requisition for Associate – CA fresher – TC was present in current official search results on 5 December 2026; page text was not renderable, so it is staged pending independent source and editorial preflight."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "deloitte-62038144",
@@ -358,7 +373,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Deloitte South Asia requisition loaded on 5 December 2026 with Apply now controls, Bengaluru location, internship type and explicit fresher/recent-graduate eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "sarvam-0a5bf81d-3370-47e6-88f4-14aa5102ba72",
@@ -407,7 +425,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Sarvam AI Ashby requisition was indexed during the current discovery check with Bengaluru, six-month full-time internship and explicit final-year/recent-graduate eligibility; downstream Ashby inventory preflight must reconfirm activity."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     }
   ],
   "backup": [
@@ -458,7 +479,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact OneDirect SmartRecruiters requisition loaded on 5 December 2026 as Full-time, states 0–2 years and exposes the application control."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "hevo-8334030a-d6e3-46cc-96a4-f16c5412ed74",
@@ -507,7 +531,10 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Hevo Data Lever requisition appeared in the current official-source discovery with Bengaluru, full-time status and 0–2 years eligibility; downstream Lever inventory preflight must reconfirm activity."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     },
     {
       "id": "kpmg-30050599",
@@ -556,154 +583,68 @@
         "currentCheckAt": "2026-12-05T03:40:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact KPMG Global Services Oracle requisition was present in official search results during the 5 December 2026 check and identifies non-technical graduate eligibility; page text was not renderable, so independent source preflight is required."
-      }
-    },
-    {
-      "id": "ey-1455391333",
-      "company": "EY",
-      "role": "Analyst – Global Compliance & Reporting",
-      "loc": "New Delhi, India",
-      "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact EY SuccessFactors requisition loaded on 5 December 2026 with Apply now controls, New Delhi location, Chartered Accountant qualification and explicit Fresher experience.",
-      "postedDate": "07 Nov 2026",
-      "job": {
-        "company": "EY",
-        "role": "Analyst – Global Compliance & Reporting",
-        "loc": "New Delhi, India",
-        "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Entry-level tax compliance and reporting role supporting income-tax, TDS and withholding-tax analysis and filings.",
-        "elig": "Chartered Accountant; the official posting explicitly lists experience as Fresher.",
-        "resp": [
-          "Prepare and support income-tax returns and related filings.",
-          "Assist with TDS and withholding-tax compliance.",
-          "Analyze tax data, identify compliance gaps and document solutions."
-        ],
-        "skills": [
-          "Direct tax",
-          "TDS",
-          "Withholding tax",
-          "Compliance reporting",
-          "Analytical skills"
-        ],
-        "workMode": "On-site",
-        "jobId": "1455391333",
-        "postedDate": "07 Nov 2026"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-05T03:40:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact EY SuccessFactors requisition loaded on 5 December 2026 with Apply now controls, New Delhi location, Chartered Accountant qualification and explicit Fresher experience."
-      }
-    },
-    {
-      "id": "karya-5469564008",
-      "company": "Karya",
-      "role": "Research Engineering Intern – AI Evaluations",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Current student or recent graduate",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Karya Greenhouse requisition loaded on 5 December 2026 with an Apply form, Bengaluru location and explicit current-student/recent-graduate eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern – AI Evaluations",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "Current student or recent graduate",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Karya Greenhouse",
-        "desc": "Research-engineering internship building and operating AI evaluation pipelines, annotation tasks, quality checks and analysis tooling.",
-        "elig": "Currently pursuing or recently completed a Bachelor’s or Master’s in Computer Science, ML, NLP or a related field; Python and data skills required.",
-        "resp": [
-          "Prepare datasets and run model inference and annotation tasks.",
-          "Monitor evaluation pipelines, triage issues and document fixes.",
-          "Build quality checks and analysis tooling for evaluation results."
-        ],
-        "skills": [
-          "Python",
-          "Machine learning",
-          "LLM APIs",
-          "Data analysis",
-          "Debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "5469564008",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-05T03:40:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Karya Greenhouse requisition loaded on 5 December 2026 with an Apply form, Bengaluru location and explicit current-student/recent-graduate eligibility."
-      }
-    },
-    {
-      "id": "dnb-a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
-      "company": "Dun & Bradstreet",
-      "role": "Apprentice (R-20025)",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.lever.co/dnb/a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
-      "cat": "apprenticeship",
-      "slotType": "internship",
-      "expYears": "Apprentice / no prior company experience required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Dun & Bradstreet Lever application loaded on 5 December 2026 with a Submit application control, Mumbai location and Apprentice work type; the official company inventory also listed the same requisition as active.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Dun & Bradstreet",
-        "role": "Apprentice (R-20025)",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.lever.co/dnb/a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
-        "cat": "apprenticeship",
-        "expType": "apprenticeship",
-        "expYears": "Apprentice / no prior company experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Dun & Bradstreet Lever",
-        "desc": "Twelve-month operations apprenticeship preparing credit reports, analysing financial statements and maintaining company and rating data.",
-        "elig": "Apprentice opening in Mumbai; candidates must be able to work full-time on-site. Exact academic requirements must pass downstream source preflight.",
-        "resp": [
-          "Prepare credit reports from financial and non-financial information.",
-          "Assess and update credit ratings under internal methodologies.",
-          "Maintain accurate company databases and documentation."
-        ],
-        "skills": [
-          "Financial analysis",
-          "Credit research",
-          "Data accuracy",
-          "Excel",
-          "Written communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-05T03:40:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Dun & Bradstreet Lever application loaded on 5 December 2026 with a Submit application control, Mumbai location and Apprentice work type; the official company inventory also listed the same requisition as active."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-05T03:40:26.061261+00:00"
     }
-  ]
+  ],
+  "discoveryAudit": {
+    "priority": {
+      "size": 7,
+      "counts": {
+        "fresherIT": 1,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 2
+      },
+      "shortfalls": {
+        "fresherIT": 5,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 3,
+      "counts": {
+        "fresherIT": 2,
+        "nonIT": 1,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 4,
+        "nonIT": 1,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 10,
+    "duplicateExclusions": [
+      {
+        "id": "ey-1455391333",
+        "company": "EY",
+        "reason": "already_published",
+        "officialUrl": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333"
+      },
+      {
+        "id": "karya-5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
+      },
+      {
+        "id": "dnb-a61b6368-4c4f-4e1b-b125-d0d7ba7f8278",
+        "company": "Dun & Bradstreet",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://jobs.lever.co/dnb/a61b6368-4c4f-4e1b-b125-d0d7ba7f8278"
+      }
+    ],
+    "excludedCount": 3,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+  }
 }
