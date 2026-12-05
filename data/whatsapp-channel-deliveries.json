@@ -857,13 +857,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/crimson-co-programmer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47474585216",
       "at": "2026-12-05T03:42:12.435048+00:00",
       "telegramMessageId": 798,
       "telegramDeliveredAt": "2026-12-05T03:42:10.764961+00:00",
       "telegramDateIst": "2026-12-05",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrE9tTdSxShPsA-13wBq53kiM_y2g-AoY",
+      "acceptedAt": "2026-12-05T03:42:19.722193+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
