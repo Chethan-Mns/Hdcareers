@@ -2783,25 +2783,26 @@
     {
       "page": "jobs/wcube-category-sourcing-executive.html",
       "batchId": "admin-47603887369",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-06T03:33:52.842162+00:00",
-      "dueAt": "2026-12-06T05:35:13.219856+00:00",
       "claimId": "47613795344",
-      "claimedAt": "2026-12-06T05:35:25.681734+00:00"
+      "claimedAt": "2026-12-06T05:35:25.681734+00:00",
+      "messageId": 803,
+      "deliveredAt": "2026-12-06T05:35:28.784364+00:00"
     },
     {
       "page": "jobs/greenland-investment-management-software-development-engineer-intern.html",
       "batchId": "admin-47603887369",
       "status": "pending",
       "queuedAt": "2026-12-06T03:33:52.842162+00:00",
-      "dueAt": "2026-12-06T06:35:13.219856+00:00"
+      "dueAt": "2026-12-06T06:35:28.784364+00:00"
     },
     {
       "page": "jobs/dun-bradstreet-apprentice.html",
       "batchId": "admin-47603887369",
       "status": "pending",
       "queuedAt": "2026-12-06T03:33:52.842162+00:00",
-      "dueAt": "2026-12-06T07:35:13.219856+00:00"
+      "dueAt": "2026-12-06T07:35:28.784364+00:00"
     }
   ]
 }
