@@ -905,13 +905,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/wcube-category-sourcing-executive.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47613795344",
       "at": "2026-12-06T05:35:30.437259+00:00",
       "telegramMessageId": 803,
       "telegramDeliveredAt": "2026-12-06T05:35:28.784364+00:00",
       "telegramDateIst": "2026-12-06",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psrd3WRcj3GeGWc-1zsBq53kiM_y2g-Aoo",
+      "acceptedAt": "2026-12-06T05:35:37.593949+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
