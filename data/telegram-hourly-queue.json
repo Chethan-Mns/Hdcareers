@@ -2803,11 +2803,12 @@
     {
       "page": "jobs/dun-bradstreet-apprentice.html",
       "batchId": "admin-47603887369",
-      "status": "sending",
+      "status": "delivered",
       "queuedAt": "2026-12-06T03:33:52.842162+00:00",
-      "dueAt": "2026-12-06T07:35:42.010725+00:00",
       "claimId": "47623641494",
-      "claimedAt": "2026-12-06T07:35:55.551735+00:00"
+      "claimedAt": "2026-12-06T07:35:55.551735+00:00",
+      "messageId": 805,
+      "deliveredAt": "2026-12-06T07:35:58.889287+00:00"
     }
   ]
 }
