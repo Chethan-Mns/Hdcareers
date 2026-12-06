@@ -1,8 +1,8 @@
 {
-  "verifiedThrough": "5 December 2026",
-  "active": 295,
-  "employers": 184,
-  "freshers": 277,
+  "verifiedThrough": "6 December 2026",
+  "active": 300,
+  "employers": 186,
+  "freshers": 282,
   "experienced": 15,
   "locations": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "label": "Mumbai",
-      "count": 23
+      "count": 26
     },
     {
       "label": "Hyderabad",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Gurugram",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Pune",
@@ -49,7 +49,7 @@
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 23
+      "count": 26
     },
     {
       "city": "Hyderabad",
@@ -67,7 +67,7 @@
       "city": "Gurugram",
       "lat": 28.4595,
       "lng": 77.0266,
-      "count": 12
+      "count": 13
     },
     {
       "city": "Pune",
@@ -201,11 +201,11 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 57
+      "count": 58
     },
     {
       "label": "SQL",
-      "count": 45
+      "count": 46
     },
     {
       "label": "Java",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Communication",
-      "count": 34
+      "count": 36
     },
     {
       "label": "REST APIs",
@@ -224,11 +224,11 @@
       "count": 26
     },
     {
-      "label": "Git",
-      "count": 20
+      "label": "Problem solving",
+      "count": 21
     },
     {
-      "label": "Problem solving",
+      "label": "Git",
       "count": 20
     },
     {
@@ -237,11 +237,11 @@
     },
     {
       "label": "Documentation",
-      "count": 16
+      "count": 17
     },
     {
       "label": "Excel",
-      "count": 15
+      "count": 16
     },
     {
       "label": "C++",
@@ -259,19 +259,19 @@
   "categories": [
     {
       "label": "it",
-      "count": 148
+      "count": 149
     },
     {
       "label": "nonit",
-      "count": 75
+      "count": 77
     },
     {
       "label": "internship",
-      "count": 57
+      "count": 58
     },
     {
       "label": "apprenticeship",
-      "count": 7
+      "count": 8
     },
     {
       "label": "experienced",
@@ -486,6 +486,10 @@
     {
       "date": "2026-12-05",
       "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "count": 5
     }
   ]
 }
