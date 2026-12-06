@@ -6701,7 +6701,7 @@
     "expYears": "Student / early-career internship; check challenge eligibility",
     "salary": "Not Disclosed",
     "batch": "2026 and 2027 (reported)",
-    "status": "active",
+    "status": "expired",
     "sourceName": "Cepheid — HackerEarth official challenge",
     "desc": "Cepheid Intern Hiring Challenge 2026 is an online, employment-linked assessment for a Software Engineering Intern opportunity associated with the Cepheid team at Danaher India Development Center, Bengaluru. The official challenge window is 27 November–6 December 2026 (6:00 PM–11:59 PM IST each day). The challenge lasts 2 hours 15 minutes and requires a webcam. The official public page identifies this as a job opportunity and shows registrations; signing in to HackerEarth may be needed to register or participate.",
     "elig": "Independent listings report 2026/2027 graduating batches pursuing B.E. in Computer Science or Artificial Intelligence. Java and Angular knowledge is expected. The public HackerEarth overview does not display these academic conditions without login; verify the official challenge instructions before registering.",
@@ -6737,7 +6737,15 @@
     "id": 334,
     "logoPath": "assets/company-icons/cepheid-e67e145-ee57907999.png",
     "logoSourceDomain": "hackerearth.com",
-    "field": "it"
+    "field": "it",
+    "availabilityCheck": {
+      "id": 334,
+      "url": "https://www.hackerearth.com/community/challenges/competitive/cepheid-hiring-challenge-2026-4/",
+      "checkedAt": "2026-12-06T22:04:56.862768+00:00",
+      "state": "expired",
+      "reason": "Official closingAt deadline passed"
+    },
+    "closedAt": "2026-12-06T22:04:56.862789+00:00"
   },
   {
     "apply": "https://cigna.wd5.myworkdayjobs.com/CignaCareers/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237",
