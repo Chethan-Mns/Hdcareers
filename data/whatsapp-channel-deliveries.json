@@ -929,13 +929,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/dun-bradstreet-apprentice.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47623641494",
       "at": "2026-12-06T07:36:00.922382+00:00",
       "telegramMessageId": 805,
       "telegramDeliveredAt": "2026-12-06T07:35:58.889287+00:00",
       "telegramDateIst": "2026-12-06",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrgDHyDnvs8WIE-10gBq53kiM_y2g-Aow",
+      "acceptedAt": "2026-12-06T07:36:09.003651+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
