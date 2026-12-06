@@ -893,13 +893,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/turner-townsend-business-development-executive.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47608918972",
       "at": "2026-12-06T04:35:15.042371+00:00",
       "telegramMessageId": 802,
       "telegramDeliveredAt": "2026-12-06T04:35:13.219856+00:00",
       "telegramDateIst": "2026-12-06",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psp1dgr7iuACakY-11IBq53kiM_y2g-Aok",
+      "acceptedAt": "2026-12-06T04:35:22.037761+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
