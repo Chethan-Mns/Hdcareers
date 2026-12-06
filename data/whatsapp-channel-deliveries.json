@@ -881,13 +881,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/tss-consultancy-associate-it-administrator.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47603887369",
       "at": "2026-12-06T03:35:00.080087+00:00",
       "telegramMessageId": 801,
       "telegramDeliveredAt": "2026-12-06T03:34:57.985857+00:00",
       "telegramDateIst": "2026-12-06",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrjTdgzjx0Zw2U-1.MBq53kiM_y2g-Aog",
+      "acceptedAt": "2026-12-06T03:35:08.148375+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
