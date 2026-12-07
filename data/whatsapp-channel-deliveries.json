@@ -953,13 +953,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/capgemini-associate-software-engineer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47750988725",
       "at": "2026-12-07T04:41:19.386951+00:00",
       "telegramMessageId": 807,
       "telegramDeliveredAt": "2026-12-07T04:41:17.624132+00:00",
       "telegramDateIst": "2026-12-07",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsriQ7nMTEB2hdY-18sBq53kiM_y2g-Ao4",
+      "acceptedAt": "2026-12-07T04:41:28.423828+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
