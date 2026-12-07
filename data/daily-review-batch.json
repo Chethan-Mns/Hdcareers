@@ -112,7 +112,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Aon’s exact official posting loaded on 7 December 2026 as full-time in Gurgaon and explicitly requires 0–1 year with 2025/2026 pass-out eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "niit-3997",
@@ -161,7 +164,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "NIIT’s exact official requisition 3997 loaded on 7 December 2026 and explicitly lists fresher/0–1 year eligibility."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "netsfere-jse-b",
@@ -210,7 +216,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "NetSfere’s exact official job page loaded on 7 December 2026 and accepts classroom or personal-project experience for this junior role."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "illumina-43948-job",
@@ -261,7 +270,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Illumina’s exact official Workday requisition 43948-JOB resolved on 7 December 2026; the current posting states Bengaluru, bachelor’s eligibility and 0–2 years."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "capgemini-536338",
@@ -310,7 +322,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Capgemini’s exact official requisition 536338 loaded on 7 December 2026, posted 1 December, permanent, and explicitly described as entry level."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "wednesday-93419000008470368",
@@ -359,7 +374,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "The exact Wednesday Solutions Zoho Recruit route resolved on 7 December 2026; the current verified inventory identifies freshers/0–3 years and a 3 December listing."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "ey-1764977",
@@ -408,7 +426,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "EY’s exact official requisition 1764977 loaded on 7 December 2026 and explicitly lists B.Com/M.Com with Experience: Fresher."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "pwc-db-010200",
@@ -457,7 +478,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "PwC’s exact official Workday requisition DB_010200 loaded on 7 December 2026, is full-time with an active 10 December closing date, and leaves minimum years blank."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "labcorp-2638444",
@@ -507,7 +531,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Labcorp’s exact official posting loaded on 7 December 2026 with an active Apply route, Mumbai location, paid six-month program and current Bachelor’s eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "amazon-10498382",
@@ -556,7 +583,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Amazon’s official India inventory showed job ID 10498382 active on 7 December 2026, recently updated, with Bengaluru location, CA/IPCC eligibility and 12–18-month availability."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     }
   ],
   "backup": [
@@ -607,7 +637,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Wadhwani AI’s exact official Zoho Recruit route resolved on 7 December 2026; the current inventory identifies this as a fresher/0–1-year engineering role."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "akamai-4658",
@@ -656,7 +689,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Akamai’s exact official Oracle job 4658 resolved on 7 December 2026; the current verified inventory states 0–2 years and India eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "bahwan-ncskog",
@@ -706,7 +742,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Bahwan CyberTek’s exact official RippleHire token route resolved on 7 December 2026; the current verified inventory states Chennai and fresher/0–1-year eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "wex-r22939",
@@ -755,7 +794,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "WEX’s exact official Workday requisition R22939 resolved on 7 December 2026; the current verified inventory identifies it as fresher/0–1 year in Bengaluru."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "codestore-589319000003046001",
@@ -805,7 +847,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "CodeStore’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states fresher/0–1-year eligibility."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "flattrade-491808000003332001",
@@ -854,7 +899,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Flattrade’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states freshers/0–1.5 years."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "cognizant-00071017041",
@@ -903,7 +951,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Cognizant’s exact official requisition 00071017041 loaded on 7 December 2026 and explicitly states fresher eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "citi-26992902",
@@ -952,7 +1003,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Citi’s exact official requisition 26992902 loaded on 7 December 2026, posted 2 December, and explicitly states 0–1 year with graduate/postgraduate eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "konovo-5473954008",
@@ -1001,7 +1055,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Konovo’s exact official Greenhouse requisition loaded on 7 December 2026 with an active application form, Bengaluru location and recent-graduate six-month eligibility."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     },
     {
       "id": "aistudio-b4a4f30b",
@@ -1050,7 +1107,10 @@
         "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "AiStudio’s exact official Ashby requisition resolved during the 7 December 2026 check and lists an India-remote internship without a professional-experience minimum."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-07T03:38:42.329228+00:00"
     }
   ],
   "discoveryAudit": {
@@ -1071,13 +1131,13 @@
     "backup": {
       "size": 10,
       "counts": {
-        "fresherIT": 6,
+        "fresherIT": 5,
         "nonIT": 2,
         "training": 2,
-        "unclassified": 0
+        "unclassified": 1
       },
       "shortfalls": {
-        "fresherIT": 0,
+        "fresherIT": 1,
         "nonIT": 0,
         "training": 0
       }
@@ -1086,7 +1146,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 0,
+    "remaining": 20,
     "duplicateExclusions": [
       {
         "company": "Endeavor IT Solution",
@@ -1122,7 +1182,7 @@
       }
     ],
     "excludedCount": 8,
-    "needsFreshDiscovery": false,
-    "note": "Both lists meet the independent 6 technical, 2 nontechnical and 2 internship quota before downstream verification."
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
