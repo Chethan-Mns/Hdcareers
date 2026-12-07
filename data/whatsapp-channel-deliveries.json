@@ -977,13 +977,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/amazon-financial-analyst-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47765806013",
       "at": "2026-12-07T06:42:07.521431+00:00",
       "telegramMessageId": 809,
       "telegramDeliveredAt": "2026-12-07T06:42:05.838874+00:00",
       "telegramDateIst": "2026-12-07",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoYRyELyBYHvP4-1x0Bq53kiM_y2g-ApA",
+      "acceptedAt": "2026-12-07T06:42:14.960615+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
