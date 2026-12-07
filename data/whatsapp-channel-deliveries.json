@@ -1001,13 +1001,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/konovo-quality-assurance-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47782847396",
       "at": "2026-12-07T08:42:40.106032+00:00",
       "telegramMessageId": 811,
       "telegramDeliveredAt": "2026-12-07T08:42:38.038652+00:00",
       "telegramDateIst": "2026-12-07",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqtA.RjZ1CAKB8-1ykBq53kiM_y2g-ApI",
+      "acceptedAt": "2026-12-07T08:42:47.120216+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
