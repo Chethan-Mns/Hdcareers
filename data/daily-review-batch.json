@@ -1,14 +1,14 @@
 {
-  "batchId": "2026-12-06-0900-ist",
-  "generatedAt": "2026-12-06T03:30:00.000Z",
-  "updatedAt": "2026-12-06T03:30:00.000Z",
+  "batchId": "2026-12-07-0900-ist",
+  "generatedAt": "2026-12-07T03:30:00.000Z",
+  "updatedAt": "2026-12-07T03:30:00.000Z",
   "status": "reviewing",
   "discoveryReport": {
     "policy": "verified-auto-publish; downstream selector only",
     "watchlistCoverage": {
       "visited": 7,
       "notVisited": 80,
-      "blocked": 3,
+      "blocked": 2,
       "visitedEmployers": [
         "Deloitte",
         "KPMG",
@@ -19,17 +19,17 @@
         "Capgemini"
       ]
     },
-    "fallbackEmployersVisited": 17,
-    "distinctEmployersStaged": 14,
-    "stagedCandidates": 14,
-    "uniqueExactLiveJobIdsFound": 16,
+    "fallbackEmployersVisited": 24,
+    "distinctEmployersStaged": 20,
+    "stagedCandidates": 20,
+    "uniqueExactLiveJobIdsFound": 28,
     "exclusions": {
-      "duplicates": 6,
-      "expired": 0,
-      "heldOrSourceUnconfirmed": 7,
-      "experiencedOrIneligible": 9
+      "duplicates": 18,
+      "expired": 1,
+      "heldOrSourceUnconfirmed": 12,
+      "experiencedOrIneligible": 15
     },
-    "deloitte": "Deloitte: verified new fresher-eligible internship reserved — requisition 62099644",
+    "deloitte": "Deloitte: no new verified fresher-eligible role",
     "categoryCounts": {
       "priority": {
         "technical": 6,
@@ -37,7 +37,7 @@
         "internshipOrApprenticeship": 2
       },
       "backup": {
-        "technical": 0,
+        "technical": 6,
         "nonit": 2,
         "internshipOrApprenticeship": 2
       }
@@ -49,675 +49,1035 @@
         "internshipOrApprenticeship": 0
       },
       "backup": {
-        "technical": 6,
+        "technical": 0,
         "nonit": 0,
         "internshipOrApprenticeship": 0
       }
     },
     "notes": [
-      "The retired 20 October sample was not reused; every staged route was independently checked on 6 December 2026.",
-      "Current data/jobs.json, the 5 December review batch, published requisitions and available delivery ledgers were checked before staging.",
-      "Previously reviewed Eurofins 744000161242645 and Coral Future 743999883774148 were excluded even though their public routes appeared current.",
-      "Published or previously delivered exact requisitions found during discovery, including Endeavor 743999651526185, Fretron 743999812282138, Capgemini 1447602933/1448794733 and EY GCR 1416906133, were excluded.",
-      "KPMG and PwC exact-detail evidence remained insufficient; Cognizant exposed a generic graduate program rather than an exact requisition; these were held, not marked expired.",
-      "Foreign-only, one-plus-year mandatory and generic-careers-page results were withheld.",
-      "No internship, apprenticeship or trainee role was used in a technical full-time slot.",
-      "Only the downstream selector may mark source-active and choose jobs after independent source, content, duplicate and idempotency checks."
+      "The retired 20 October sample was not reused; every staged route was independently checked on 7 December 2026.",
+      "Current data/jobs.json, the 6 December review batch, published exact requisitions and available delivery records were checked before staging.",
+      "Previously published or reviewed exact postings and employer-role aliases were excluded, including Endeavor, METRO, Weekday, HackerRank, Greenland, Stripe, Qualcomm and Hevo candidates.",
+      "Tyler Technologies oZzQAfwI returned an exact-route 404 and was marked expired; bot blocks and inconclusive pages were held rather than called expired.",
+      "Arm 2026-20413 and other roles requiring one or more years were excluded.",
+      "Only the downstream selector may mark source-active and choose jobs after independent source, content, duplicate and idempotency checks.",
+      "PwC DB_010200 was staged as a zero-minimum-experience Associate opening; the downstream source/editorial preflight must hold it if the blank experience field cannot independently establish fresher eligibility."
     ]
   },
   "priority": [
     {
-      "id": "ey-1453595933",
-      "company": "EY",
-      "role": "Senior Analyst – Forensics – Discovery",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://careers.ey.com/ey/job/Hyderabad-Senior-Analyst-Forensics-National-ASU-Forensics-Discovery-Hyderabad-500032/1453595933/",
+      "id": "aon-113134",
+      "company": "Aon",
+      "role": "Associate Software Engineer",
+      "loc": "Gurgaon, Haryana, India",
+      "apply": "https://jobs.aon.com/jobs/113134?lang=en-us&previousLocale=en-US",
       "cat": "it",
       "slotType": "it",
+      "expYears": "0–1 year; 2025 or 2026 graduates",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Aon’s exact official posting loaded on 7 December 2026 as full-time in Gurgaon and explicitly requires 0–1 year with 2025/2026 pass-out eligibility.",
+      "postedDate": "24 Nov 2026",
+      "job": {
+        "company": "Aon",
+        "role": "Associate Software Engineer",
+        "loc": "Gurgaon, Haryana, India",
+        "apply": "https://jobs.aon.com/jobs/113134?lang=en-us&previousLocale=en-US",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–1 year; 2025 or 2026 graduates",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Aon Careers",
+        "desc": "Early-career full-stack engineering role on Aon’s assessment platform.",
+        "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 pass-out; 0–1 year.",
+        "resp": [
+          "Implement scoped features and bug fixes across C#/.NET, SQL and React.",
+          "Write unit and integration tests and participate in code review.",
+          "Collaborate with engineering, QA and business-analysis colleagues."
+        ],
+        "skills": [
+          "C#/.NET",
+          "SQL",
+          "JavaScript",
+          "React",
+          "Data structures"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "113134 / 2589447",
+        "postedDate": "24 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Aon’s exact official posting loaded on 7 December 2026 as full-time in Gurgaon and explicitly requires 0–1 year with 2025/2026 pass-out eligibility."
+      }
+    },
+    {
+      "id": "niit-3997",
+      "company": "NIIT",
+      "role": "Associate Software Engineer",
+      "loc": "Gurgaon, Haryana, India",
+      "apply": "https://jobs.niit.com/NIITMTS/job/Gurgaon,-Haryana-ASSOCIATE-SOFTWARE-ENGINEER/62105844/",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Fresher / 0–1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "NIIT’s exact official requisition 3997 loaded on 7 December 2026 and explicitly lists fresher/0–1 year eligibility.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "NIIT",
+        "role": "Associate Software Engineer",
+        "loc": "Gurgaon, Haryana, India",
+        "apply": "https://jobs.niit.com/NIITMTS/job/Gurgaon,-Haryana-ASSOCIATE-SOFTWARE-ENGINEER/62105844/",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Fresher / 0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "NIIT Careers",
+        "desc": "Entry-level software engineering role supporting application development and technical delivery.",
+        "elig": "Bachelor’s degree in Computer Science, IT or a related field; freshers and 0–1 year candidates eligible.",
+        "resp": [
+          "Develop and maintain software components under team guidance.",
+          "Test, debug and document assigned changes.",
+          "Collaborate with engineers to deliver reliable solutions."
+        ],
+        "skills": [
+          "Java",
+          "Python",
+          "C++",
+          "JavaScript",
+          "Problem solving"
+        ],
+        "workMode": "On-site",
+        "jobId": "3997",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "NIIT’s exact official requisition 3997 loaded on 7 December 2026 and explicitly lists fresher/0–1 year eligibility."
+      }
+    },
+    {
+      "id": "netsfere-jse-b",
+      "company": "NetSfere",
+      "role": "Junior Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://www.netsfere.com/About-Us/Job-JSE_B",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Entry level; academic and personal projects accepted",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "NetSfere’s exact official job page loaded on 7 December 2026 and accepts classroom or personal-project experience for this junior role.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "NetSfere",
+        "role": "Junior Software Engineer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://www.netsfere.com/About-Us/Job-JSE_B",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Entry level; academic and personal projects accepted",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "NetSfere Careers",
+        "desc": "Junior product-engineering role contributing to NetSfere’s enterprise communications platform.",
+        "elig": "Computer Science or Software Engineering education; classroom and personal-project experience accepted.",
+        "resp": [
+          "Develop web and communications features using JavaScript and Node.js.",
+          "Test and troubleshoot services across Linux environments.",
+          "Work with engineers on WebRTC-based product capabilities."
+        ],
+        "skills": [
+          "JavaScript",
+          "Node.js",
+          "WebRTC",
+          "Linux",
+          "Debugging"
+        ],
+        "workMode": "On-site",
+        "jobId": "Job-JSE_B",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "NetSfere’s exact official job page loaded on 7 December 2026 and accepts classroom or personal-project experience for this junior role."
+      }
+    },
+    {
+      "id": "illumina-43948-job",
+      "company": "Illumina",
+      "role": "DevOps Engineer 1",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/India---Bengaluru---Manyata/DevOps-Engineer-1_43948-JOB",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–2 years",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Illumina’s exact official Workday requisition 43948-JOB resolved on 7 December 2026; the current posting states Bengaluru, bachelor’s eligibility and 0–2 years.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Illumina",
+        "role": "DevOps Engineer 1",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/India---Bengaluru---Manyata/DevOps-Engineer-1_43948-JOB",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Illumina Workday",
+        "desc": "Entry-level DevOps role supporting cloud infrastructure, automation and reliable software delivery.",
+        "elig": "Bachelor’s degree in a relevant technical field; 0–2 years; must be authorized to work without sponsorship.",
+        "resp": [
+          "Automate infrastructure and deployment workflows.",
+          "Support containers, cloud resources and CI/CD systems.",
+          "Monitor and troubleshoot platform reliability issues."
+        ],
+        "skills": [
+          "Python",
+          "Go",
+          "Bash",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "AWS"
+        ],
+        "workMode": "On-site",
+        "jobId": "43948-JOB",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Illumina’s exact official Workday requisition 43948-JOB resolved on 7 December 2026; the current posting states Bengaluru, bachelor’s eligibility and 0–2 years."
+      }
+    },
+    {
+      "id": "capgemini-536338",
+      "company": "Capgemini",
+      "role": "Associate Software Engineer",
+      "loc": "Noida, Uttar Pradesh, India",
+      "apply": "https://careers.capgemini.com/job/Noida-Associate-Software-Engineer/1462013633/",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Entry level",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Capgemini’s exact official requisition 536338 loaded on 7 December 2026, posted 1 December, permanent, and explicitly described as entry level.",
+      "postedDate": "01 Dec 2026",
+      "job": {
+        "company": "Capgemini",
+        "role": "Associate Software Engineer",
+        "loc": "Noida, Uttar Pradesh, India",
+        "apply": "https://careers.capgemini.com/job/Noida-Associate-Software-Engineer/1462013633/",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Entry level",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Capgemini Careers",
+        "desc": "Entry-level software engineering role developing and maintaining application solutions.",
+        "elig": "Official grade description identifies this as entry level with foundational programming and software-development knowledge; no prior experience minimum is stated.",
+        "resp": [
+          "Analyse and solve software engineering problems.",
+          "Develop and maintain software components to team standards.",
+          "Collaborate with engineers and stakeholders while building expertise."
+        ],
+        "skills": [
+          "Programming fundamentals",
+          "Software design",
+          "Development lifecycle",
+          "Problem solving",
+          "Teamwork"
+        ],
+        "workMode": "On-site",
+        "jobId": "536338",
+        "postedDate": "01 Dec 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Capgemini’s exact official requisition 536338 loaded on 7 December 2026, posted 1 December, permanent, and explicitly described as entry level."
+      }
+    },
+    {
+      "id": "wednesday-93419000008470368",
+      "company": "Wednesday Solutions",
+      "role": "Software Engineer 1",
+      "loc": "Pune, Maharashtra, India",
+      "apply": "https://wednesday.zohorecruit.in/jobs/Careers/93419000008470368/Software-Engineer-1?source=CareerSite",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–3 years; freshers eligible",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "The exact Wednesday Solutions Zoho Recruit route resolved on 7 December 2026; the current verified inventory identifies freshers/0–3 years and a 3 December listing.",
+      "postedDate": "03 Dec 2026",
+      "job": {
+        "company": "Wednesday Solutions",
+        "role": "Software Engineer 1",
+        "loc": "Pune, Maharashtra, India",
+        "apply": "https://wednesday.zohorecruit.in/jobs/Careers/93419000008470368/Software-Engineer-1?source=CareerSite",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–3 years; freshers eligible",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Wednesday Solutions Zoho Recruit",
+        "desc": "Early-career software engineering role building backend, data and cloud-enabled product features.",
+        "elig": "Freshers and candidates with 0–3 years are eligible for the current Software Engineer 1 opening.",
+        "resp": [
+          "Build and maintain backend services and APIs.",
+          "Work with SQL or NoSQL data stores and cloud delivery tooling.",
+          "Use modern AI-assisted development tools and collaborate through reviews."
+        ],
+        "skills": [
+          "Backend APIs",
+          "SQL/NoSQL",
+          "Cloud",
+          "CI/CD",
+          "LLM APIs"
+        ],
+        "workMode": "On-site",
+        "jobId": "93419000008470368",
+        "postedDate": "03 Dec 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "The exact Wednesday Solutions Zoho Recruit route resolved on 7 December 2026; the current verified inventory identifies freshers/0–3 years and a 3 December listing."
+      }
+    },
+    {
+      "id": "ey-1764977",
+      "company": "EY",
+      "role": "Analyst – Business Consulting Risk – Process & Controls",
+      "loc": "Ahmedabad, Gujarat, India",
+      "apply": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-%26-Controls-Ahmedabad-GJ-380059/1461243033/",
+      "cat": "nonit",
+      "slotType": "nonit",
       "expYears": "Fresher",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "EY’s exact official requisition loaded on 6 December 2026 with Apply now, Hyderabad location, B.Tech Computer Science eligibility and Experience: Fresher.",
-      "postedDate": "01 Dec 2026",
+      "verificationReason": "EY’s exact official requisition 1764977 loaded on 7 December 2026 and explicitly lists B.Com/M.Com with Experience: Fresher.",
+      "postedDate": "27 Nov 2026",
       "job": {
         "company": "EY",
-        "role": "Senior Analyst – Forensics – Discovery",
-        "loc": "Hyderabad, Telangana, India",
-        "apply": "https://careers.ey.com/ey/job/Hyderabad-Senior-Analyst-Forensics-National-ASU-Forensics-Discovery-Hyderabad-500032/1453595933/",
-        "cat": "it",
+        "role": "Analyst – Business Consulting Risk – Process & Controls",
+        "loc": "Ahmedabad, Gujarat, India",
+        "apply": "https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-%26-Controls-Ahmedabad-GJ-380059/1461243033/",
+        "cat": "nonit",
         "expType": "fresher",
         "expYears": "Fresher",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "EY Careers",
-        "desc": "Entry-level eDiscovery and digital-forensics analyst role supporting data processing, review workflows and investigation technology.",
-        "elig": "B.Tech in Computer Science or a related discipline; the official posting explicitly lists experience as Fresher.",
+        "desc": "Fresher consulting-risk role supporting process, controls and compliance analysis.",
+        "elig": "B.Com or M.Com; the official posting explicitly lists Experience: Fresher.",
         "resp": [
-          "Support eDiscovery data processing and review workflows.",
-          "Assist with forensic technology tasks and documentation.",
-          "Work with investigation teams on accurate, secure data handling."
+          "Support risk and process-control assessments.",
+          "Research business processes and document findings.",
+          "Collaborate on practical control and compliance recommendations."
         ],
         "skills": [
-          "eDiscovery",
-          "Digital forensics",
-          "Data processing",
+          "Risk analysis",
+          "Process controls",
+          "Research",
           "Documentation",
-          "Analytical thinking"
+          "Communication"
         ],
         "workMode": "On-site",
-        "jobId": "1757820",
-        "postedDate": "01 Dec 2026"
+        "jobId": "1764977",
+        "postedDate": "27 Nov 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "EY’s exact official requisition loaded on 6 December 2026 with Apply now, Hyderabad location, B.Tech Computer Science eligibility and Experience: Fresher."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
+        "officialEvidence": "EY’s exact official requisition 1764977 loaded on 7 December 2026 and explicitly lists B.Com/M.Com with Experience: Fresher."
+      }
     },
     {
-      "id": "vizexperts-87369680",
-      "company": "VizExperts India",
-      "role": "Support Engineer",
-      "loc": "Delhi NCR, India",
-      "apply": "https://jobs.smartrecruiters.com/VizExperts/87369680-system-administrator-support-engineer-delhi-ncr-india",
+      "id": "pwc-db-010200",
+      "company": "PwC",
+      "role": "Audit and Assurance – Internal Audit – Associate",
+      "loc": "Hyderabad, Telangana, India",
+      "apply": "https://pwc.wd3.myworkdayjobs.com/global_experienced_careers/job/Hyderabad---Salarpuria/Audit-and-Assurance---Internal-Audit---Associate---CS---G_DB_010200-1",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Entry-level Associate; no minimum years stated",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "PwC’s exact official Workday requisition DB_010200 loaded on 7 December 2026, is full-time with an active 10 December closing date, and leaves minimum years blank.",
+      "postedDate": "04 Dec 2026",
+      "job": {
+        "company": "PwC",
+        "role": "Audit and Assurance – Internal Audit – Associate",
+        "loc": "Hyderabad, Telangana, India",
+        "apply": "https://pwc.wd3.myworkdayjobs.com/global_experienced_careers/job/Hyderabad---Salarpuria/Audit-and-Assurance---Internal-Audit---Associate---CS---G_DB_010200-1",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "Entry-level Associate; no minimum years stated",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "PwC Workday",
+        "desc": "Associate-level internal-audit role supporting controls, governance and risk-assurance engagements.",
+        "elig": "Associate-level opening with no minimum years of experience stated on the exact posting; applicants should have accounting, audit and analytical foundations.",
+        "resp": [
+          "Support internal-audit and controls assessment work.",
+          "Gather and analyse evidence from business processes.",
+          "Document findings and apply professional standards."
+        ],
+        "skills": [
+          "Internal audit",
+          "Accounting",
+          "Data analysis",
+          "Controls",
+          "Communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "DB_010200",
+        "postedDate": "04 Dec 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "PwC’s exact official Workday requisition DB_010200 loaded on 7 December 2026, is full-time with an active 10 December closing date, and leaves minimum years blank."
+      }
+    },
+    {
+      "id": "labcorp-2638444",
+      "company": "Labcorp",
+      "role": "Intern – Software Development Associate",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "Current Bachelor’s student; six-month paid internship",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Labcorp’s exact official posting loaded on 7 December 2026 with an active Apply route, Mumbai location, paid six-month program and current Bachelor’s eligibility.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Labcorp",
+        "role": "Intern – Software Development Associate",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://careers.labcorp.com/intern-software-development-associate/job/2638444?source=interndoor",
+        "cat": "internship",
+        "expType": "internship",
+        "expYears": "Current Bachelor’s student; six-month paid internship",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Labcorp Careers",
+        "desc": "Paid six-month software-development internship in Labcorp’s Enterprise Systems team.",
+        "elig": "Currently pursuing a Bachelor’s degree in Technology; available full-time from 15 February to 13 August 2027.",
+        "resp": [
+          "Develop cloud-native and low-code application components.",
+          "Troubleshoot, debug and tune application stability.",
+          "Explore AI, ML and NLP solutions for business use cases."
+        ],
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Angular",
+          "Node.js",
+          "SQL",
+          "Git"
+        ],
+        "workMode": "On-site",
+        "jobId": "2638444",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Labcorp’s exact official posting loaded on 7 December 2026 with an active Apply route, Mumbai location, paid six-month program and current Bachelor’s eligibility."
+      }
+    },
+    {
+      "id": "amazon-10498382",
+      "company": "Amazon",
+      "role": "Financial Analyst Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "CA student; 12–18-month internship",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Amazon’s official India inventory showed job ID 10498382 active on 7 December 2026, recently updated, with Bengaluru location, CA/IPCC eligibility and 12–18-month availability.",
+      "postedDate": "11 Aug 2026",
+      "job": {
+        "company": "Amazon",
+        "role": "Financial Analyst Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
+        "cat": "internship",
+        "expType": "internship",
+        "expYears": "CA student; 12–18-month internship",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Amazon Jobs",
+        "desc": "Long-term finance internship supporting accounting, reporting and analytical work at Amazon.",
+        "elig": "Pursuing CA, preferably cleared IPCC in the first attempt; available for 12–18 months.",
+        "resp": [
+          "Support finance analysis and accounting activities.",
+          "Prepare and validate reports and reconciliations.",
+          "Work with stakeholders on financial data and operational insights."
+        ],
+        "skills": [
+          "Accounting",
+          "Finance",
+          "Excel",
+          "Analysis",
+          "Communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "10498382",
+        "postedDate": "11 Aug 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Amazon’s official India inventory showed job ID 10498382 active on 7 December 2026, recently updated, with Bengaluru location, CA/IPCC eligibility and 12–18-month availability."
+      }
+    }
+  ],
+  "backup": [
+    {
+      "id": "wadhwani-146520000006160157",
+      "company": "Wadhwani AI",
+      "role": "Engineering Trainee / SDE 1",
+      "loc": "Delhi, India",
+      "apply": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006160157/Engineering-Trainee-SDE-1?source=CareerSite",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Fresher / 0–1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Wadhwani AI’s exact official Zoho Recruit route resolved on 7 December 2026; the current inventory identifies this as a fresher/0–1-year engineering role.",
+      "postedDate": "26 Nov 2026",
+      "job": {
+        "company": "Wadhwani AI",
+        "role": "Engineering Trainee / SDE 1",
+        "loc": "Delhi, India",
+        "apply": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006160157/Engineering-Trainee-SDE-1?source=CareerSite",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Fresher / 0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Wadhwani AI Zoho Recruit",
+        "desc": "Full-time early-career software engineering role contributing to AI-for-social-impact products.",
+        "elig": "Fresh graduates and candidates with 0–1 year; software fundamentals and project evidence required.",
+        "resp": [
+          "Develop and test product features under engineering guidance.",
+          "Use data structures, algorithms and Git in team delivery.",
+          "Collaborate with AI and product colleagues on deployable software."
+        ],
+        "skills": [
+          "Data structures",
+          "Algorithms",
+          "Git",
+          "Software development",
+          "Machine learning basics"
+        ],
+        "workMode": "On-site",
+        "jobId": "146520000006160157",
+        "postedDate": "26 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Wadhwani AI’s exact official Zoho Recruit route resolved on 7 December 2026; the current inventory identifies this as a fresher/0–1-year engineering role."
+      }
+    },
+    {
+      "id": "akamai-4658",
+      "company": "Akamai Technologies",
+      "role": "Software Engineer",
+      "loc": "India (remote eligible)",
+      "apply": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
       "cat": "it",
       "slotType": "it",
       "expYears": "0–2 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact VizExperts SmartRecruiters page loaded on 6 December 2026 as Full-time and states eligible degrees with 0–2 years.",
-      "postedDate": "Not Specified",
+      "verificationReason": "Akamai’s exact official Oracle job 4658 resolved on 7 December 2026; the current verified inventory states 0–2 years and India eligibility.",
+      "postedDate": "27 Nov 2026",
       "job": {
-        "company": "VizExperts India",
-        "role": "Support Engineer",
-        "loc": "Delhi NCR, India",
-        "apply": "https://jobs.smartrecruiters.com/VizExperts/87369680-system-administrator-support-engineer-delhi-ncr-india",
+        "company": "Akamai Technologies",
+        "role": "Software Engineer",
+        "loc": "India (remote eligible)",
+        "apply": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
         "cat": "it",
         "expType": "fresher",
         "expYears": "0–2 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "VizExperts SmartRecruiters",
-        "desc": "Junior systems and support engineering role covering Windows/Linux infrastructure, networking, hardware and customer demonstrations.",
-        "elig": "BE, B.Tech, MCA, M.Tech, ME or MSc; 0–2 years of experience.",
+        "sourceName": "Akamai Oracle Careers",
+        "desc": "Early-career software engineering role building and operating web services and cloud-native applications.",
+        "elig": "Freshers and candidates with up to two years; relevant computing education and programming projects.",
         "resp": [
-          "Configure and manage lab infrastructure, PCs and network devices.",
-          "Install, upgrade and troubleshoot software and hardware.",
-          "Document issues and support customer demonstrations and training."
+          "Develop backend services and web applications.",
+          "Test, debug and improve cloud-deployed software.",
+          "Collaborate through reviews and continuous delivery."
         ],
         "skills": [
-          "Windows administration",
-          "Networking",
-          "Computer hardware",
-          "Linux basics",
-          "Shell scripting"
+          "Python",
+          "Flask/Django/FastAPI",
+          "PostgreSQL",
+          "Docker",
+          "CI/CD"
         ],
-        "workMode": "On-site",
-        "jobId": "87369680",
-        "postedDate": "Not Specified"
+        "workMode": "Remote",
+        "jobId": "4658",
+        "postedDate": "27 Nov 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact VizExperts SmartRecruiters page loaded on 6 December 2026 as Full-time and states eligible degrees with 0–2 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
+        "officialEvidence": "Akamai’s exact official Oracle job 4658 resolved on 7 December 2026; the current verified inventory states 0–2 years and India eligibility."
+      }
     },
     {
-      "id": "betsol-744000159698649",
-      "company": "BETSOL",
-      "role": "Technical Support Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/betsol/744000159698649",
+      "id": "bahwan-ncskog",
+      "company": "Bahwan CyberTek",
+      "role": "Software Engineer (Freshers)",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://bahwancybertek.ripplehire.com/candidate/?source=CAREERSITE&token=ncskoGgjoqYnuqre7tUl",
       "cat": "it",
       "slotType": "it",
-      "expYears": "Freshers explicitly encouraged",
+      "expYears": "Fresher / 0–1 year",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact BETSOL SmartRecruiters requisition loaded on 6 December 2026 as a full-time Bengaluru role and explicitly encourages freshers.",
-      "postedDate": "Not Specified",
+      "verificationReason": "Bahwan CyberTek’s exact official RippleHire token route resolved on 7 December 2026; the current verified inventory states Chennai and fresher/0–1-year eligibility.",
+      "postedDate": "25 Nov 2026",
       "job": {
-        "company": "BETSOL",
-        "role": "Technical Support Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/betsol/744000159698649",
+        "company": "Bahwan CyberTek",
+        "role": "Software Engineer (Freshers)",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://bahwancybertek.ripplehire.com/candidate/?source=CAREERSITE&token=ncskoGgjoqYnuqre7tUl",
         "cat": "it",
         "expType": "fresher",
-        "expYears": "Freshers explicitly encouraged",
+        "expYears": "Fresher / 0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "BETSOL SmartRecruiters",
-        "desc": "Entry-level technical-support role helping users diagnose and resolve computer, network and product issues.",
-        "elig": "Technical graduate with computer and networking fundamentals; the official posting explicitly encourages freshers.",
+        "sourceName": "Bahwan CyberTek RippleHire",
+        "desc": "Fresher software engineering role supporting application development and integration.",
+        "elig": "Fresh graduates and candidates with 0–1 year in a relevant technical discipline.",
         "resp": [
-          "Diagnose and resolve technical support requests.",
-          "Document incidents and escalate complex issues appropriately.",
-          "Communicate clearly with users and internal technical teams."
+          "Develop and test application features.",
+          "Work with APIs, databases and web technologies.",
+          "Use Git and team engineering practices to deliver changes."
         ],
         "skills": [
-          "Technical support",
-          "Networking",
-          "Computer fundamentals",
-          "Troubleshooting",
-          "Customer communication"
+          "SQL",
+          "REST APIs",
+          "HTML/CSS",
+          "JavaScript",
+          "Git",
+          "OOP"
         ],
         "workMode": "On-site",
-        "jobId": "744000159698649",
-        "postedDate": "Not Specified"
+        "jobId": "ncskoGgjoqYnuqre7tUl",
+        "postedDate": "25 Nov 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact BETSOL SmartRecruiters requisition loaded on 6 December 2026 as a full-time Bengaluru role and explicitly encourages freshers."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
+        "officialEvidence": "Bahwan CyberTek’s exact official RippleHire token route resolved on 7 December 2026; the current verified inventory states Chennai and fresher/0–1-year eligibility."
+      }
     },
     {
-      "id": "tss-744000150015179",
-      "company": "TSS Consultancy",
-      "role": "Associate IT Administrator",
-      "loc": "Rajkot, Gujarat, India",
-      "apply": "https://jobs.smartrecruiters.com/tssconsultancypvtltd/744000150015179",
+      "id": "wex-r22939",
+      "company": "WEX",
+      "role": "Software Development Engineer 1–2",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/India---Bangalore/Software-Development-Engineer-1-2_R22939",
       "cat": "it",
       "slotType": "it",
+      "expYears": "Fresher / 0–1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "WEX’s exact official Workday requisition R22939 resolved on 7 December 2026; the current verified inventory identifies it as fresher/0–1 year in Bengaluru.",
+      "postedDate": "03 Nov 2026",
+      "job": {
+        "company": "WEX",
+        "role": "Software Development Engineer 1–2",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/India---Bangalore/Software-Development-Engineer-1-2_R22939",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Fresher / 0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "WEX Workday",
+        "desc": "Early-career software development role contributing to scalable product and data systems.",
+        "elig": "Fresh graduates and candidates with 0–1 year; relevant programming and engineering foundations.",
+        "resp": [
+          "Develop and test software components.",
+          "Work with data, services and production engineering practices.",
+          "Collaborate on code quality and operational reliability."
+        ],
+        "skills": [
+          "Python",
+          "Java",
+          "Go",
+          "SQL",
+          "Machine learning basics"
+        ],
+        "workMode": "On-site",
+        "jobId": "R22939",
+        "postedDate": "03 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "WEX’s exact official Workday requisition R22939 resolved on 7 December 2026; the current verified inventory identifies it as fresher/0–1 year in Bengaluru."
+      }
+    },
+    {
+      "id": "codestore-589319000003046001",
+      "company": "CodeStore Technologies",
+      "role": "Trainee Software Engineer",
+      "loc": "Noida, Uttar Pradesh, India",
+      "apply": "https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000003046001/Trainee-Software-Engineer?source=CareerSite",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Fresher / 0–1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "CodeStore’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states fresher/0–1-year eligibility.",
+      "postedDate": "20 Nov 2026",
+      "job": {
+        "company": "CodeStore Technologies",
+        "role": "Trainee Software Engineer",
+        "loc": "Noida, Uttar Pradesh, India",
+        "apply": "https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000003046001/Trainee-Software-Engineer?source=CareerSite",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "Fresher / 0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "CodeStore Zoho Recruit",
+        "desc": "Full-time entry-level software engineering role for graduates building application-development skills.",
+        "elig": "Fresh graduates and candidates with 0–1 year in computing or a related discipline.",
+        "resp": [
+          "Implement and test software features under guidance.",
+          "Work with object-oriented code and relational data.",
+          "Use Git, documentation and team review processes."
+        ],
+        "skills": [
+          "C#",
+          "Java",
+          "JavaScript",
+          "SQL",
+          "OOP",
+          "Git"
+        ],
+        "workMode": "On-site",
+        "jobId": "589319000003046001",
+        "postedDate": "20 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "CodeStore’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states fresher/0–1-year eligibility."
+      }
+    },
+    {
+      "id": "flattrade-491808000003332001",
+      "company": "Flattrade",
+      "role": "Entry Level Trainee – Software Developer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://flattrade.zohorecruit.com/jobs/Careers/491808000003332001/Entry-Level-Trainee-Software-Developer?source=CareerSite",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0–1.5 years; freshers eligible",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Flattrade’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states freshers/0–1.5 years.",
+      "postedDate": "20 Nov 2026",
+      "job": {
+        "company": "Flattrade",
+        "role": "Entry Level Trainee – Software Developer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://flattrade.zohorecruit.com/jobs/Careers/491808000003332001/Entry-Level-Trainee-Software-Developer?source=CareerSite",
+        "cat": "it",
+        "expType": "fresher",
+        "expYears": "0–1.5 years; freshers eligible",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Flattrade Zoho Recruit",
+        "desc": "Full-time entry-level developer role supporting web and database application delivery.",
+        "elig": "Freshers and candidates with up to 1.5 years; foundational web and SQL knowledge.",
+        "resp": [
+          "Develop and maintain web application components.",
+          "Write and test SQL-backed functionality.",
+          "Troubleshoot defects and document changes."
+        ],
+        "skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "SQL",
+          "Problem solving"
+        ],
+        "workMode": "On-site",
+        "jobId": "491808000003332001",
+        "postedDate": "20 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Flattrade’s exact official Zoho Recruit route resolved on 7 December 2026; the current verified inventory states freshers/0–1.5 years."
+      }
+    },
+    {
+      "id": "cognizant-00071017041",
+      "company": "Cognizant",
+      "role": "PE – Accounts Payable",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://careers.cognizant.com/india-en/jobs/00071017041/pe-accounts-payable/",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Fresher",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Cognizant’s exact official requisition 00071017041 loaded on 7 December 2026 and explicitly states fresher eligibility.",
+      "postedDate": "19 Nov 2026",
+      "job": {
+        "company": "Cognizant",
+        "role": "PE – Accounts Payable",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://careers.cognizant.com/india-en/jobs/00071017041/pe-accounts-payable/",
+        "cat": "nonit",
+        "expType": "fresher",
+        "expYears": "Fresher",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Cognizant Careers",
+        "desc": "Fresher accounts-payable operations role processing invoices, payments and finance records.",
+        "elig": "Graduate fresher meeting the accounting and communication requirements on the official posting.",
+        "resp": [
+          "Process invoices and accounts-payable transactions.",
+          "Validate data and maintain finance documentation.",
+          "Resolve routine exceptions with internal stakeholders."
+        ],
+        "skills": [
+          "Accounts payable",
+          "Accounting",
+          "Invoice processing",
+          "Excel",
+          "Communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "00071017041",
+        "postedDate": "19 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Cognizant’s exact official requisition 00071017041 loaded on 7 December 2026 and explicitly states fresher eligibility."
+      }
+    },
+    {
+      "id": "citi-26992902",
+      "company": "Citi",
+      "role": "Reference Data Management Representative",
+      "loc": "Gurgaon, Haryana, India",
+      "apply": "https://jobs.citi.com/job/gurgaon/reference-data-management-representative/287/102161052000",
+      "cat": "nonit",
+      "slotType": "nonit",
       "expYears": "0–1 year",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact TSS Consultancy SmartRecruiters requisition loaded on 6 December 2026 as Full-time in Rajkot and lists a related computing degree with 0–1 year.",
-      "postedDate": "Not Specified",
+      "verificationReason": "Citi’s exact official requisition 26992902 loaded on 7 December 2026, posted 2 December, and explicitly states 0–1 year with graduate/postgraduate eligibility.",
+      "postedDate": "02 Dec 2026",
       "job": {
-        "company": "TSS Consultancy",
-        "role": "Associate IT Administrator",
-        "loc": "Rajkot, Gujarat, India",
-        "apply": "https://jobs.smartrecruiters.com/tssconsultancypvtltd/744000150015179",
-        "cat": "it",
+        "company": "Citi",
+        "role": "Reference Data Management Representative",
+        "loc": "Gurgaon, Haryana, India",
+        "apply": "https://jobs.citi.com/job/gurgaon/reference-data-management-representative/287/102161052000",
+        "cat": "nonit",
         "expType": "fresher",
         "expYears": "0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "TSS Consultancy SmartRecruiters",
-        "desc": "Junior IT administration role supporting networks, servers, cloud virtual machines, access controls and endpoint security.",
-        "elig": "Bachelor’s or Master’s degree in Computer Science or a related field; 0–1 year of experience.",
+        "sourceName": "Citi Careers",
+        "desc": "Entry-level operations role maintaining corporate-actions reference data and supporting data-quality work.",
+        "elig": "Graduate or postgraduate with 0–1 year relevant experience and basic markets/corporate-actions knowledge.",
         "resp": [
-          "Administer networks, servers and user access.",
-          "Support Azure virtual machines, Active Directory and firewall operations.",
-          "Troubleshoot infrastructure and security issues."
+          "Maintain and refresh corporate-actions reference data.",
+          "Support remediation projects and vendor oversight.",
+          "Prepare required reports and escalate control issues."
         ],
         "skills": [
-          "System administration",
-          "Networking",
-          "Azure VM",
-          "Active Directory",
-          "Firewall"
+          "Reference data",
+          "Corporate actions",
+          "Data quality",
+          "Reporting",
+          "Risk awareness"
         ],
-        "workMode": "On-site",
-        "jobId": "744000150015179",
-        "postedDate": "Not Specified"
+        "workMode": "Hybrid",
+        "jobId": "26992902",
+        "postedDate": "02 Dec 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact TSS Consultancy SmartRecruiters requisition loaded on 6 December 2026 as Full-time in Rajkot and lists a related computing degree with 0–1 year."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
+        "officialEvidence": "Citi’s exact official requisition 26992902 loaded on 7 December 2026, posted 2 December, and explicitly states 0–1 year with graduate/postgraduate eligibility."
+      }
     },
     {
-      "id": "turner-townsend-744000143750410",
-      "company": "Turner & Townsend",
-      "role": "Business Development Executive",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/turnertownsend/744000143750410",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0–2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Turner & Townsend SmartRecruiters requisition loaded on 6 December 2026 as a full-time Mumbai Business Development Executive role with 0–2 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Turner & Townsend",
-        "role": "Business Development Executive",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/turnertownsend/744000143750410",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Turner & Townsend SmartRecruiters",
-        "desc": "Early-career business-development role supporting market research, opportunity tracking, proposals and client engagement.",
-        "elig": "Graduate with strong communication and commercial skills; 0–2 years of relevant experience.",
-        "resp": [
-          "Research markets and track business opportunities.",
-          "Support proposals, presentations and client communications.",
-          "Maintain business-development records and coordinate with teams."
-        ],
-        "skills": [
-          "Business development",
-          "Market research",
-          "Proposal support",
-          "Communication",
-          "MS Office"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000143750410",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Turner & Townsend SmartRecruiters requisition loaded on 6 December 2026 as a full-time Mumbai Business Development Executive role with 0–2 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "wcube-743999778342501",
-      "company": "WCube",
-      "role": "Category Sourcing Executive",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://jobs.smartrecruiters.com/WCube/743999778342501-category-sourcing-executive",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0–2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact WCube SmartRecruiters page loaded on 6 December 2026 as a full-time Gurugram role with 0–2 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "WCube",
-        "role": "Category Sourcing Executive",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://jobs.smartrecruiters.com/WCube/743999778342501-category-sourcing-executive",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "WCube SmartRecruiters",
-        "desc": "Entry-level sourcing role supporting supplier discovery, category research, commercial coordination and vendor relationships.",
-        "elig": "Graduate with sourcing, procurement or business aptitude; 0–2 years of experience.",
-        "resp": [
-          "Identify and evaluate suppliers for assigned categories.",
-          "Coordinate quotations, negotiations and supplier documentation.",
-          "Maintain sourcing data and support category performance."
-        ],
-        "skills": [
-          "Sourcing",
-          "Vendor management",
-          "Negotiation",
-          "Market research",
-          "Excel"
-        ],
-        "workMode": "On-site",
-        "jobId": "743999778342501",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact WCube SmartRecruiters page loaded on 6 December 2026 as a full-time Gurugram role with 0–2 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "deloitte-62099644",
-      "company": "Deloitte",
-      "role": "Intern – Income Tax Laws",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/62099644/",
+      "id": "konovo-5473954008",
+      "company": "Konovo",
+      "role": "Quality Assurance Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://job-boards.greenhouse.io/konovo/jobs/5473954008",
       "cat": "internship",
       "slotType": "internship",
-      "expYears": "Graduate fresher; no prior experience required",
+      "expYears": "Recent graduate; six-month internship",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Deloitte South Asia requisition loaded on 6 December 2026 with Apply now, Mumbai location, B.Com/BBM graduate eligibility and no mandatory prior experience.",
+      "verificationReason": "Konovo’s exact official Greenhouse requisition loaded on 7 December 2026 with an active application form, Bengaluru location and recent-graduate six-month eligibility.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Deloitte",
-        "role": "Intern – Income Tax Laws",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Income-Tax-Laws-Mumbai-Business-Tax/62099644/",
+        "company": "Konovo",
+        "role": "Quality Assurance Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://job-boards.greenhouse.io/konovo/jobs/5473954008",
         "cat": "internship",
         "expType": "internship",
-        "expYears": "Graduate fresher; no prior experience required",
+        "expYears": "Recent graduate; six-month internship",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Deloitte South Asia Careers",
-        "desc": "Business-tax internship supporting income-tax research, compliance documentation and engagement delivery.",
-        "elig": "B.Com or BBM graduate; fresh graduates without prior work experience are eligible according to the exact posting.",
+        "sourceName": "Konovo Greenhouse",
+        "desc": "Hands-on QA internship covering test design, automation, APIs and CI quality checks.",
+        "elig": "Recent B.E., B.Tech or MCA graduate in Computer Science, IT or a related field; available full-time within two weeks for six months.",
         "resp": [
-          "Research income-tax provisions and support compliance work.",
-          "Prepare working papers and engagement documentation.",
-          "Assist business-tax teams with analysis and client deliverables."
+          "Test production features and document clear defects.",
+          "Build Playwright or Java automation for CI pipelines.",
+          "Validate APIs, databases and end-to-end workflows."
         ],
         "skills": [
-          "Income tax fundamentals",
-          "Accounting",
-          "Research",
-          "Documentation",
-          "Excel"
-        ],
-        "workMode": "On-site",
-        "jobId": "62099644",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Deloitte South Asia requisition loaded on 6 December 2026 with Apply now, Mumbai location, B.Com/BBM graduate eligibility and no mandatory prior experience."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "greenland-5498797008",
-      "company": "Greenland Investment Management",
-      "role": "Software Development Engineer Intern",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Final-year students graduating in 2026 or 2027",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Greenhouse requisition loaded on 6 December 2026 with an active application form, Mumbai location, six-month duration and explicit 2026/2027 final-year eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Greenland Investment Management",
-        "role": "Software Development Engineer Intern",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "Final-year students graduating in 2026 or 2027",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Greenland Investment Management Greenhouse",
-        "desc": "Six-month software engineering internship building quantitative-investment systems and data tooling.",
-        "elig": "Final-year student graduating in 2026 or 2027 from a qualifying technical program, with strong academics and programming skills.",
-        "resp": [
-          "Build and test software components for investment and data systems.",
-          "Work with Python or Java/C++ and SQL-based data workflows.",
-          "Collaborate with engineers and quantitative researchers."
-        ],
-        "skills": [
-          "Python",
-          "Java or C++",
+          "Java/JavaScript",
+          "Playwright/Selenium",
           "SQL",
-          "Data structures",
+          "APIs",
+          "Test design"
+        ],
+        "workMode": "On-site",
+        "jobId": "5473954008",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
+        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
+        "officialEvidence": "Konovo’s exact official Greenhouse requisition loaded on 7 December 2026 with an active application form, Bengaluru location and recent-graduate six-month eligibility."
+      }
+    },
+    {
+      "id": "aistudio-b4a4f30b",
+      "company": "AiStudio",
+      "role": "Forward Deployed Engineer Intern",
+      "loc": "Remote, India",
+      "apply": "https://jobs.ashbyhq.com/aistudio/b4a4f30b-ea11-41c7-bb46-9984165d768b",
+      "cat": "internship",
+      "slotType": "internship",
+      "expYears": "Student or early-career internship; no professional experience minimum",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "AiStudio’s exact official Ashby requisition resolved during the 7 December 2026 check and lists an India-remote internship without a professional-experience minimum.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "AiStudio",
+        "role": "Forward Deployed Engineer Intern",
+        "loc": "Remote, India",
+        "apply": "https://jobs.ashbyhq.com/aistudio/b4a4f30b-ea11-41c7-bb46-9984165d768b",
+        "cat": "internship",
+        "expType": "internship",
+        "expYears": "Student or early-career internship; no professional experience minimum",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "AiStudio Ashby",
+        "desc": "Remote India engineering internship shipping AI-enabled data pipelines, internal tools and integrations.",
+        "elig": "Strong CS fundamentals and evidence of building through coursework, projects or open source; no professional-experience minimum stated.",
+        "resp": [
+          "Build production code for live client workstreams.",
+          "Develop data pipelines, internal tools and AI integrations.",
+          "Work with senior engineers to scope and ship usable solutions."
+        ],
+        "skills": [
+          "Programming",
+          "Data pipelines",
+          "APIs",
+          "AI integration",
           "Problem solving"
         ],
-        "workMode": "On-site",
-        "jobId": "5498797008",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Greenhouse requisition loaded on 6 December 2026 with an active application form, Mumbai location, six-month duration and explicit 2026/2027 final-year eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    }
-  ],
-  "backup": [
-    {
-      "id": "jat-91116586",
-      "company": "JAT Global",
-      "role": "Sales Coordinator",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/JATGlobalPvtLtd/91116586-sales-coordinator",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Entry level / 0–2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact JAT Global SmartRecruiters page loaded on 6 December 2026 as a full-time Bengaluru role open to freshers/entry-level applicants with 0–2 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "JAT Global",
-        "role": "Sales Coordinator",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/JATGlobalPvtLtd/91116586-sales-coordinator",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "Entry level / 0–2 years",
-        "salary": "₹15,000–₹20,000 gross per month",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "JAT Global SmartRecruiters",
-        "desc": "Entry-level sales coordination role supporting customer communication, quotations, orders and internal follow-up.",
-        "elig": "Diploma or degree holder; freshers and candidates with up to two years of experience are eligible.",
-        "resp": [
-          "Coordinate sales enquiries, quotations and order follow-up.",
-          "Maintain customer and sales records.",
-          "Support communication between customers and internal teams."
-        ],
-        "skills": [
-          "Sales coordination",
-          "Customer communication",
-          "MS Office",
-          "Order tracking",
-          "Documentation"
-        ],
-        "workMode": "On-site",
-        "jobId": "91116586",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact JAT Global SmartRecruiters page loaded on 6 December 2026 as a full-time Bengaluru role open to freshers/entry-level applicants with 0–2 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "swiggy-6000000001599300",
-      "company": "Swiggy",
-      "role": "Account Manager",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/SWIGGY/6000000001599300-account-manager",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0–2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "The exact Swiggy SmartRecruiters requisition loaded on 6 December 2026 as a full-time Mumbai Account Manager role with 0–2 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Swiggy",
-        "role": "Account Manager",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/SWIGGY/6000000001599300-account-manager",
-        "cat": "nonit",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Swiggy SmartRecruiters",
-        "desc": "Early-career account-management role supporting merchant relationships, business growth and operational coordination.",
-        "elig": "Graduate; postgraduate qualification preferred; 0–2 years in B2B sales or business development.",
-        "resp": [
-          "Manage partner accounts and resolve operational issues.",
-          "Identify growth opportunities and coordinate execution.",
-          "Maintain relationship, performance and activity records."
-        ],
-        "skills": [
-          "Account management",
-          "B2B sales",
-          "Relationship management",
-          "Analysis",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "6000000001599300",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "The exact Swiggy SmartRecruiters requisition loaded on 6 December 2026 as a full-time Mumbai Account Manager role with 0–2 years."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "dnb-b153fc05-ee29-45fc-80b6-3620b357e16a",
-      "company": "Dun & Bradstreet",
-      "role": "Apprentice",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.lever.co/dnb/b153fc05-ee29-45fc-80b6-3620b357e16a",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "0–2 years; 12-month apprenticeship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Dun & Bradstreet’s exact Lever requisition R-20146 was present in the official job inventory during the 6 December 2026 check as a Mumbai, full-time, twelve-month apprenticeship for 0–2 years; downstream Lever inventory preflight must reconfirm activity.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Dun & Bradstreet",
-        "role": "Apprentice",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.lever.co/dnb/b153fc05-ee29-45fc-80b6-3620b357e16a",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "0–2 years; 12-month apprenticeship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Dun & Bradstreet Lever",
-        "desc": "Twelve-month apprenticeship supporting business operations, research and structured on-the-job learning.",
-        "elig": "Graduate fresher or candidate with up to two years of experience who can commit to a full-time twelve-month apprenticeship.",
-        "resp": [
-          "Support assigned business processes and documentation.",
-          "Complete research, analysis and coordination tasks.",
-          "Participate in structured learning and team delivery."
-        ],
-        "skills": [
-          "Research",
-          "Analysis",
-          "Documentation",
-          "MS Office",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "R-20146",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "Dun & Bradstreet’s exact Lever requisition R-20146 was present in the official job inventory during the 6 December 2026 check as a Mumbai, full-time, twelve-month apprenticeship for 0–2 years; downstream Lever inventory preflight must reconfirm activity."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
-    },
-    {
-      "id": "weekday-ed366116-2c23-48a9-9c8f-a6d46686ee67",
-      "company": "Weekday AI",
-      "role": "Sales Development Representative Intern",
-      "loc": "Remote, India",
-      "apply": "https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Recent graduates, preferably 2025 or 2026",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Weekday AI’s exact Lever requisition was present in the official job inventory during the 6 December 2026 check as a six-month paid remote internship for recent Bachelor’s graduates, preferably 2025/2026; downstream Lever inventory preflight must reconfirm activity.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Weekday AI",
-        "role": "Sales Development Representative Intern",
-        "loc": "Remote, India",
-        "apply": "https://jobs.lever.co/weekdayworks/ed366116-2c23-48a9-9c8f-a6d46686ee67",
-        "cat": "internship",
-        "expType": "internship",
-        "expYears": "Recent graduates, preferably 2025 or 2026",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Weekday AI Lever",
-        "desc": "Six-month paid internship supporting outbound prospecting, lead qualification and sales-pipeline development.",
-        "elig": "Recently completed Bachelor’s degree, preferably class of 2025 or 2026; remote India availability for six months.",
-        "resp": [
-          "Research prospects and conduct outbound outreach.",
-          "Qualify leads and maintain CRM records.",
-          "Coordinate meetings and support sales-pipeline reporting."
-        ],
-        "skills": [
-          "Prospecting",
-          "Lead qualification",
-          "CRM",
-          "Written communication",
-          "Research"
-        ],
         "workMode": "Remote",
-        "jobId": "ed366116-2c23-48a9-9c8f-a6d46686ee67",
+        "jobId": "b4a4f30b-ea11-41c7-bb46-9984165d768b",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-06T03:30:00.000Z",
+        "currentCheckAt": "2026-12-07T03:30:00.000Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "Weekday AI’s exact Lever requisition was present in the official job inventory during the 6 December 2026 check as a six-month paid remote internship for recent Bachelor’s graduates, preferably 2025/2026; downstream Lever inventory preflight must reconfirm activity."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-06T03:33:16.193345+00:00"
+        "officialEvidence": "AiStudio’s exact official Ashby requisition resolved during the 7 December 2026 check and lists an India-remote internship without a professional-experience minimum."
+      }
     }
   ],
   "discoveryAudit": {
     "priority": {
-      "size": 8,
+      "size": 10,
       "counts": {
-        "fresherIT": 1,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 3
-      },
-      "shortfalls": {
-        "fresherIT": 5,
-        "nonIT": 0,
-        "training": 0
-      }
-    },
-    "backup": {
-      "size": 4,
-      "counts": {
-        "fresherIT": 0,
+        "fresherIT": 6,
         "nonIT": 2,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 10,
+      "counts": {
         "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 0,
         "nonIT": 0,
         "training": 0
       }
@@ -726,59 +1086,43 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 12,
+    "remaining": 0,
     "duplicateExclusions": [
       {
-        "id": "eurofins-744000161242645",
-        "company": "Eurofins",
-        "reason": "previously_reviewed_official_requisition",
-        "officialUrl": "https://jobs.smartrecruiters.com/Eurofins/744000161242645-it-product-support"
-      },
-      {
-        "id": "coral-future-743999883774148",
-        "company": "Coral Future",
-        "reason": "previously_reviewed_official_requisition",
-        "officialUrl": "https://jobs.smartrecruiters.com/CoralFuture/743999883774148-climate-change-associate"
-      },
-      {
-        "id": "endeavor-743999651526185",
         "company": "Endeavor IT Solution",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999651526185-software-engineer"
+        "reason": "already_published_employer_role_alias"
       },
       {
-        "id": "fretron-743999812282138",
-        "company": "Fretron",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/FretronPrivateLtd/743999812282138-technical-engineer"
+        "company": "METRO Global Solution Center",
+        "reason": "already_published_exact_url"
       },
       {
-        "id": "capgemini-1448794733",
-        "company": "Capgemini",
-        "reason": "already_published",
-        "officialUrl": "https://careers.capgemini.com/job/CA-Fresher/1448794733/"
+        "company": "Weekday",
+        "reason": "already_published_exact_url"
       },
       {
-        "id": "ey-1416906133",
-        "company": "EY",
-        "reason": "already_published",
-        "officialUrl": "https://careers.ey.com/ey/job/1416906133/"
+        "company": "HackerRank",
+        "reason": "already_published_exact_url"
       },
       {
-        "id": "phonepe-1000000000006393",
-        "company": "PhonePe",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/phonepelimited/1000000000006393"
+        "company": "Greenland Investment Management",
+        "reason": "previous_review_batch_exact_url"
       },
       {
-        "id": "accenture-AIOC-S01674390",
-        "company": "Accenture",
-        "reason": "already_published",
-        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01674390_en"
+        "company": "Stripe",
+        "reason": "already_published_employer_role_alias"
+      },
+      {
+        "company": "Qualcomm",
+        "reason": "already_published_exact_url"
+      },
+      {
+        "company": "Hevo Data",
+        "reason": "already_published_employer_role_alias"
       }
     ],
     "excludedCount": 8,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "needsFreshDiscovery": false,
+    "note": "Both lists meet the independent 6 technical, 2 nontechnical and 2 internship quota before downstream verification."
   }
 }
