@@ -53,7 +53,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Salesforce's exact official Workday requisition JR368441 resolved during the 8 December 2026 check as a Futureforce new-graduate Systems Engineering Associate opening in Hyderabad."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "agilon-r003701",
@@ -102,7 +105,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "agilon health's exact official Workday requisition R003701 resolved on 8 December 2026 and states 0–12 months of experience for the Bengaluru Associate Software Engineer role."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "verizon-r1104265",
@@ -151,7 +157,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Verizon's exact official requisition R-1104265 resolved on 8 December 2026 with an active application route and a bachelor's-degree entry path; closing date shown as 15 December 2026."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "equifax-j00180406",
@@ -200,7 +209,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Equifax's exact official Early Careers requisition J00180406 resolved during the 8 December 2026 check for a Mumbai Trainee Data Scientist opening."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "toxsl-98799296",
@@ -249,7 +261,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "ToXSL's exact official SmartRecruiters posting 98799296 loaded on 8 December 2026 with an active interest action and explicitly welcomes freshers with 0–2 years."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "lnw-r323123",
@@ -298,7 +313,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Light & Wonder's exact official Workday requisition R323123 resolved on 8 December 2026 as an active full-time Associate Software Engineer (Java) role in Pune."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "spglobal-333095",
@@ -347,7 +365,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "S&P Global's exact official job 333095 was active during the 8 December 2026 check and explicitly encourages fresh graduates with 0–2 years."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "amazon-10621754",
@@ -396,7 +417,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Amazon's official transportation inventory listed exact Job ID 10621754 on 8 December 2026 as posted 7 December for Hyderabad Relay Operations."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "deloitte-61235344",
@@ -445,7 +469,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Deloitte's exact official South Asia requisition 61235344 resolved on 8 December 2026 with an active Apply now action for the Mumbai Human Resources internship."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "wayground-bceb284f",
@@ -494,7 +521,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Wayground's exact official Lever requisition bceb284f-56bd-48a1-9c46-dec05d28dc18 was live on 8 December 2026 with a full application route for a six-month Bengaluru internship."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     }
   ],
   "backup": [
@@ -545,7 +575,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "HP's exact official Workday requisition 3162813 resolved during the 8 December 2026 check as an active entry-level technical support opening."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "dassault-550648",
@@ -594,7 +627,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Dassault Systèmes' exact official requisition 550648 resolved on 8 December 2026 for the Pune software-engineering opening."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "cookzy-associate-product-engineer",
@@ -643,7 +679,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Cookzy's exact official Associate Product Engineer career page resolved on 8 December 2026 with an active application route and fresh-graduate eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "brevo-0ea2953e",
@@ -692,56 +731,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Brevo's exact official Lever application route 0ea2953e-d4a7-4e4e-9e8e-4bd3ba2226a6 was live on 8 December 2026 and its form includes fresher and less-than-one-year options."
-      }
-    },
-    {
-      "id": "cencora-r2617120",
-      "company": "Cencora",
-      "role": "AI Developer 1",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://careers.cencora.com/us/en/job/CHKCENUSR2617120EXTERNALENUS/",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Less than 2 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Cencora's exact official requisition R2617120 was active in the 8 December 2026 check and requires less than two years of relevant technical experience.",
-      "postedDate": "26 Nov 2026",
-      "job": {
-        "company": "Cencora",
-        "role": "AI Developer 1",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://careers.cencora.com/us/en/job/CHKCENUSR2617120EXTERNALENUS/",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Less than 2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Cencora Careers",
-        "desc": "Early-career AI development role designing models, data pipelines and machine-learning applications for healthcare operations.",
-        "elig": "Bachelor's degree in a relevant technical field with less than two years in ML, MLOps, platform, DevOps or software engineering.",
-        "resp": [
-          "Design and implement AI models and applications.",
-          "Prepare data and build model-training pipelines.",
-          "Evaluate results and collaborate with business stakeholders."
-        ],
-        "skills": [
-          "Python",
-          "Machine learning",
-          "Data analysis",
-          "MLOps",
-          "Cloud"
-        ],
-        "workMode": "On-site",
-        "jobId": "R2617120",
-        "postedDate": "26 Nov 2026"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-08T03:40:03.646Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "Cencora's exact official requisition R2617120 was active in the 8 December 2026 check and requires less than two years of relevant technical experience."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "phonepe-1000000000007254",
@@ -790,7 +783,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "PhonePe's exact official SmartRecruiters job 1000000000007254 resolved during the 8 December 2026 check and states CA with 0–1 years post-qualification."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "paytm-d071f4bc",
@@ -839,7 +835,10 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Paytm's exact official Lever application d071f4bc-e651-48dc-85ae-a8ee904fd0fa was active on 8 December 2026 and exposes a 0–1 years experience option."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     },
     {
       "id": "zebra-jr103480",
@@ -888,74 +887,13 @@
         "currentCheckAt": "2026-12-08T03:40:03.646Z",
         "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
         "officialEvidence": "Zebra's exact official Workday requisition JR103480 resolved on 8 December 2026 as a full-time six-month Bengaluru software-engineering internship."
-      }
-    },
-    {
-      "id": "karya-5469564008",
-      "company": "Karya",
-      "role": "Research Engineering Intern, AI Evaluations",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-      "cat": "internship",
-      "slotType": "internship",
-      "expYears": "Student or recent graduate internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Karya's exact official Greenhouse requisition 5469564008 was live on 8 December 2026 for a Bengaluru Research Engineering internship and accepts current or recent graduates.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern, AI Evaluations",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-        "cat": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Student or recent graduate internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Karya Greenhouse",
-        "desc": "AI evaluation research internship building datasets, inference workflows, quality checks and reproducible analysis tooling.",
-        "elig": "Current or recent bachelor's or master's student in computer science, ML, NLP or a related field with Python and statistics foundations.",
-        "resp": [
-          "Prepare datasets and run model inference for evaluations.",
-          "Monitor annotation pipelines and troubleshoot quality issues.",
-          "Compute evaluation metrics and document reproducible results."
-        ],
-        "skills": [
-          "Python",
-          "Pandas",
-          "LLM evaluation",
-          "Statistics",
-          "Data quality"
-        ],
-        "workMode": "On-site",
-        "jobId": "5469564008",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-08T03:40:03.646Z",
-        "currentVerdict": "exact_official_route_checked_pending_independent_preflight",
-        "officialEvidence": "Karya's exact official Greenhouse requisition 5469564008 was live on 8 December 2026 for a Bengaluru Research Engineering internship and accepts current or recent graduates."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-08T03:40:17.810601+00:00"
     }
   ],
   "discoveryAudit": {
-    "employerCoverage": {
-      "watchlistTotal": 87,
-      "watchlistVisited": 15,
-      "watchlistNotVisited": 72,
-      "watchlistBlocked": 1,
-      "fallbackEmployersVisited": 24
-    },
-    "findings": {
-      "uniqueExactLiveJobIdsFound": 39,
-      "duplicatePostingsExcluded": 19,
-      "sourceUnconfirmedOrIneligibleHeld": 6,
-      "expiredExcluded": 2,
-      "stagedDistinctEmployers": 19
-    },
-    "deloitteOutcome": "Deloitte: one new verified fresher-eligible internship reserved in Priority (requisition 61235344).",
     "priority": {
       "size": 10,
       "counts": {
@@ -971,23 +909,24 @@
       }
     },
     "backup": {
-      "size": 9,
+      "size": 7,
       "counts": {
-        "fresherIT": 5,
+        "fresherIT": 2,
         "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
+        "training": 1,
+        "unclassified": 2
       },
       "shortfalls": {
-        "fresherIT": 1,
+        "fresherIT": 4,
         "nonIT": 0,
-        "training": 0
+        "training": 1
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
+    "remaining": 17,
     "duplicateExclusions": [
       {
         "company": "PhonePe",
@@ -1064,47 +1003,22 @@
       {
         "company": "Weekday",
         "reason": "already_published_employer_role_alias"
+      },
+      {
+        "id": "cencora-r2617120",
+        "company": "Cencora",
+        "reason": "already_published",
+        "officialUrl": "https://careers.cencora.com/us/en/job/CHKCENUSR2617120EXTERNALENUS/"
+      },
+      {
+        "id": "karya-5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
       }
     ],
-    "held": [
-      {
-        "company": "Micron",
-        "reason": "official inventory active but no requisition-bound route captured"
-      },
-      {
-        "company": "IBM",
-        "reason": "exact official requisition route not captured"
-      },
-      {
-        "company": "TraceLink",
-        "reason": "exact official requisition route not captured"
-      },
-      {
-        "company": "Clearer.io",
-        "reason": "remote role restricted to Vietnam"
-      },
-      {
-        "company": "Aon",
-        "reason": "zero-experience eligibility not explicit"
-      },
-      {
-        "company": "Astrobase Space Technologies",
-        "reason": "exact requisition-bound route not captured"
-      }
-    ],
-    "expired": [
-      {
-        "company": "Deloitte",
-        "jobId": "61946744",
-        "reason": "official page says position filled"
-      },
-      {
-        "company": "Thales",
-        "jobId": "R0347867",
-        "reason": "official page says job no longer available"
-      }
-    ],
+    "excludedCount": 21,
     "needsFreshDiscovery": true,
-    "note": "Backup is one technical full-time role short after exact-source, fresher-eligibility and duplicate filtering; the batch is intentionally not padded."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
