@@ -1037,13 +1037,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/amazon-transportation-specialist-relay-ops.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47996314536",
       "at": "2026-12-08T05:42:25.499892+00:00",
       "telegramMessageId": 814,
       "telegramDeliveredAt": "2026-12-08T05:42:23.551197+00:00",
       "telegramDateIst": "2026-12-08",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsowXSvHod5dmPo-10sBq53kiM_y2g-ApU",
+      "acceptedAt": "2026-12-08T05:42:33.964730+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
