@@ -587,12 +587,20 @@
       "Firewall"
     ],
     "sourceName": "TSS Consultancy SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "06 Dec 2026",
     "who": "Applicants meeting the employer's stated eligibility: Bachelor’s or Master’s degree in Computer Science or a related field; 0–1 year of experience.",
     "workMode": "On-site",
     "publishedAt": "2026-12-06T03:33:52Z",
-    "id": 456
+    "id": 456,
+    "availabilityCheck": {
+      "id": 456,
+      "url": "https://jobs.smartrecruiters.com/tssconsultancypvtltd/744000150015179",
+      "checkedAt": "2026-12-08T03:46:59.858438+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-08T03:47:00.085995+00:00"
   },
   {
     "apply": "https://jobs.smartrecruiters.com/turnertownsend/744000143750410",
@@ -9913,13 +9921,21 @@
       "MS Office"
     ],
     "sourceName": "METRO/Makro SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "31 Oct 2026",
     "who": "Review the official requirements and apply if your education, experience and skills match the role.",
     "workMode": "Hybrid",
     "publishedAt": "2026-10-31T05:38:52Z",
     "id": 292,
-    "field": "nonit"
+    "field": "nonit",
+    "availabilityCheck": {
+      "id": 292,
+      "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000157778959-associate-accounts-payable-fresher-",
+      "checkedAt": "2026-12-08T03:49:16.120532+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-08T03:49:16.353376+00:00"
   },
   {
     "apply": "https://apply.careers.microsoft.com/careers/job/1970393557050388?hl=en",
@@ -19770,7 +19786,7 @@
     "role": "Software Engineer – Full Stack Developer (Java + React)",
     "loc": "Pune, Maharashtra, India",
     "apply": "https://jobs.smartrecruiters.com/necsws/744000152589569",
-    "status": "active",
+    "status": "expired",
     "cat": "it",
     "expYears": "Not stated",
     "sourceName": "NEC Software Solutions India Careers",
@@ -19820,7 +19836,15 @@
     "editorialMethod": "Source-record summary with clearly separated general application guidance; verify employer listing for latest requirements.",
     "logoPath": "assets/company-icons/nec-software-solutions-india-f153644-0d824c390d.png",
     "logoSourceDomain": "necsws.com",
-    "field": "it"
+    "field": "it",
+    "availabilityCheck": {
+      "id": 134,
+      "url": "https://jobs.smartrecruiters.com/necsws/744000152589569",
+      "checkedAt": "2026-12-08T03:50:43.855017+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-08T03:50:44.085943+00:00"
   },
   {
     "company": "Omnidian",
