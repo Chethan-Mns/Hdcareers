@@ -1013,13 +1013,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/verizon-engr-i-ntwk-operations.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "47980670742",
       "at": "2026-12-08T03:41:51.518073+00:00",
       "telegramMessageId": 812,
       "telegramDeliveredAt": "2026-12-08T03:41:49.765652+00:00",
       "telegramDateIst": "2026-12-08",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psp5P6RD11CYQi0-1.4Bq53kiM_y2g-ApM",
+      "acceptedAt": "2026-12-08T03:41:58.696224+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
