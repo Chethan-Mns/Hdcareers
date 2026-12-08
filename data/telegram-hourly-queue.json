@@ -2895,9 +2895,11 @@
     {
       "page": "jobs/amazon-transportation-specialist-relay-ops.html",
       "batchId": "admin-47980670742",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-08T03:40:52.329687+00:00",
-      "dueAt": "2026-12-08T05:42:07.028223+00:00"
+      "dueAt": "2026-12-08T05:42:07.028223+00:00",
+      "claimId": "47996314536",
+      "claimedAt": "2026-12-08T05:42:18.628830+00:00"
     },
     {
       "page": "jobs/wayground-software-engineer-intern.html",
