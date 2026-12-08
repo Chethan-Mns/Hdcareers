@@ -1061,13 +1061,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/phonepe-financial-analyst-accounting.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "48012978397",
       "at": "2026-12-08T07:42:55.504504+00:00",
       "telegramMessageId": 816,
       "telegramDeliveredAt": "2026-12-08T07:42:53.669326+00:00",
       "telegramDateIst": "2026-12-08",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoD4bxmbn9j_I4-10ABq53kiM_y2g-Apc",
+      "acceptedAt": "2026-12-08T07:43:03.507819+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
