@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "7 December 2026",
-  "active": 305,
-  "employers": 189,
-  "freshers": 287,
+  "verifiedThrough": "8 December 2026",
+  "active": 310,
+  "employers": 192,
+  "freshers": 292,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 99
+      "count": 101
     },
     {
       "label": "Mumbai",
@@ -15,7 +15,7 @@
     },
     {
       "label": "Hyderabad",
-      "count": 21
+      "count": 22
     },
     {
       "label": "Gurugram",
@@ -35,7 +35,7 @@
     },
     {
       "label": "Chennai",
-      "count": 7
+      "count": 8
     }
   ],
   "cityPins": [
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 99
+      "count": 101
     },
     {
       "city": "Mumbai",
@@ -55,7 +55,7 @@
       "city": "Hyderabad",
       "lat": 17.385,
       "lng": 78.4867,
-      "count": 21
+      "count": 22
     },
     {
       "city": "Gurugram",
@@ -85,7 +85,7 @@
       "city": "Chennai",
       "lat": 13.0827,
       "lng": 80.2707,
-      "count": 7
+      "count": 8
     },
     {
       "city": "Navi Mumbai",
@@ -139,7 +139,7 @@
   "topCompanies": [
     {
       "name": "Amazon",
-      "count": 12,
+      "count": 13,
       "logo": "assets/company-approved/amazon-owner-20261019.png"
     },
     {
@@ -193,9 +193,9 @@
       "logo": "assets/company-approved/qualcomm.webp"
     },
     {
-      "name": "AHEAD",
+      "name": "PhonePe",
       "count": 3,
-      "logo": "assets/company-icons/ahead-0918318-afb6ded5a4.png"
+      "logo": "assets/company-icons/phonepe-1590c80-28a3879cec.svg"
     }
   ],
   "topSkills": [
@@ -208,36 +208,36 @@
       "count": 48
     },
     {
+      "label": "Communication",
+      "count": 39
+    },
+    {
       "label": "Java",
       "count": 39
     },
     {
-      "label": "Communication",
-      "count": 37
-    },
-    {
       "label": "JavaScript",
-      "count": 28
+      "count": 29
     },
     {
       "label": "REST APIs",
-      "count": 27
+      "count": 28
     },
     {
       "label": "Problem solving",
-      "count": 22
+      "count": 23
     },
     {
       "label": "Git",
       "count": 21
     },
     {
-      "label": "Linux",
-      "count": 18
+      "label": "Excel",
+      "count": 19
     },
     {
-      "label": "Excel",
-      "count": 17
+      "label": "Linux",
+      "count": 18
     },
     {
       "label": "Documentation",
@@ -248,26 +248,26 @@
       "count": 15
     },
     {
-      "label": "C#",
+      "label": "Networking",
       "count": 12
     },
     {
-      "label": "HTML",
+      "label": "Data structures",
       "count": 12
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 153
+      "count": 155
     },
     {
       "label": "nonit",
-      "count": 77
+      "count": 79
     },
     {
       "label": "internship",
-      "count": 59
+      "count": 60
     },
     {
       "label": "apprenticeship",
@@ -494,6 +494,10 @@
     {
       "date": "2026-12-07",
       "count": 6
+    },
+    {
+      "date": "2026-12-08",
+      "count": 5
     }
   ]
 }
