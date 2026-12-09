@@ -55,8 +55,8 @@
         "officialEvidence": "Exact official Vertex Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "wex-r22939",
@@ -108,7 +108,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "intel-jr0284500",
@@ -159,8 +159,8 @@
         "officialEvidence": "Exact official Intel Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "zebra-jr102247",
@@ -212,7 +212,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "ey-1764975",
@@ -264,7 +264,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "instawork-4716231006",
@@ -316,7 +316,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "deloitte-62020444",
@@ -368,7 +368,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "commerceiq-8228267003",
@@ -420,7 +420,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     }
   ],
   "backup": [
@@ -473,8 +473,8 @@
         "officialEvidence": "Exact official KLA Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "canonical-8379825",
@@ -526,7 +526,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "wmg-a15e6825",
@@ -578,7 +578,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "citi-26999431",
@@ -630,7 +630,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "cloudflare-8392302",
@@ -682,7 +682,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     },
     {
       "id": "sigmoid-8974090002",
@@ -734,7 +734,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
+      "precheckCheckedAt": "2026-12-09T03:41:51.580617+00:00"
     }
   ],
   "discoveryAudit": {
