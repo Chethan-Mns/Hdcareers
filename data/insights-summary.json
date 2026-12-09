@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "8 December 2026",
-  "active": 310,
-  "employers": 192,
-  "freshers": 292,
+  "verifiedThrough": "9 December 2026",
+  "active": 313,
+  "employers": 194,
+  "freshers": 296,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 101
+      "count": 106
     },
     {
       "label": "Mumbai",
@@ -27,7 +27,7 @@
     },
     {
       "label": "Pune",
-      "count": 13
+      "count": 11
     },
     {
       "label": "Noida",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 101
+      "count": 106
     },
     {
       "city": "Mumbai",
@@ -73,7 +73,7 @@
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
-      "count": 13
+      "count": 11
     },
     {
       "city": "Noida",
@@ -188,14 +188,14 @@
       "logo": "assets/company-icons/cognizant-8d169ac.png"
     },
     {
+      "name": "Instawork",
+      "count": 4,
+      "logo": "assets/company-icons/instawork-1354fb3-766611ddc5.png"
+    },
+    {
       "name": "Qualcomm",
       "count": 4,
       "logo": "assets/company-approved/qualcomm.webp"
-    },
-    {
-      "name": "PhonePe",
-      "count": 3,
-      "logo": "assets/company-icons/phonepe-1590c80-28a3879cec.svg"
     }
   ],
   "topSkills": [
@@ -205,15 +205,15 @@
     },
     {
       "label": "SQL",
-      "count": 48
+      "count": 50
     },
     {
       "label": "Communication",
-      "count": 39
+      "count": 42
     },
     {
       "label": "Java",
-      "count": 39
+      "count": 38
     },
     {
       "label": "JavaScript",
@@ -221,7 +221,7 @@
     },
     {
       "label": "REST APIs",
-      "count": 28
+      "count": 27
     },
     {
       "label": "Problem solving",
@@ -232,27 +232,27 @@
       "count": 21
     },
     {
+      "label": "Documentation",
+      "count": 18
+    },
+    {
       "label": "Excel",
-      "count": 19
+      "count": 18
     },
     {
       "label": "Linux",
       "count": 18
     },
     {
-      "label": "Documentation",
-      "count": 17
-    },
-    {
       "label": "C++",
       "count": 15
     },
     {
-      "label": "Networking",
+      "label": "Data structures",
       "count": 12
     },
     {
-      "label": "Data structures",
+      "label": "Attention to detail",
       "count": 12
     }
   ],
@@ -263,11 +263,11 @@
     },
     {
       "label": "nonit",
-      "count": 79
+      "count": 80
     },
     {
       "label": "internship",
-      "count": 60
+      "count": 62
     },
     {
       "label": "apprenticeship",
@@ -333,7 +333,7 @@
     },
     {
       "date": "2026-10-12",
-      "count": 3
+      "count": 2
     },
     {
       "date": "2026-10-13",
@@ -397,7 +397,7 @@
     },
     {
       "date": "2026-10-31",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-11-01",
@@ -489,7 +489,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-12-07",
@@ -498,6 +498,10 @@
     {
       "date": "2026-12-08",
       "count": 5
+    },
+    {
+      "date": "2026-12-09",
+      "count": 6
     }
   ]
 }

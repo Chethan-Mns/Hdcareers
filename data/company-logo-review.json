@@ -244,13 +244,6 @@
     "reason": "no trusted official domain or employer-branded careers logo",
     "jobPage": "jobs/global-payments-software-engineer-c.html"
   },
-  "Infineon Technologies": {
-    "status": "needs_review",
-    "company": "Infineon Technologies",
-    "officialDomain": "infineon.com",
-    "reason": "no quality-approved corporate logo or employer-uploaded careers brand found",
-    "jobPage": "jobs/infineon-technologies-trainee-engineer-analog-design.html"
-  },
   "Michelin": {
     "status": "needs_review",
     "company": "Michelin",
@@ -347,7 +340,7 @@
     "company": "Sigmoid",
     "officialDomain": null,
     "reason": "no trusted official domain or employer-branded careers logo",
-    "jobPage": "jobs/sigmoid-de-intern-sde-trainee-off-campus-hiring-2026.html"
+    "jobPage": "jobs/sigmoid-talent-acquisition-intern.html"
   },
   "ICG Medical": {
     "status": "needs_review",
@@ -586,5 +579,33 @@
     "officialDomain": "wayground.com",
     "reason": "no quality-approved corporate logo or employer-uploaded careers brand found",
     "jobPage": "jobs/wayground-software-engineer-intern.html"
+  },
+  "CommerceIQ": {
+    "status": "needs_review",
+    "company": "CommerceIQ",
+    "officialDomain": null,
+    "reason": "no trusted official domain or employer-branded careers logo",
+    "jobPage": "jobs/commerceiq-product-operations-analyst-intern.html"
+  },
+  "Infineon Technologies": {
+    "status": "quality_upgrade",
+    "company": "Infineon Technologies",
+    "officialDomain": "infineon.com",
+    "reason": "Verified official image is below 96 px; replace with a larger brand asset when possible",
+    "logoPath": "assets/company-icons/infineon-technologies-c6f6f9f-f022875ebc.png"
+  },
+  "Warner Music Group": {
+    "status": "needs_review",
+    "company": "Warner Music Group",
+    "officialDomain": null,
+    "reason": "no trusted official domain or employer-branded careers logo",
+    "jobPage": "jobs/warner-music-group-operations-associate.html"
+  },
+  "WEX": {
+    "status": "needs_review",
+    "company": "WEX",
+    "officialDomain": null,
+    "reason": "no trusted official domain or employer-branded careers logo",
+    "jobPage": "jobs/wex-software-development-engineer-1-2.html"
   }
 }
