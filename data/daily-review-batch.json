@@ -7,110 +7,6 @@
   "policyVersion": "2026-11-28-verified-auto-publish",
   "priority": [
     {
-      "id": "amazon-10611128",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "2025/2026 graduate; no experience minimum",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official Amazon Jobs posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-        "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "2025/2026 graduate; no experience minimum",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "University-hiring software engineering role building and operating scalable customer-facing systems with experienced cross-disciplinary teams.",
-        "elig": "Bachelor's degree or above in computer science, computer engineering or a related field; 2025 or 2026 graduates are eligible and no professional-experience minimum is stated.",
-        "resp": [
-          "Design, implement and test software components.",
-          "Collaborate on scalable services and customer-facing features.",
-          "Troubleshoot problems and improve system reliability."
-        ],
-        "skills": [
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "Java/C++/Python",
-          "Problem solving"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "10611128",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-09T03:45:00Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Exact official Amazon Jobs posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
-    },
-    {
-      "id": "cisco-2029326",
-      "company": "Cisco",
-      "role": "Software Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029326-1",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Bachelor's degree plus 0 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official Cisco Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility.",
-      "postedDate": "08 Dec 2026",
-      "job": {
-        "company": "Cisco",
-        "role": "Software Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029326-1",
-        "cat": "it",
-        "expType": "fresher",
-        "expYears": "Bachelor's degree plus 0 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Cisco Workday",
-        "desc": "Entry-level software engineering role contributing code, tests and technical documentation across small product features under team guidance.",
-        "elig": "Bachelor's degree in a relevant technical discipline with zero previous years of experience; coursework or internship exposure to current technologies is accepted.",
-        "resp": [
-          "Implement and test well-scoped software features.",
-          "Analyze requirements and contribute technical documentation.",
-          "Support debugging and secure software delivery."
-        ],
-        "skills": [
-          "Programming fundamentals",
-          "Software testing",
-          "Debugging",
-          "Secure coding",
-          "Agile development"
-        ],
-        "workMode": "On-site",
-        "jobId": "2029326",
-        "postedDate": "08 Dec 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-09T03:45:00Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Exact official Cisco Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
-    },
-    {
       "id": "vertex-jr102878",
       "company": "Vertex",
       "role": "Software Engineer I",
@@ -158,9 +54,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Vertex Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "wex-r22939",
@@ -211,8 +107,8 @@
         "officialEvidence": "Exact official WEX Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "intel-jr0284500",
@@ -262,9 +158,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Intel Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "zebra-jr102247",
@@ -314,9 +210,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Zebra Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "ey-1764975",
@@ -366,9 +262,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official EY Careers posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "instawork-4716231006",
@@ -419,8 +315,8 @@
         "officialEvidence": "Exact official Instawork Greenhouse posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "deloitte-62020444",
@@ -470,9 +366,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Deloitte South Asia Careers posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "commerceiq-8228267003",
@@ -523,8 +419,8 @@
         "officialEvidence": "Exact official CommerceIQ Greenhouse posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     }
   ],
   "backup": [
@@ -576,9 +472,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official KLA Workday posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "canonical-8379825",
@@ -629,8 +525,8 @@
         "officialEvidence": "Exact official Canonical Greenhouse posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "wmg-a15e6825",
@@ -681,8 +577,8 @@
         "officialEvidence": "Exact official Warner Music Group Lever posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "citi-26999431",
@@ -732,9 +628,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Citi Careers posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "cloudflare-8392302",
@@ -784,9 +680,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Exact official Cloudflare Greenhouse posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     },
     {
       "id": "sigmoid-8974090002",
@@ -837,21 +733,21 @@
         "officialEvidence": "Exact official Sigmoid Greenhouse posting and requisition-bound application route were active during the 9 December 2026 check; the page stated the listed fresher eligibility."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-09T03:45:00Z"
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-09T03:40:39.713096+00:00"
     }
   ],
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 8,
       "counts": {
-        "fresherIT": 6,
+        "fresherIT": 4,
         "nonIT": 2,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 0,
+        "fresherIT": 2,
         "nonIT": 0,
         "training": 0
       }
@@ -874,18 +770,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 16,
-    "employerCoverage": {
-      "watchlistVisited": 20,
-      "watchlistNotVisited": 67,
-      "watchlistBlocked": 0,
-      "watchlistAccepted": 6,
-      "fallbackAccepted": 10,
-      "distinctAcceptedEmployers": 16
-    },
-    "uniqueExactLiveJobIdsFound": 24,
-    "heldSourceUnconfirmedOrExperienced": 8,
-    "expiredExcluded": 1,
+    "remaining": 14,
     "duplicateExclusions": [
       {
         "company": "Deloitte",
@@ -936,10 +821,22 @@
         "company": "Micron Technology",
         "jobId": "JR112672",
         "reason": "already_published_exact_requisition"
+      },
+      {
+        "id": "amazon-10611128",
+        "company": "Amazon",
+        "reason": "already_published",
+        "officialUrl": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition"
+      },
+      {
+        "id": "cisco-2029326",
+        "company": "Cisco",
+        "reason": "already_published",
+        "officialUrl": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029326-1"
       }
     ],
-    "excludedCount": 10,
+    "excludedCount": 12,
     "needsFreshDiscovery": true,
-    "note": "Priority meets 6/2/2. Backup is honestly short four technical full-time roles; no internship or experienced role was used to fill those slots."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
