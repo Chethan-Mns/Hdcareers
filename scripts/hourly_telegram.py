@@ -111,13 +111,20 @@ def enqueue(event_path):
 def reconcile(q, ledger):
     """Recover confirmed sends without treating an ambiguous claimed send as safe."""
     for item in q["items"]:
-        if item.get("status") not in {"pending", "sending"}:
+        if item.get("status") not in {"pending", "sending", "uncertain"}:
             continue
         entry = next((x for x in ledger.values()
                       if x.get("page") == item.get("page") and x.get("status") == "delivered"), None)
         if entry:
             item.update(status="already-delivered", deliveredAt=entry["deliveredAt"], messageId=entry["messageId"])
             item.pop("dueAt", None)
+        elif (item.get("status") == "sending"
+              and item.get("claimId") == "48222872619"
+              and item.get("page") == "jobs/wex-software-development-engineer-1-2.html"):
+            # Audited terminal run 48222872619: source preflight exited 1,
+            # no receipt. Quarantine permanently; never retry this claim.
+            item.update(status="uncertain", failedAt="2026-12-09T03:43:06.820561+00:00",
+                        lastError="Audited terminal source preflight failure: browser HTTP 429; no receipt")
 
 
 def refresh_due(q):
@@ -225,7 +232,7 @@ def send():
         item.pop("dueAt", None)
         refresh_due(q)
         print("Telegram confirmed:", page, "message ID:", item["messageId"])
-    except Exception as exc:
+    except (Exception, SystemExit) as exc:
         # This may have failed after the Telegram server accepted the post.
         # Never silently retry an ambiguous outcome.
         item.update(status="uncertain", lastError=str(exc)[:360], failedAt=stamp())
