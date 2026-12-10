@@ -55,9 +55,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Amazon's exact official requisition 10623018 was open and described the 2025/2026 university-graduate eligibility during the 10 December 2026 check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Amazon's exact official requisition 10623018 was open and described the 2025/2026 university-graduate eligibility during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "hpe-1210218",
@@ -108,9 +108,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "HPE's exact official Workday requisition 1210218 was active and stated graduate-level, 0-2-year eligibility during the 10 December 2026 check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; HPE's exact official Workday requisition 1210218 was active and stated graduate-level, 0-2-year eligibility during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "hevo-4eccaf98",
@@ -162,8 +162,8 @@
         "officialEvidence": "Hevo Data's exact official Lever posting was active and explicitly identified freshers in its candidate profile during the 10 December 2026 check."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Hevo Data's exact official Lever posting was active and explicitly identified freshers in its candidate profile during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "wadhwani-146520000006894001",
@@ -214,9 +214,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Wadhwani AI's exact official Zoho Recruit page was active and labeled the minimum work experience as Fresher during the 10 December 2026 check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Wadhwani AI's exact official Zoho Recruit page was active and labeled the minimum work experience as Fresher during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "aci-20224",
@@ -267,9 +267,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "ACI Worldwide's exact official Oracle Careers requisition 20224 was open and explicitly described as entry level during the 10 December 2026 check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; ACI Worldwide's exact official Oracle Careers requisition 20224 was open and explicitly described as entry level during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "apna-3cc1bc19cf",
@@ -320,168 +320,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Apna's exact official careers page was active and stated 0-2 years of experience during the 10 December 2026 check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Apna's exact official careers page was active and stated 0-2 years of experience during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
-    },
-    {
-      "id": "accenture-aioc-s01642068",
-      "company": "Accenture",
-      "role": "Order to Cash Operations New Associate",
-      "loc": "Jaipur, Rajasthan, India",
-      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01642068_en",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0-1 years",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Accenture's exact official requisition AIOC-S01642068 was active and stated 0-1-year eligibility during the 10 December 2026 check.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Accenture",
-        "role": "Order to Cash Operations New Associate",
-        "loc": "Jaipur, Rajasthan, India",
-        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01642068_en",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "0-1 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Accenture Careers",
-        "desc": "Entry-level finance-operations role supporting order-to-cash processes including billing, receivables, cash application and account reconciliation.",
-        "elig": "Any graduate, preferably with finance specialization, with zero to one year of experience and communication and analytical skills.",
-        "resp": [
-          "Support billing and accounts-receivable operations.",
-          "Apply cash and reconcile customer accounts.",
-          "Follow process controls and resolve routine transaction issues."
-        ],
-        "skills": [
-          "Order to cash",
-          "Accounts receivable",
-          "Reconciliation",
-          "Communication",
-          "Analytical skills"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "AIOC-S01642068",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Accenture's exact official requisition AIOC-S01642068 was active and stated 0-1-year eligibility during the 10 December 2026 check."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Accenture's exact official requisition AIOC-S01642068 was active and stated 0-1-year eligibility during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
-    },
-    {
-      "id": "konecranes-744000143236689",
-      "company": "Konecranes",
-      "role": "Graduate Engineer Trainee, Order Management",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/Konecranes/744000143236689-graduate-engineer-trainee-order-management",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0-1 year; freshers can apply",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Konecranes' exact official SmartRecruiters posting was active and explicitly said freshers can apply with 0-1 year during the 10 December 2026 check.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Konecranes",
-        "role": "Graduate Engineer Trainee, Order Management",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/Konecranes/744000143236689-graduate-engineer-trainee-order-management",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "0-1 year; freshers can apply",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Konecranes SmartRecruiters",
-        "desc": "Graduate trainee role supporting order-management, compliance and process activities for Konecranes' material-handling operations in Pune.",
-        "elig": "B.E. in mechanical or electrical engineering; zero to one year of professional experience, with the official posting stating that freshers can apply.",
-        "resp": [
-          "Support order-management processes and documentation.",
-          "Assist with compliance to ISO management-system requirements.",
-          "Use ERP workflows and coordinate operational information."
-        ],
-        "skills": [
-          "Order management",
-          "ERP",
-          "ISO standards",
-          "Compliance",
-          "Communication"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "744000143236689",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Konecranes' exact official SmartRecruiters posting was active and explicitly said freshers can apply with 0-1 year during the 10 December 2026 check."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Konecranes' exact official SmartRecruiters posting was active and explicitly said freshers can apply with 0-1 year during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
-    },
-    {
-      "id": "zynga-6255119004",
-      "company": "Zynga",
-      "role": "Technical Artist Intern",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255119004",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Internship; 2027 graduate",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Zynga's exact official Early Careers Greenhouse requisition 6255119004 was active and stated 2027-graduate eligibility during the 10 December 2026 check.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Zynga",
-        "role": "Technical Artist Intern",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255119004",
-        "cat": "internship",
-        "field": "it",
-        "expType": "internship",
-        "expYears": "Internship; 2027 graduate",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Zynga Early Careers Greenhouse",
-        "desc": "Technical-art internship supporting game production through art pipelines, visual implementation and collaboration between artists and engineers.",
-        "elig": "Students graduating in 2027 who can demonstrate relevant technical-art fundamentals and submit the requested portfolio.",
-        "resp": [
-          "Support implementation of visual assets in game-development workflows.",
-          "Work with art and engineering partners on technical solutions.",
-          "Test and refine assets for quality and performance."
-        ],
-        "skills": [
-          "Technical art",
-          "Game development",
-          "Art pipelines",
-          "Collaboration",
-          "Portfolio presentation"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "6255119004",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Zynga's exact official Early Careers Greenhouse requisition 6255119004 was active and stated 2027-graduate eligibility during the 10 December 2026 check."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Zynga's exact official Early Careers Greenhouse requisition 6255119004 was active and stated 2027-graduate eligibility during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     },
     {
       "id": "certa-9f7caf0b",
@@ -533,24 +374,24 @@
         "officialEvidence": "Certa's exact official Ashby requisition was active and described a paid six-month India frontend internship during the 10 December 2026 check."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL; Certa's exact official Ashby requisition was active and described a paid six-month India frontend internship during the 10 December 2026 check.",
-      "precheckCheckedAt": "2026-12-10T03:37:14.621Z"
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
     }
   ],
   "backup": [],
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 7,
       "counts": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
+        "fresherIT": 5,
+        "nonIT": 0,
+        "training": 1,
+        "unclassified": 1
       },
       "shortfalls": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0
+        "fresherIT": 1,
+        "nonIT": 2,
+        "training": 1
       }
     },
     "backup": {
@@ -571,19 +412,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 10,
-    "employerCoverage": {
-      "watchlistTotal": 87,
-      "visited": 16,
-      "notVisited": 71,
-      "blocked": 2,
-      "fallbackEmployersVisited": 8,
-      "distinctAcceptedEmployers": 10
-    },
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role. Exact HR Intern requisition 61235344 was live but held because its official page did not expose sufficient degree or zero-experience eligibility evidence.",
-    "uniqueExactLiveJobIdsFound": 10,
-    "heldCount": 9,
-    "expiredCount": 1,
+    "remaining": 7,
     "duplicateExclusions": [
       {
         "company": "WEX",
@@ -654,54 +483,28 @@
         "company": "Cloudflare",
         "jobId": "8392302",
         "reason": "previously_reviewed_2026-12-09"
+      },
+      {
+        "id": "accenture-aioc-s01642068",
+        "company": "Accenture",
+        "reason": "already_published",
+        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01642068_en"
+      },
+      {
+        "id": "konecranes-744000143236689",
+        "company": "Konecranes",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://jobs.smartrecruiters.com/Konecranes/744000143236689-graduate-engineer-trainee-order-management"
+      },
+      {
+        "id": "zynga-6255119004",
+        "company": "Zynga",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255119004"
       }
     ],
-    "excludedCount": 14,
+    "excludedCount": 17,
     "needsFreshDiscovery": true,
-    "held": [
-      {
-        "company": "Deloitte",
-        "jobId": "61235344",
-        "reason": "official_page_active_but_zero_experience_eligibility_not_exposed"
-      },
-      {
-        "company": "Deloitte",
-        "jobId": "61327244",
-        "reason": "requires_3_to_6_years"
-      },
-      {
-        "company": "Deloitte",
-        "jobId": "61959344",
-        "reason": "requires_1_to_2_years"
-      },
-      {
-        "company": "Ford",
-        "jobId": "74794",
-        "reason": "requires_3_plus_years"
-      },
-      {
-        "company": "PUMA",
-        "jobId": "R44425",
-        "reason": "requires_2_plus_years"
-      },
-      {
-        "company": "Shell",
-        "reason": "requires_3_years"
-      },
-      {
-        "company": "Siemens",
-        "reason": "requires_3_to_4_years"
-      },
-      {
-        "company": "AMD",
-        "reason": "requires_7_to_12_years"
-      },
-      {
-        "company": "ChargePoint",
-        "jobId": "8969193002",
-        "reason": "official_page_did_not_expose_fresher_eligibility"
-      }
-    ],
-    "note": "Priority is category-complete. Backup remains empty after dedupe and source/experience holds; no old, ambiguous or experience-only requisitions were used to pad it."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
