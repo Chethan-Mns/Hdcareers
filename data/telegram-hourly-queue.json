@@ -2925,11 +2925,13 @@
     {
       "page": "jobs/wex-software-development-engineer-1-2.html",
       "batchId": "admin-48222872619",
-      "status": "sending",
+      "status": "uncertain",
       "queuedAt": "2026-12-09T03:42:28.209266+00:00",
       "dueAt": "2026-12-09T03:42:28.209266+00:00",
       "claimId": "48222872619",
-      "claimedAt": "2026-12-09T03:43:04.611559+00:00"
+      "claimedAt": "2026-12-09T03:43:04.611559+00:00",
+      "failedAt": "2026-12-09T03:43:06.820561+00:00",
+      "lastError": "Audited terminal source preflight failure: browser HTTP 429; no receipt"
     },
     {
       "page": "jobs/instawork-finance-associate.html",
@@ -2969,9 +2971,11 @@
     {
       "page": "jobs/hevo-data-associate-software-development-engineer.html",
       "batchId": "admin-48465842110",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-10T03:38:18.407987+00:00",
-      "dueAt": "2026-12-10T03:38:18.407987+00:00"
+      "dueAt": "2026-12-10T03:38:18.407987+00:00",
+      "claimId": "48508673335",
+      "claimedAt": "2026-12-10T08:51:55.080916+00:00"
     },
     {
       "page": "jobs/certa-frontend-engineer-intern.html",
