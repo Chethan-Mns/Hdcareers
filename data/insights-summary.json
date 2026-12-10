@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "9 December 2026",
-  "active": 313,
-  "employers": 194,
-  "freshers": 296,
+  "verifiedThrough": "10 December 2026",
+  "active": 315,
+  "employers": 195,
+  "freshers": 298,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 106
+      "count": 107
     },
     {
       "label": "Mumbai",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 106
+      "count": 107
     },
     {
       "city": "Mumbai",
@@ -188,14 +188,14 @@
       "logo": "assets/company-icons/cognizant-8d169ac.png"
     },
     {
+      "name": "Hevo Data",
+      "count": 4,
+      "logo": "assets/company-icons/hevo-data-998c6b2.png"
+    },
+    {
       "name": "Instawork",
       "count": 4,
       "logo": "assets/company-icons/instawork-1354fb3-766611ddc5.png"
-    },
-    {
-      "name": "Qualcomm",
-      "count": 4,
-      "logo": "assets/company-approved/qualcomm.webp"
     }
   ],
   "topSkills": [
@@ -217,15 +217,15 @@
     },
     {
       "label": "JavaScript",
-      "count": 29
+      "count": 30
     },
     {
       "label": "REST APIs",
-      "count": 27
+      "count": 28
     },
     {
       "label": "Problem solving",
-      "count": 23
+      "count": 24
     },
     {
       "label": "Git",
@@ -249,7 +249,7 @@
     },
     {
       "label": "Data structures",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Attention to detail",
@@ -259,7 +259,7 @@
   "categories": [
     {
       "label": "it",
-      "count": 155
+      "count": 156
     },
     {
       "label": "nonit",
@@ -267,7 +267,7 @@
     },
     {
       "label": "internship",
-      "count": 62
+      "count": 63
     },
     {
       "label": "apprenticeship",
@@ -502,6 +502,10 @@
     {
       "date": "2026-12-09",
       "count": 6
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2
     }
   ]
 }

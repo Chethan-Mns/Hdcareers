@@ -573,26 +573,12 @@
     "reason": "no trusted official domain or employer-branded careers logo",
     "jobPage": "jobs/toxsl-technologies-php-developer.html"
   },
-  "Wayground": {
-    "status": "needs_review",
-    "company": "Wayground",
-    "officialDomain": "wayground.com",
-    "reason": "no quality-approved corporate logo or employer-uploaded careers brand found",
-    "jobPage": "jobs/wayground-software-engineer-intern.html"
-  },
   "CommerceIQ": {
     "status": "needs_review",
     "company": "CommerceIQ",
     "officialDomain": null,
     "reason": "no trusted official domain or employer-branded careers logo",
     "jobPage": "jobs/commerceiq-product-operations-analyst-intern.html"
-  },
-  "Infineon Technologies": {
-    "status": "quality_upgrade",
-    "company": "Infineon Technologies",
-    "officialDomain": "infineon.com",
-    "reason": "Verified official image is below 96 px; replace with a larger brand asset when possible",
-    "logoPath": "assets/company-icons/infineon-technologies-c6f6f9f-f022875ebc.png"
   },
   "Warner Music Group": {
     "status": "needs_review",
@@ -607,5 +593,12 @@
     "officialDomain": null,
     "reason": "no trusted official domain or employer-branded careers logo",
     "jobPage": "jobs/wex-software-development-engineer-1-2.html"
+  },
+  "Wayground": {
+    "status": "quality_upgrade",
+    "company": "Wayground",
+    "officialDomain": "wayground.com",
+    "reason": "Verified official image is below 96 px; replace with a larger brand asset when possible",
+    "logoPath": "assets/company-icons/wayground-b8fc0e8-30c8c0b6d3.png"
   }
 }

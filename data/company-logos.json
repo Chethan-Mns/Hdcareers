@@ -1963,5 +1963,33 @@
     "needsQualityUpgrade": true,
     "qualityScore": 138,
     "bytes": 2870
+  },
+  "Certa": {
+    "officialDomain": "certa.ai",
+    "sourceUrl": "https://www.certa.ai/_certa/assets/certa-logo-color.png",
+    "sourceType": "matching Organization.logo JSON-LD",
+    "verificationStatus": "official-site-auto",
+    "localPath": "assets/company-icons/certa-b79469d-6720c3e7fb.png",
+    "sourceDimensions": [
+      2550,
+      612
+    ],
+    "needsQualityUpgrade": false,
+    "qualityScore": 1632,
+    "bytes": 18670
+  },
+  "Wayground": {
+    "officialDomain": "wayground.com",
+    "sourceUrl": "https://wayground.com/favicon.ico",
+    "sourceType": "favicon ICO default",
+    "verificationStatus": "official-domain-icon-auto",
+    "localPath": "assets/company-icons/wayground-b8fc0e8-30c8c0b6d3.png",
+    "sourceDimensions": [
+      48,
+      48
+    ],
+    "needsQualityUpgrade": true,
+    "qualityScore": 138,
+    "bytes": 2205
   }
 }
