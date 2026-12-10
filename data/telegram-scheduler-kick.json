@@ -1,7 +1,7 @@
 {
-  "requestId": "recover-2026-11-23-verified-eight-hourly-relay",
-  "reason": "Wake the already-queued 23 Nov verified jobs after successful homepage generation; publish first only after live page check then one per confirmed hourly Telegram receipt; do not duplicate.",
+  "requestId": "recover-2026-12-10-audited-wex-quarantine",
+  "reason": "Due-check only after audited WEX terminal claim quarantine; preserve uncertain batch and all delivery safety checks",
   "mode": "due-check-only-and-relay",
-  "scheduledBatchId": "admin-45113154019",
-  "requestedPage": "jobs/amazon-associate-quality-services.html"
+  "scheduledBatchId": "admin-48465842110",
+  "requestedPage": "jobs/hevo-data-associate-software-development-engineer.html"
 }
