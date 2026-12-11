@@ -594,11 +594,18 @@
     "reason": "no trusted official domain or employer-branded careers logo",
     "jobPage": "jobs/wex-software-development-engineer-1-2.html"
   },
-  "Wayground": {
+  "CUBE": {
     "status": "quality_upgrade",
-    "company": "Wayground",
-    "officialDomain": "wayground.com",
+    "company": "CUBE",
+    "officialDomain": "cube.global",
     "reason": "Verified official image is below 96 px; replace with a larger brand asset when possible",
-    "logoPath": "assets/company-icons/wayground-b8fc0e8-30c8c0b6d3.png"
+    "logoPath": "assets/company-icons/cube-d4669b2-e3c6f07f98.png"
+  },
+  "Human Archive": {
+    "status": "needs_review",
+    "company": "Human Archive",
+    "officialDomain": "humanarchive.ai",
+    "reason": "no quality-approved corporate logo or employer-uploaded careers brand found",
+    "jobPage": "jobs/human-archive-founder-s-office-intern-partnerships.html"
   }
 }
