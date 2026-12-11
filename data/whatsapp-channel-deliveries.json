@@ -1109,13 +1109,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/composio-product-operations-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "48756481495",
       "at": "2026-12-11T09:41:48.175807+00:00",
       "telegramMessageId": 820,
       "telegramDeliveredAt": "2026-12-11T09:41:46.298142+00:00",
       "telegramDateIst": "2026-12-11",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsreDmyElx8s_yE-12sBq53kiM_y2g-Aps",
+      "acceptedAt": "2026-12-11T09:41:55.311162+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
