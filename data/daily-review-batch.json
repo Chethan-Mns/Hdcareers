@@ -55,9 +55,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "Aon's exact official job page was current in the 11 December check and showed a full-time Apply route, 0-1 year eligibility, and 2025/2026 B.Tech criteria."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "opengov-a57d1081",
@@ -110,9 +110,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "OpenGov's exact Ashby posting inventory contained this full-time Pune Software Engineer I role with 0-1 year eligibility during the 11 December check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "dehazelabs-ea694dfe",
@@ -164,9 +164,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "DehazeLabs' exact Ashby posting inventory contained this full-time India-remote role with 0-1 year eligibility during the 11 December check."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "hcltech-156253",
@@ -218,9 +218,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "HCLTech's exact official Campus-Beginner page was current on 11 December and described a recent-graduate support role with an application route."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "dxc-51557101",
@@ -272,8 +272,8 @@
         "officialEvidence": "DXC's exact official posting was current in the 11 December check and explicitly allowed freshers for the Bengaluru technical-support role."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "cube-db5a8350",
@@ -327,7 +327,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "ey-1759710",
@@ -378,118 +378,9 @@
         "currentVerdict": "exact_official_route_active",
         "officialEvidence": "EY's exact official requisition 1759710 was active with an Apply route on 11 December and explicitly required a Chartered Accountant fresher."
       },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
-    },
-    {
-      "id": "accenture-aioc-s01677155",
-      "company": "Accenture",
-      "role": "Procure to Pay Operations New Associate",
-      "loc": "Bengaluru, India",
-      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677155_en",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "0-1 year",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Accenture's exact official job page was active with an Apply route on 11 December and stated that freshers with 0-1 year experience may apply.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Accenture",
-        "role": "Procure to Pay Operations New Associate",
-        "loc": "Bengaluru, India",
-        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677155_en",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "0-1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Accenture Careers",
-        "desc": "Entry-level procure-to-pay operations role maintaining vendor records, validating onboarding data and supporting account-management processes.",
-        "elig": "B.Com or MBA; 0-1 year of experience; freshers with a strong interest in procure-to-pay or accounts payable may apply.",
-        "resp": [
-          "Create and maintain vendor master records in ERP systems.",
-          "Validate banking, tax, address and supporting-document details.",
-          "Perform duplicate checks and coordinate stakeholder queries."
-        ],
-        "skills": [
-          "Procure to pay",
-          "Accounts payable",
-          "Data validation",
-          "Microsoft Excel",
-          "SAP or Ariba",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "AIOC-S01677155",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-11T03:35:07Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Accenture's exact official job page was active with an Apply route on 11 December and stated that freshers with 0-1 year experience may apply."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Exact role and application call-to-action found on official URL",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
-    },
-    {
-      "id": "karya-5469564008",
-      "company": "Karya",
-      "role": "Research Engineering Intern, AI Evaluations",
-      "loc": "Bengaluru, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Current student or recent graduate",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Karya's exact Greenhouse posting was active with an application form on 11 December and accepted current students or recent graduates.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern, AI Evaluations",
-        "loc": "Bengaluru, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Current student or recent graduate",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Karya Greenhouse",
-        "desc": "Research-engineering internship building and operating multilingual AI evaluation pipelines, from dataset preparation and inference to quality checks and analysis.",
-        "elig": "Currently pursuing or recently completed a Bachelor's or Master's in Computer Science, Machine Learning, NLP or a related field; strong Python and data skills.",
-        "resp": [
-          "Prepare datasets and run model inference.",
-          "Monitor evaluation pipelines and triage issues.",
-          "Run quality checks, analysis and reproducible experiments."
-        ],
-        "skills": [
-          "Python",
-          "Pandas",
-          "LLMs",
-          "Machine learning",
-          "Probability",
-          "Statistics",
-          "Debugging"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "5469564008",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-11T03:35:07Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Karya's exact Greenhouse posting was active with an application form on 11 December and accepted current students or recent graduates."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "composio-cceb9883",
@@ -543,63 +434,10 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     }
   ],
   "backup": [
-    {
-      "id": "wns-743999928318017",
-      "company": "WNS Global Services",
-      "role": "Associate - Operations",
-      "loc": "Hyderabad, India",
-      "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher; no prior work experience required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "WNS's exact SmartRecruiters posting inventory contained this full-time Hyderabad role and explicitly stated that freshers can apply with no prior experience.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "WNS Global Services",
-        "role": "Associate - Operations",
-        "loc": "Hyderabad, India",
-        "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher; no prior work experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "WNS SmartRecruiters",
-        "desc": "Entry-level back-office operations role handling written processes accurately in a shift-based Hyderabad office environment.",
-        "elig": "Graduate in any stream; no prior work experience required; written communication and typing speed of at least 25 WPM with 90% accuracy.",
-        "resp": [
-          "Handle assigned back-office operational processes.",
-          "Maintain written accuracy and follow process guidelines.",
-          "Work scheduled shifts from the Hyderabad office."
-        ],
-        "skills": [
-          "Written communication",
-          "Typing",
-          "Accuracy",
-          "Back-office operations",
-          "Shift work"
-        ],
-        "workMode": "On-site",
-        "jobId": "743999928318017",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-11T03:35:07Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "WNS's exact SmartRecruiters posting inventory contained this full-time Hyderabad role and explicitly stated that freshers can apply with no prior experience."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
-    },
     {
       "id": "nivoda-f2cd3647",
       "company": "Nivoda",
@@ -652,7 +490,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "humanarchive-4c694746",
@@ -706,7 +544,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     },
     {
       "id": "dozee-81a2044f",
@@ -760,35 +598,35 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+      "precheckCheckedAt": "2026-12-11T03:38:18.770203+00:00"
     }
   ],
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 8,
       "counts": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
+        "fresherIT": 5,
+        "nonIT": 1,
+        "training": 1,
+        "unclassified": 1
       },
       "shortfalls": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0
+        "fresherIT": 1,
+        "nonIT": 1,
+        "training": 1
       }
     },
     "backup": {
-      "size": 4,
+      "size": 3,
       "counts": {
         "fresherIT": 0,
-        "nonIT": 2,
+        "nonIT": 1,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
-        "nonIT": 0,
+        "nonIT": 1,
         "training": 0
       }
     },
@@ -796,24 +634,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 6,
-    "employerCoverage": {
-      "watchlistVisited": 26,
-      "watchlistNotVisited": 61,
-      "watchlistBlocked": 0,
-      "fallbackEmployersVisited": 18,
-      "distinctAcceptedEmployers": 14
-    },
-    "sourceCounts": {
-      "acceptedExactLiveJobIds": 14,
-      "watchlistAccepted": 8,
-      "fallbackAccepted": 6,
-      "duplicatePostingsExcluded": 8,
-      "sourceUnconfirmedHeld": 2,
-      "experiencedHeld": 4,
-      "expiredExcluded": 2
-    },
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role. Requisition 62268644 was filled on exact-page recheck; requisition 119344 remained open but did not state degree or experience eligibility and was held.",
+    "remaining": 11,
     "duplicateExclusions": [
       {
         "company": "Amazon",
@@ -854,57 +675,28 @@
         "company": "Dun & Bradstreet",
         "jobId": "b153fc05-ee29-45fc-80b6-3620b357e16a",
         "reason": "same_employer_role_already_published"
+      },
+      {
+        "id": "accenture-aioc-s01677155",
+        "company": "Accenture",
+        "reason": "already_published",
+        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677155_en"
+      },
+      {
+        "id": "karya-5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
+      },
+      {
+        "id": "wns-743999928318017",
+        "company": "WNS Global Services",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations"
       }
     ],
-    "withheldCandidates": [
-      {
-        "company": "Deloitte",
-        "jobId": "119344",
-        "reason": "source_active_but_fresher_eligibility_not_stated"
-      },
-      {
-        "company": "Cisco",
-        "jobId": "58002",
-        "reason": "exact application route could not be independently opened; held"
-      },
-      {
-        "company": "Cisco",
-        "jobId": "57912",
-        "reason": "minimum_2_to_3_years_experience"
-      },
-      {
-        "company": "Mindbody",
-        "jobId": "ee47e3f4-2fec-4c37-a028-159537038d00",
-        "reason": "minimum_2_to_4_years_experience"
-      },
-      {
-        "company": "Oracle",
-        "jobId": "352901",
-        "reason": "minimum_3_to_5_years_experience"
-      },
-      {
-        "company": "DXC Technology",
-        "jobId": "51589273",
-        "reason": "minimum_2_years_experience"
-      },
-      {
-        "company": "Deloitte",
-        "jobId": "62268644",
-        "reason": "exact_page_said_position_filled"
-      },
-      {
-        "company": "Q2",
-        "jobId": "REQ-13082",
-        "reason": "official_role_reported_closed"
-      },
-      {
-        "company": "Hevo Data",
-        "jobId": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
-        "reason": "employer_published_previous_day; held from same-day repeat ranking"
-      }
-    ],
-    "excludedCount": 17,
+    "excludedCount": 11,
     "needsFreshDiscovery": true,
-    "note": "Priority meets 6/2/2. Backup contains 0 technical, 2 non-technical and 2 internship roles; six technical backup slots remain unfilled rather than padded."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
