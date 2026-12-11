@@ -1,510 +1,910 @@
 {
-  "batchId": "2026-12-10-daily-fresher-auto-20261210033714",
-  "generatedAt": "2026-12-10T03:37:14.621Z",
-  "updatedAt": "2026-12-10T03:37:14.621Z",
+  "batchId": "2026-12-11-daily-fresher-auto-20261211090507",
+  "generatedAt": "2026-12-11T03:35:07Z",
+  "updatedAt": "2026-12-11T03:35:07Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
   "policyVersion": "2026-11-28-verified-auto-publish-6-2-2",
   "priority": [
     {
-      "id": "amazon-10623018",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I, University Talent Acquisition",
-      "loc": "Bengaluru / Hyderabad, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+      "id": "aon-113134",
+      "company": "Aon",
+      "role": "Associate Software Engineer",
+      "loc": "Gurugram, India",
+      "apply": "https://jobs.aon.com/jobs/113134?lang=en-us&previousLocale=en-US",
       "cat": "it",
       "slotType": "it",
-      "expYears": "2025 or 2026 graduate; no professional-experience minimum stated",
+      "expYears": "0-1 year; 2025 or 2026 B.Tech graduate",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Amazon's exact official requisition 10623018 was open and described the 2025/2026 university-graduate eligibility during the 10 December 2026 check.",
-      "postedDate": "09 Dec 2026",
+      "verificationReason": "Aon's exact official job page was current in the 11 December check and showed a full-time Apply route, 0-1 year eligibility, and 2025/2026 B.Tech criteria.",
+      "postedDate": "24 Nov 2026",
       "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I, University Talent Acquisition",
-        "loc": "Bengaluru / Hyderabad, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+        "company": "Aon",
+        "role": "Associate Software Engineer",
+        "loc": "Gurugram, India",
+        "apply": "https://jobs.aon.com/jobs/113134?lang=en-us&previousLocale=en-US",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "2025 or 2026 graduate; no professional-experience minimum stated",
+        "expYears": "0-1 year; 2025 or 2026 B.Tech graduate",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "University-talent software engineering role building and delivering scalable customer-facing systems across Amazon teams in Bengaluru and Hyderabad.",
-        "elig": "Bachelor's degree in computer science, computer engineering or a related field; intended for 2025 or 2026 graduates with programming fundamentals.",
+        "sourceName": "Aon Careers",
+        "desc": "Early-career software engineering role in Aon's international engineering squad, contributing code and learning under a team lead and senior engineers.",
+        "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 pass-out; 0-1 year of professional software engineering experience.",
         "resp": [
-          "Design and implement scalable software components.",
-          "Work with engineers to test, deploy and improve customer-facing systems.",
-          "Solve technical problems using data structures and algorithms."
+          "Develop and maintain software with an international engineering squad.",
+          "Use coding and problem-solving skills to deliver team commitments.",
+          "Collaborate clearly across teams and time zones."
         ],
         "skills": [
-          "Programming",
-          "Data structures",
-          "Algorithms",
-          "Software development",
-          "Problem solving"
+          "Software engineering",
+          "Coding",
+          "Problem solving",
+          "Communication",
+          "AI-assisted development"
         ],
-        "workMode": "Not Specified",
-        "jobId": "10623018",
-        "postedDate": "09 Dec 2026"
+        "workMode": "Hybrid",
+        "jobId": "113134",
+        "postedDate": "24 Nov 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
+        "currentCheckAt": "2026-12-11T03:35:07Z",
         "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Amazon's exact official requisition 10623018 was open and described the 2025/2026 university-graduate eligibility during the 10 December 2026 check."
+        "officialEvidence": "Aon's exact official job page was current in the 11 December check and showed a full-time Apply route, 0-1 year eligibility, and 2025/2026 B.Tech criteria."
       },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
+      "precheckStatus": "source-active",
+      "precheckReason": "Exact role and application call-to-action found on official URL",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
     },
     {
-      "id": "hpe-1210218",
-      "company": "Hewlett Packard Enterprise (HPE)",
-      "role": "Graduate Software Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Graduate-Software-Engineer_1210218-2",
+      "id": "opengov-a57d1081",
+      "company": "OpenGov",
+      "role": "Software Engineer I",
+      "loc": "Pune, India",
+      "apply": "https://jobs.ashbyhq.com/opengov/a57d1081-fcf7-4ce2-80ca-5892126b70af",
       "cat": "it",
       "slotType": "it",
-      "expYears": "Typically 0-2 years",
+      "expYears": "0-1 year",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "HPE's exact official Workday requisition 1210218 was active and stated graduate-level, 0-2-year eligibility during the 10 December 2026 check.",
-      "postedDate": "29 Nov 2026",
-      "job": {
-        "company": "Hewlett Packard Enterprise (HPE)",
-        "role": "Graduate Software Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Graduate-Software-Engineer_1210218-2",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Typically 0-2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "HPE Workday",
-        "desc": "Graduate software engineering role coding, testing and debugging systems-software enhancements and new product components for HPE's Bengaluru team.",
-        "elig": "Bachelor's or Master's degree in computer science, information systems or equivalent; typically zero to two years of experience.",
-        "resp": [
-          "Code enhancements and changes for systems-software components.",
-          "Execute test plans and debug assigned issues.",
-          "Collaborate with internal and external development partners."
-        ],
-        "skills": [
-          "Software design",
-          "Programming",
-          "Testing",
-          "Debugging",
-          "Problem solving"
-        ],
-        "workMode": "Remote / Teleworker",
-        "jobId": "1210218",
-        "postedDate": "29 Nov 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "HPE's exact official Workday requisition 1210218 was active and stated graduate-level, 0-2-year eligibility during the 10 December 2026 check."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 429; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
-    },
-    {
-      "id": "hevo-4eccaf98",
-      "company": "Hevo Data",
-      "role": "Associate Software Development Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Fresher",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Hevo Data's exact official Lever posting was active and explicitly identified freshers in its candidate profile during the 10 December 2026 check.",
+      "verificationReason": "OpenGov's exact Ashby posting inventory contained this full-time Pune Software Engineer I role with 0-1 year eligibility during the 11 December check.",
       "postedDate": "Not Specified",
       "job": {
-        "company": "Hevo Data",
-        "role": "Associate Software Development Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+        "company": "OpenGov",
+        "role": "Software Engineer I",
+        "loc": "Pune, India",
+        "apply": "https://jobs.ashbyhq.com/opengov/a57d1081-fcf7-4ce2-80ca-5892126b70af",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "Fresher",
+        "expYears": "0-1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Hevo Data Lever",
-        "desc": "Entry-level product engineering role building reliable data-platform features and services with object-oriented programming and modern API practices.",
-        "elig": "B.Tech in computer science or an equivalent discipline; the official candidate profile explicitly welcomes freshers with strong programming fundamentals.",
+        "sourceName": "OpenGov Ashby",
+        "desc": "Entry-level product engineering role building maintainable APIs and customer-facing public-sector software while contributing to testing and engineering quality.",
+        "elig": "B.E./B.Tech in Computer Science or equivalent, including self-taught coders; 0-1 year of experience; programming and data-structure fundamentals.",
         "resp": [
-          "Develop and test product features for Hevo's data platform.",
-          "Write maintainable code and participate in code reviews.",
-          "Collaborate with engineers to diagnose and resolve software issues."
+          "Build and ship maintainable software products.",
+          "Design well-structured APIs and automated tests.",
+          "Contribute to scalable architecture and engineering quality."
         ],
         "skills": [
-          "Object-oriented programming",
+          "Java",
+          "C++",
+          "Python",
+          "C#",
           "Data structures",
-          "REST APIs",
-          "Java or TypeScript or Python",
-          "Problem solving"
+          "Algorithms",
+          "API development"
         ],
         "workMode": "On-site",
-        "jobId": "4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+        "jobId": "a57d1081-fcf7-4ce2-80ca-5892126b70af",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
+        "currentCheckAt": "2026-12-11T03:35:07Z",
         "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Hevo Data's exact official Lever posting was active and explicitly identified freshers in its candidate profile during the 10 December 2026 check."
+        "officialEvidence": "OpenGov's exact Ashby posting inventory contained this full-time Pune Software Engineer I role with 0-1 year eligibility during the 11 December check."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
     },
     {
-      "id": "wadhwani-146520000006894001",
-      "company": "Wadhwani AI",
-      "role": "Software Development Engineer I",
-      "loc": "New Delhi, India",
-      "apply": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006894001/Software-Development-Engineer-I",
+      "id": "dehazelabs-ea694dfe",
+      "company": "DehazeLabs",
+      "role": "Forward Deployed Engineer",
+      "loc": "Remote, India",
+      "apply": "https://jobs.ashbyhq.com/DehazeLabs/ea694dfe-53fa-4083-839e-950d6992c88b",
       "cat": "it",
       "slotType": "it",
+      "expYears": "0-1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "DehazeLabs' exact Ashby posting inventory contained this full-time India-remote role with 0-1 year eligibility during the 11 December check.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "DehazeLabs",
+        "role": "Forward Deployed Engineer",
+        "loc": "Remote, India",
+        "apply": "https://jobs.ashbyhq.com/DehazeLabs/ea694dfe-53fa-4083-839e-950d6992c88b",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0-1 year",
+        "salary": "₹2,16,000–₹4,20,000",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "DehazeLabs Ashby",
+        "desc": "Customer-facing engineering role that turns enterprise workflows into deployed AI agents and owns delivery from discovery through production improvement.",
+        "elig": "Candidates in India with 0-1 year of software-building or complex technical problem-solving experience and foundations in architecture, APIs and integrations.",
+        "resp": [
+          "Understand customer workflows and define technical plans.",
+          "Build and deploy AI agents integrated with customer systems.",
+          "Monitor outcomes and improve production deployments."
+        ],
+        "skills": [
+          "Software architecture",
+          "APIs",
+          "Integrations",
+          "Distributed systems",
+          "Applied AI",
+          "Customer communication"
+        ],
+        "workMode": "Remote",
+        "jobId": "ea694dfe-53fa-4083-839e-950d6992c88b",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "DehazeLabs' exact Ashby posting inventory contained this full-time India-remote role with 0-1 year eligibility during the 11 December check."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "hcltech-156253",
+      "company": "HCLTech",
+      "role": "Campus Beginner - Collaboration Services",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://careers.hcltech.com/job/Campus-Beginner/156253-en_US/",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Recent graduate; no prior-experience minimum stated",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "HCLTech's exact official Campus-Beginner page was current on 11 December and described a recent-graduate support role with an application route.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "HCLTech",
+        "role": "Campus Beginner - Collaboration Services",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://careers.hcltech.com/job/Campus-Beginner/156253-en_US/",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Recent graduate; no prior-experience minimum stated",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "HCLTech Careers",
+        "desc": "Graduate technology-support role helping users and maintaining collaboration services across Microsoft Teams, SharePoint, Outlook and OneDrive.",
+        "elig": "Recent graduate with knowledge of collaboration and communication platforms including Microsoft Teams, SharePoint, Outlook and OneDrive.",
+        "resp": [
+          "Provide user support for collaboration platforms.",
+          "Troubleshoot issues affecting communication and collaboration tools.",
+          "Help ensure reliable collaboration services across the organization."
+        ],
+        "skills": [
+          "Microsoft Teams",
+          "SharePoint",
+          "Outlook",
+          "OneDrive",
+          "Troubleshooting",
+          "User support"
+        ],
+        "workMode": "Not Specified",
+        "jobId": "156253",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "HCLTech's exact official Campus-Beginner page was current on 11 December and described a recent-graduate support role with an application route."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Exact role and application call-to-action found on official URL",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "dxc-51557101",
+      "company": "DXC Technology",
+      "role": "Technical Support Engineer",
+      "loc": "Bengaluru, India",
+      "apply": "https://careers.dxc.com/job/22666273/analyst-iii-infrastructure-services-bangalore-in/?source=DXCCompany-CareerSite",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "Fresher eligible",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "DXC's exact official posting was current in the 11 December check and explicitly allowed freshers for the Bengaluru technical-support role.",
+      "postedDate": "12 Nov 2026",
+      "job": {
+        "company": "DXC Technology",
+        "role": "Technical Support Engineer",
+        "loc": "Bengaluru, India",
+        "apply": "https://careers.dxc.com/job/22666273/analyst-iii-infrastructure-services-bangalore-in/?source=DXCCompany-CareerSite",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Fresher eligible",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "DXC Careers",
+        "desc": "Entry-level technical-support role diagnosing computer, mobile-device and application issues, documenting cases and guiding customers through resolutions.",
+        "elig": "Regular 10+2+3 education in any stream; freshers are eligible; basic understanding of computer systems, mobile devices and technical troubleshooting.",
+        "resp": [
+          "Own and respond to reported customer issues.",
+          "Diagnose and resolve basic software, hardware and application problems.",
+          "Log inquiries, document solutions and escalate complex cases."
+        ],
+        "skills": [
+          "Technical support",
+          "Troubleshooting",
+          "Computer systems",
+          "Ticketing tools",
+          "Customer communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "51557101",
+        "postedDate": "12 Nov 2026"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "DXC's exact official posting was current in the 11 December check and explicitly allowed freshers for the Bengaluru technical-support role."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Exact role and application call-to-action found on official URL",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "cube-db5a8350",
+      "company": "CUBE",
+      "role": "Content Capture Automation Junior Analyst",
+      "loc": "Puducherry, India",
+      "apply": "https://jobs.ashbyhq.com/CUBE/db5a8350-e74f-47e9-90c9-8e161d071348/",
+      "cat": "it",
+      "slotType": "it",
+      "expYears": "0-1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "CUBE's exact Ashby posting inventory contained this full-time junior automation role with 0-1 year eligibility during the 11 December check.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "CUBE",
+        "role": "Content Capture Automation Junior Analyst",
+        "loc": "Puducherry, India",
+        "apply": "https://jobs.ashbyhq.com/CUBE/db5a8350-e74f-47e9-90c9-8e161d071348/",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0-1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "CUBE Ashby",
+        "desc": "Junior technology-operations role supporting automated regulatory-content capture, investigating issues and improving publishing quality with web technologies.",
+        "elig": "0-1 year of relevant experience or equivalent academic, internship or personal-project capability; working HTML/CSS and basic JavaScript knowledge.",
+        "resp": [
+          "Monitor and improve automated content-capture workflows.",
+          "Investigate issues and identify root causes.",
+          "Validate content quality and collaborate with technical colleagues."
+        ],
+        "skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Web scraping",
+          "Analytical thinking",
+          "Agile practices"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "db5a8350-e74f-47e9-90c9-8e161d071348",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "CUBE's exact Ashby posting inventory contained this full-time junior automation role with 0-1 year eligibility during the 11 December check."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "ey-1759710",
+      "company": "EY",
+      "role": "Analyst - Global Compliance & Reporting",
+      "loc": "New Delhi, India",
+      "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
+      "cat": "nonit",
+      "slotType": "nonit",
       "expYears": "Fresher",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Wadhwani AI's exact official Zoho Recruit page was active and labeled the minimum work experience as Fresher during the 10 December 2026 check.",
-      "postedDate": "04 Nov 2026",
+      "verificationReason": "EY's exact official requisition 1759710 was active with an Apply route on 11 December and explicitly required a Chartered Accountant fresher.",
+      "postedDate": "06 Dec 2026",
       "job": {
-        "company": "Wadhwani AI",
-        "role": "Software Development Engineer I",
+        "company": "EY",
+        "role": "Analyst - Global Compliance & Reporting",
         "loc": "New Delhi, India",
-        "apply": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000006894001/Software-Development-Engineer-I",
-        "cat": "it",
-        "field": "it",
+        "apply": "https://careers.ey.com/ey/job/new-delhi-analyst-tax-ami-tax-gcr-global-compliance-%26-reporting-new-delhi-nati-110037/1455391333",
+        "cat": "nonit",
+        "field": "nonit",
         "expType": "fresher",
         "expYears": "Fresher",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Wadhwani AI Zoho Recruit",
-        "desc": "Fresher software engineering role building web, mobile, API and infrastructure components for applied-AI solutions addressing public-interest problems.",
-        "elig": "Bachelor's or Master's degree in computer science, physics, an engineering discipline or equivalent industry background; the official posting marks minimum experience as Fresher.",
+        "sourceName": "EY Careers",
+        "desc": "Fresher tax-compliance analyst role supporting corporate and individual filings, withholding-tax work and well-documented client compliance advice.",
+        "elig": "Qualified Chartered Accountant; fresher experience level; strong working knowledge of Indian income-tax, TDS and withholding-tax compliance.",
         "resp": [
-          "Build web and mobile solutions that apply machine learning.",
-          "Create documented libraries, APIs and SDKs.",
-          "Develop secure infrastructure, automation and testing pipelines."
+          "Prepare and support income-tax returns and compliance filings.",
+          "Perform TDS and withholding-tax computations and reporting.",
+          "Analyze tax data and document compliance positions."
         ],
         "skills": [
-          "Data structures",
-          "Algorithms",
-          "APIs",
-          "Cloud infrastructure",
-          "Testing automation"
+          "Income tax",
+          "TDS",
+          "Withholding tax",
+          "Tax compliance",
+          "Analytical thinking"
         ],
         "workMode": "Not Specified",
-        "jobId": "146520000006894001",
-        "postedDate": "04 Nov 2026"
+        "jobId": "1759710",
+        "postedDate": "06 Dec 2026"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
+        "currentCheckAt": "2026-12-11T03:35:07Z",
         "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Wadhwani AI's exact official Zoho Recruit page was active and labeled the minimum work experience as Fresher during the 10 December 2026 check."
+        "officialEvidence": "EY's exact official requisition 1759710 was active with an Apply route on 11 December and explicitly required a Chartered Accountant fresher."
       },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
+      "precheckStatus": "source-active",
+      "precheckReason": "Exact role and application call-to-action found on official URL",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
     },
     {
-      "id": "aci-20224",
-      "company": "ACI Worldwide",
-      "role": "Associate Software Engineer",
-      "loc": "Bengaluru / Pune, India",
-      "apply": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Entry level",
+      "id": "accenture-aioc-s01677155",
+      "company": "Accenture",
+      "role": "Procure to Pay Operations New Associate",
+      "loc": "Bengaluru, India",
+      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677155_en",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "0-1 year",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "ACI Worldwide's exact official Oracle Careers requisition 20224 was open and explicitly described as entry level during the 10 December 2026 check.",
-      "postedDate": "07 Dec 2026",
+      "verificationReason": "Accenture's exact official job page was active with an Apply route on 11 December and stated that freshers with 0-1 year experience may apply.",
+      "postedDate": "Not Specified",
       "job": {
-        "company": "ACI Worldwide",
-        "role": "Associate Software Engineer",
-        "loc": "Bengaluru / Pune, India",
-        "apply": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224",
-        "cat": "it",
-        "field": "it",
+        "company": "Accenture",
+        "role": "Procure to Pay Operations New Associate",
+        "loc": "Bengaluru, India",
+        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677155_en",
+        "cat": "nonit",
+        "field": "nonit",
         "expType": "fresher",
-        "expYears": "Entry level",
+        "expYears": "0-1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "ACI Worldwide Oracle Careers",
-        "desc": "Entry-level Core Engineering role learning ACI payment products and codebases while delivering defined development tasks under senior-engineer guidance.",
-        "elig": "Applicants authorized to work full-time in India are eligible; the official posting describes this as an entry-level software engineering role.",
+        "sourceName": "Accenture Careers",
+        "desc": "Entry-level procure-to-pay operations role maintaining vendor records, validating onboarding data and supporting account-management processes.",
+        "elig": "B.Com or MBA; 0-1 year of experience; freshers with a strong interest in procure-to-pay or accounts payable may apply.",
         "resp": [
-          "Learn the product, codebase and engineering practices.",
-          "Implement well-defined development tasks and tested code.",
-          "Collaborate in an Agile core-engineering team."
+          "Create and maintain vendor master records in ERP systems.",
+          "Validate banking, tax, address and supporting-document details.",
+          "Perform duplicate checks and coordinate stakeholder queries."
         ],
         "skills": [
-          "Software development",
-          "Agile",
-          "Testing",
-          "Collaboration",
-          "Problem solving"
+          "Procure to pay",
+          "Accounts payable",
+          "Data validation",
+          "Microsoft Excel",
+          "SAP or Ariba",
+          "Communication"
         ],
-        "workMode": "Hybrid",
-        "jobId": "20224",
-        "postedDate": "07 Dec 2026"
+        "workMode": "On-site",
+        "jobId": "AIOC-S01677155",
+        "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
+        "currentCheckAt": "2026-12-11T03:35:07Z",
         "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "ACI Worldwide's exact official Oracle Careers requisition 20224 was open and explicitly described as entry level during the 10 December 2026 check."
+        "officialEvidence": "Accenture's exact official job page was active with an Apply route on 11 December and stated that freshers with 0-1 year experience may apply."
       },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
+      "precheckStatus": "source-active",
+      "precheckReason": "Exact role and application call-to-action found on official URL",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
     },
     {
-      "id": "apna-3cc1bc19cf",
-      "company": "Apna",
-      "role": "Full Stack Software Developer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.apna.co/_/j/3CC1BC19CF/",
-      "cat": "it",
-      "slotType": "it",
+      "id": "karya-5469564008",
+      "company": "Karya",
+      "role": "Research Engineering Intern, AI Evaluations",
+      "loc": "Bengaluru, India",
+      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
+      "cat": "internship",
+      "slotType": "training",
+      "expYears": "Current student or recent graduate",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Karya's exact Greenhouse posting was active with an application form on 11 December and accepted current students or recent graduates.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Karya",
+        "role": "Research Engineering Intern, AI Evaluations",
+        "loc": "Bengaluru, India",
+        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "internship/apprenticeship",
+        "expYears": "Current student or recent graduate",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Karya Greenhouse",
+        "desc": "Research-engineering internship building and operating multilingual AI evaluation pipelines, from dataset preparation and inference to quality checks and analysis.",
+        "elig": "Currently pursuing or recently completed a Bachelor's or Master's in Computer Science, Machine Learning, NLP or a related field; strong Python and data skills.",
+        "resp": [
+          "Prepare datasets and run model inference.",
+          "Monitor evaluation pipelines and triage issues.",
+          "Run quality checks, analysis and reproducible experiments."
+        ],
+        "skills": [
+          "Python",
+          "Pandas",
+          "LLMs",
+          "Machine learning",
+          "Probability",
+          "Statistics",
+          "Debugging"
+        ],
+        "workMode": "Not Specified",
+        "jobId": "5469564008",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "Karya's exact Greenhouse posting was active with an application form on 11 December and accepted current students or recent graduates."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "composio-cceb9883",
+      "company": "Composio",
+      "role": "Product Operations Intern",
+      "loc": "Bengaluru, India",
+      "apply": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
+      "cat": "internship",
+      "slotType": "training",
+      "expYears": "Final-year student or recent graduate",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Composio's exact Ashby posting inventory contained this Bengaluru Product Operations Intern role and welcomed final-year students and recent graduates during the 11 December check.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Composio",
+        "role": "Product Operations Intern",
+        "loc": "Bengaluru, India",
+        "apply": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "internship/apprenticeship",
+        "expYears": "Final-year student or recent graduate",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Composio Ashby",
+        "desc": "Product-operations internship coordinating app connectors, approvals and partner documentation while automating repetitive tracking and outreach workflows.",
+        "elig": "Final-year student or recent graduate with an engineering background such as B.Tech or Computer Science; able to work in Bengaluru for at least two months.",
+        "resp": [
+          "Coordinate app connectors from request through launch.",
+          "Track approvals, credentials and partner paperwork.",
+          "Automate recurring outreach and status workflows."
+        ],
+        "skills": [
+          "Operations",
+          "Automation",
+          "AI agents",
+          "Partner coordination",
+          "Technical writing",
+          "Project tracking"
+        ],
+        "workMode": "On-site",
+        "jobId": "cceb9883-7967-45a9-8e37-ed72cec3deff",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "Composio's exact Ashby posting inventory contained this Bengaluru Product Operations Intern role and welcomed final-year students and recent graduates during the 11 December check."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    }
+  ],
+  "backup": [
+    {
+      "id": "wns-743999928318017",
+      "company": "WNS Global Services",
+      "role": "Associate - Operations",
+      "loc": "Hyderabad, India",
+      "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Fresher; no prior work experience required",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "WNS's exact SmartRecruiters posting inventory contained this full-time Hyderabad role and explicitly stated that freshers can apply with no prior experience.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "WNS Global Services",
+        "role": "Associate - Operations",
+        "loc": "Hyderabad, India",
+        "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/743999928318017-associate-operations",
+        "cat": "nonit",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "Fresher; no prior work experience required",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "WNS SmartRecruiters",
+        "desc": "Entry-level back-office operations role handling written processes accurately in a shift-based Hyderabad office environment.",
+        "elig": "Graduate in any stream; no prior work experience required; written communication and typing speed of at least 25 WPM with 90% accuracy.",
+        "resp": [
+          "Handle assigned back-office operational processes.",
+          "Maintain written accuracy and follow process guidelines.",
+          "Work scheduled shifts from the Hyderabad office."
+        ],
+        "skills": [
+          "Written communication",
+          "Typing",
+          "Accuracy",
+          "Back-office operations",
+          "Shift work"
+        ],
+        "workMode": "On-site",
+        "jobId": "743999928318017",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "WNS's exact SmartRecruiters posting inventory contained this full-time Hyderabad role and explicitly stated that freshers can apply with no prior experience."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "nivoda-f2cd3647",
+      "company": "Nivoda",
+      "role": "Finance Associate - Accounts Payable",
+      "loc": "Mumbai, India",
+      "apply": "https://jobs.ashbyhq.com/nivoda/f2cd3647-756b-4852-84d2-1957b982fe93",
+      "cat": "nonit",
+      "slotType": "nonit",
+      "expYears": "Fresher or 1 year",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Nivoda's exact Ashby posting inventory contained this full-time Mumbai finance role and stated fresher or one-year eligibility during the 11 December check.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Nivoda",
+        "role": "Finance Associate - Accounts Payable",
+        "loc": "Mumbai, India",
+        "apply": "https://jobs.ashbyhq.com/nivoda/f2cd3647-756b-4852-84d2-1957b982fe93",
+        "cat": "nonit",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "Fresher or 1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Nivoda Ashby",
+        "desc": "Accounts-payable finance role reviewing supplier invoices, recording transactions and resolving payment discrepancies in a global operations team.",
+        "elig": "Bachelor's degree in Finance, Accounting or a related field; fresher or one year of accounts-payable experience preferred.",
+        "resp": [
+          "Review supplier invoices for completeness and accuracy.",
+          "Process invoices and reconcile supplier payments.",
+          "Investigate discrepancies and support month-end reconciliation."
+        ],
+        "skills": [
+          "Accounts payable",
+          "Invoice processing",
+          "Reconciliation",
+          "Microsoft Excel",
+          "ERP systems",
+          "Attention to detail"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "f2cd3647-756b-4852-84d2-1957b982fe93",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "Nivoda's exact Ashby posting inventory contained this full-time Mumbai finance role and stated fresher or one-year eligibility during the 11 December check."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "humanarchive-4c694746",
+      "company": "Human Archive",
+      "role": "Founder's Office Intern - Partnerships",
+      "loc": "Bengaluru / Remote with India travel",
+      "apply": "https://jobs.ashbyhq.com/humanarchive/4c694746-a082-4ee9-9dcd-06a1b82f44ee",
+      "cat": "internship",
+      "slotType": "training",
+      "expYears": "Third- or fourth-year university student",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Human Archive's exact Ashby posting inventory contained this India partnerships internship for third- or fourth-year university students during the 11 December check.",
+      "postedDate": "Not Specified",
+      "job": {
+        "company": "Human Archive",
+        "role": "Founder's Office Intern - Partnerships",
+        "loc": "Bengaluru / Remote with India travel",
+        "apply": "https://jobs.ashbyhq.com/humanarchive/4c694746-a082-4ee9-9dcd-06a1b82f44ee",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "internship/apprenticeship",
+        "expYears": "Third- or fourth-year university student",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Human Archive Ashby",
+        "desc": "Founder's-office internship building partnerships with student organizations across India and creating repeatable campus program systems.",
+        "elig": "Current third- or fourth-year university student with meaningful campus leadership, project or community-building experience and willingness to travel when needed.",
+        "resp": [
+          "Identify strong student organizations across India.",
+          "Build relationships and campus partnerships.",
+          "Create repeatable systems for multi-campus programs."
+        ],
+        "skills": [
+          "Partnerships",
+          "Outreach",
+          "Community building",
+          "Operations",
+          "Communication",
+          "Project execution"
+        ],
+        "workMode": "Hybrid / Remote",
+        "jobId": "4c694746-a082-4ee9-9dcd-06a1b82f44ee",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-11T03:35:07Z",
+        "currentVerdict": "exact_official_route_active",
+        "officialEvidence": "Human Archive's exact Ashby posting inventory contained this India partnerships internship for third- or fourth-year university students during the 11 December check."
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Ashby public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
+    },
+    {
+      "id": "dozee-81a2044f",
+      "company": "Dozee",
+      "role": "Associate - Customer Success Intern",
+      "loc": "Jaipur, India",
+      "apply": "https://jobs.lever.co/dozee/81a2044f-f802-4850-830e-aed3d4133bf4",
+      "cat": "internship",
+      "slotType": "training",
       "expYears": "0-2 years",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Apna's exact official careers page was active and stated 0-2 years of experience during the 10 December 2026 check.",
-      "postedDate": "08 Dec 2026",
+      "verificationReason": "Dozee's exact Lever posting inventory contained this Jaipur customer-success internship with 0-2 year eligibility during the 11 December check.",
+      "postedDate": "Not Specified",
       "job": {
-        "company": "Apna",
-        "role": "Full Stack Software Developer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.apna.co/_/j/3CC1BC19CF/",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
+        "company": "Dozee",
+        "role": "Associate - Customer Success Intern",
+        "loc": "Jaipur, India",
+        "apply": "https://jobs.lever.co/dozee/81a2044f-f802-4850-830e-aed3d4133bf4",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "internship/apprenticeship",
         "expYears": "0-2 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Apna Careers",
-        "desc": "Early-career full-stack role developing scalable web applications with React on the frontend and Golang-backed APIs and services.",
-        "elig": "Zero to two years of professional software-development experience with React, JavaScript, CSS, REST APIs and database fundamentals.",
+        "sourceName": "Dozee Lever",
+        "desc": "Field customer-success internship demonstrating, installing and troubleshooting remote patient-monitoring devices in hospitals around Jaipur.",
+        "elig": "Graduate or diploma holder, preferably in science or ITI; 0-2 years of field operations or sales exposure; willing to travel and occasionally work night shifts.",
         "resp": [
-          "Develop and maintain scalable web applications.",
-          "Build responsive interfaces and backend APIs.",
-          "Write tested code and collaborate through reviews and Agile delivery."
+          "Demonstrate and install monitoring devices in hospitals.",
+          "Troubleshoot devices and train healthcare users.",
+          "Coordinate field updates with the remote support team."
         ],
         "skills": [
-          "React",
-          "JavaScript",
-          "Golang",
-          "REST APIs",
-          "SQL or MongoDB"
+          "Customer success",
+          "Product demonstrations",
+          "Device troubleshooting",
+          "Training",
+          "Field operations",
+          "Communication"
         ],
         "workMode": "On-site",
-        "jobId": "3CC1BC19CF",
-        "postedDate": "08 Dec 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
-        "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Apna's exact official careers page was active and stated 0-2 years of experience during the 10 December 2026 check."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
-    },
-    {
-      "id": "certa-9f7caf0b",
-      "company": "Certa",
-      "role": "Frontend Engineer Intern",
-      "loc": "India",
-      "apply": "https://jobs.ashbyhq.com/Certa/9f7caf0b-46ff-49ab-ae78-62deadec106e",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Six-month paid internship; fresher benchmark",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Certa's exact official Ashby requisition was active and described a paid six-month India frontend internship during the 10 December 2026 check.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Certa",
-        "role": "Frontend Engineer Intern",
-        "loc": "India",
-        "apply": "https://jobs.ashbyhq.com/Certa/9f7caf0b-46ff-49ab-ae78-62deadec106e",
-        "cat": "internship",
-        "field": "it",
-        "expType": "internship",
-        "expYears": "Six-month paid internship; fresher benchmark",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Certa Ashby",
-        "desc": "Six-month paid frontend engineering internship building responsive and accessible product interfaces with React and modern UI-development practices.",
-        "elig": "Students or recent graduates with frontend fundamentals, React familiarity, attention to responsive design and a willingness to learn in a full-time internship.",
-        "resp": [
-          "Implement responsive product interfaces.",
-          "Improve accessibility and user-interface quality.",
-          "Collaborate with product and engineering teammates on tested frontend changes."
-        ],
-        "skills": [
-          "React",
-          "JavaScript",
-          "Responsive design",
-          "Accessibility",
-          "UI development"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "9f7caf0b-46ff-49ab-ae78-62deadec106e",
+        "jobId": "81a2044f-f802-4850-830e-aed3d4133bf4",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-10T03:37:14.621Z",
+        "currentCheckAt": "2026-12-11T03:35:07Z",
         "currentVerdict": "exact_official_route_active",
-        "officialEvidence": "Certa's exact official Ashby requisition was active and described a paid six-month India frontend internship during the 10 December 2026 check."
+        "officialEvidence": "Dozee's exact Lever posting inventory contained this Jaipur customer-success internship with 0-2 year eligibility during the 11 December check."
       },
       "precheckStatus": "source-active",
-      "precheckReason": "Ashby public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-10T03:37:39.497809+00:00"
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-11T03:35:07Z"
     }
   ],
-  "backup": [],
   "discoveryAudit": {
     "priority": {
-      "size": 7,
+      "size": 10,
       "counts": {
-        "fresherIT": 5,
-        "nonIT": 0,
-        "training": 1,
-        "unclassified": 1
+        "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 1,
-        "nonIT": 2,
-        "training": 1
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0
       }
     },
     "backup": {
-      "size": 0,
+      "size": 4,
       "counts": {
         "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0,
+        "nonIT": 2,
+        "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2
+        "nonIT": 0,
+        "training": 0
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
-    "remaining": 7,
+    "remaining": 6,
+    "employerCoverage": {
+      "watchlistVisited": 26,
+      "watchlistNotVisited": 61,
+      "watchlistBlocked": 0,
+      "fallbackEmployersVisited": 18,
+      "distinctAcceptedEmployers": 14
+    },
+    "sourceCounts": {
+      "acceptedExactLiveJobIds": 14,
+      "watchlistAccepted": 8,
+      "fallbackAccepted": 6,
+      "duplicatePostingsExcluded": 8,
+      "sourceUnconfirmedHeld": 2,
+      "experiencedHeld": 4,
+      "expiredExcluded": 2
+    },
+    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role. Requisition 62268644 was filled on exact-page recheck; requisition 119344 remained open but did not state degree or experience eligibility and was held.",
     "duplicateExclusions": [
       {
-        "company": "WEX",
-        "jobId": "R22939",
-        "reason": "published_on_2026-12-09"
+        "company": "Amazon",
+        "jobId": "10623018",
+        "reason": "previously_reviewed_2026-12-10"
       },
       {
-        "company": "Instawork",
-        "jobId": "4716231006",
-        "reason": "published_on_2026-12-09"
+        "company": "Capgemini",
+        "jobId": "536338",
+        "reason": "already_published"
       },
       {
-        "company": "CommerceIQ",
-        "jobId": "8228267003",
-        "reason": "published_on_2026-12-09"
+        "company": "Secfix",
+        "jobId": "583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+        "reason": "already_published"
       },
       {
-        "company": "Canonical",
-        "jobId": "8379825",
-        "reason": "published_on_2026-12-09"
+        "company": "Blueberry Labs",
+        "jobId": "93071312",
+        "reason": "already_published"
       },
       {
-        "company": "Warner Music Group",
-        "jobId": "a15e6825",
-        "reason": "published_on_2026-12-09"
+        "company": "Enterpret",
+        "jobId": "7847134003",
+        "reason": "already_published"
       },
       {
-        "company": "Sigmoid",
-        "jobId": "8974090002",
-        "reason": "published_on_2026-12-09"
+        "company": "AiPrise",
+        "jobId": "41af4efa-a550-484e-afde-a9f5f3807eca",
+        "reason": "same_employer_role_identity_already_published"
       },
       {
-        "company": "Vertex",
-        "jobId": "JR102878",
-        "reason": "previously_reviewed_2026-12-09"
+        "company": "Wayground",
+        "jobId": "bceb284f-56bd-48a1-9c46-dec05d28dc18",
+        "reason": "same_employer_role_already_published"
       },
       {
-        "company": "Intel",
-        "jobId": "JR0284500",
-        "reason": "previously_reviewed_2026-12-09"
+        "company": "Dun & Bradstreet",
+        "jobId": "b153fc05-ee29-45fc-80b6-3620b357e16a",
+        "reason": "same_employer_role_already_published"
+      }
+    ],
+    "withheldCandidates": [
+      {
+        "company": "Deloitte",
+        "jobId": "119344",
+        "reason": "source_active_but_fresher_eligibility_not_stated"
       },
       {
-        "company": "Zebra Technologies",
-        "jobId": "JR102247",
-        "reason": "previously_reviewed_2026-12-09"
+        "company": "Cisco",
+        "jobId": "58002",
+        "reason": "exact application route could not be independently opened; held"
       },
       {
-        "company": "EY",
-        "jobId": "1764975",
-        "reason": "previously_reviewed_2026-12-09"
+        "company": "Cisco",
+        "jobId": "57912",
+        "reason": "minimum_2_to_3_years_experience"
+      },
+      {
+        "company": "Mindbody",
+        "jobId": "ee47e3f4-2fec-4c37-a028-159537038d00",
+        "reason": "minimum_2_to_4_years_experience"
+      },
+      {
+        "company": "Oracle",
+        "jobId": "352901",
+        "reason": "minimum_3_to_5_years_experience"
+      },
+      {
+        "company": "DXC Technology",
+        "jobId": "51589273",
+        "reason": "minimum_2_years_experience"
       },
       {
         "company": "Deloitte",
-        "jobId": "62020444",
-        "reason": "previously_reviewed_2026-12-09"
+        "jobId": "62268644",
+        "reason": "exact_page_said_position_filled"
       },
       {
-        "company": "KLA",
-        "jobId": "2637514",
-        "reason": "previously_reviewed_2026-12-09"
+        "company": "Q2",
+        "jobId": "REQ-13082",
+        "reason": "official_role_reported_closed"
       },
       {
-        "company": "Citi",
-        "jobId": "26999431",
-        "reason": "previously_reviewed_2026-12-09"
-      },
-      {
-        "company": "Cloudflare",
-        "jobId": "8392302",
-        "reason": "previously_reviewed_2026-12-09"
-      },
-      {
-        "id": "accenture-aioc-s01642068",
-        "company": "Accenture",
-        "reason": "already_published",
-        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01642068_en"
-      },
-      {
-        "id": "konecranes-744000143236689",
-        "company": "Konecranes",
-        "reason": "previously_reviewed_official_requisition",
-        "officialUrl": "https://jobs.smartrecruiters.com/Konecranes/744000143236689-graduate-engineer-trainee-order-management"
-      },
-      {
-        "id": "zynga-6255119004",
-        "company": "Zynga",
-        "reason": "already_published",
-        "officialUrl": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255119004"
+        "company": "Hevo Data",
+        "jobId": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
+        "reason": "employer_published_previous_day; held from same-day repeat ranking"
       }
     ],
     "excludedCount": 17,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "note": "Priority meets 6/2/2. Backup contains 0 technical, 2 non-technical and 2 internship roles; six technical backup slots remain unfilled rather than padded."
   }
 }
