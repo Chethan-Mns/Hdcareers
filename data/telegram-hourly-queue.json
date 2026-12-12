@@ -3022,14 +3022,18 @@
     {
       "page": "jobs/sprinto-revenue-operations-intern.html",
       "batchId": "admin-48926061892",
-      "status": "pending",
-      "queuedAt": "2026-12-12T03:36:48.787318+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-12T03:36:48.787318+00:00",
+      "dueAt": "2026-12-12T03:36:48.787318+00:00",
+      "claimId": "48926061892",
+      "claimedAt": "2026-12-12T03:37:19.378361+00:00"
     },
     {
       "page": "jobs/solvios-technology-customer-service-representative.html",
       "batchId": "admin-48926061892",
       "status": "pending",
-      "queuedAt": "2026-12-12T03:36:48.787318+00:00"
+      "queuedAt": "2026-12-12T03:36:48.787318+00:00",
+      "dueAt": "2026-12-12T04:36:48.787318+00:00"
     }
   ]
 }
