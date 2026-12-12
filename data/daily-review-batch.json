@@ -54,7 +54,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Apple's exact role page was indexed on 12 Dec 2026 with an Apply route and explicit 0-2 year eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "illumina-43948-job",
@@ -104,7 +107,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Illumina's exact Workday requisition was indexed as active on 12 Dec 2026 and states 0-2 years of related experience."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "brevo-0ea2953e",
@@ -154,7 +160,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Brevo's exact Lever application was indexed on 12 Dec 2026 and its experience question explicitly includes Fresher."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "netsfere-job-se-b",
@@ -204,7 +213,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "NetSfere's exact employer role page was live and readable on 12 Dec 2026, explicitly describing the position as entry level."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "ey-1768974",
@@ -254,7 +266,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "EY's exact requisition was live on 12 Dec 2026 with Apply now, 0-1 years and fresh-graduate eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "bosch-744000163855169",
@@ -304,7 +319,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Bosch's exact SmartRecruiters posting remained indexed on 12 Dec 2026 and explicitly accepts freshers."
-      }
+      },
+      "precheckStatus": "source-closed",
+      "precheckReason": "SmartRecruiters public posting inventory marks the exact job inactive",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "google-139460656104383174",
@@ -354,7 +372,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Google's exact Careers page was live with an Apply control on 12 Dec 2026 and states current-student eligibility."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "sprinto-856517f8",
@@ -404,60 +425,13 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Sprinto's exact Lever requisition was indexed as active on 12 Dec 2026 with its application route and internship designation."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     }
   ],
   "backup": [
-    {
-      "id": "wipro-219833",
-      "company": "Wipro",
-      "role": "Process Associate",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://careers.wipro.com/job/Pune-Process-Associate-IND-411005/219833-en_US/",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher or experienced",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Wipro's exact official posting was current in the 12 Dec 2026 search and explicitly lists Freshers.",
-      "postedDate": "30 Nov 2026",
-      "job": {
-        "company": "Wipro",
-        "role": "Process Associate",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://careers.wipro.com/job/Pune-Process-Associate-IND-411005/219833-en_US/",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher or experienced",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Wipro Careers",
-        "desc": "Business-process support role managing client transactions and resolving incoming requests by phone or email.",
-        "elig": "Undergraduate or graduate in business or another eligible discipline; freshers accepted. B.Sc IT, MBA and BE are not eligible as stated by the employer.",
-        "resp": [
-          "Manage process transactions to required quality standards.",
-          "Receive and document client help requests.",
-          "Track issues and follow standard resolution procedures."
-        ],
-        "skills": [
-          "Client support",
-          "Typing",
-          "English comprehension",
-          "Documentation",
-          "Analytical skills"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "219833",
-        "postedDate": "30 Nov 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-12T03:30:33Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Wipro's exact official posting was current in the 12 Dec 2026 search and explicitly lists Freshers."
-      }
-    },
     {
       "id": "solvios-744000158882509",
       "company": "Solvios Technology",
@@ -506,7 +480,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Solvios's exact SmartRecruiters posting was readable on 12 Dec 2026 and explicitly welcomes freshers."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     },
     {
       "id": "sarvam-bba82f34",
@@ -556,57 +533,10 @@
         "currentCheckAt": "2026-12-12T03:30:33Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Sarvam's exact Ashby internship route was indexed as active on 12 Dec 2026."
-      }
-    },
-    {
-      "id": "gehealthcare-r4050257",
-      "company": "GE HealthCare",
-      "role": "Graduate Engineer Trainee",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050257EXTERNALENGLOBAL/Graduate-Engineer-Trainee",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Recent graduate or up to 1 year of internship/project experience",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "GE HealthCare's exact official role page was indexed as active on 12 Dec 2026 and states recent-graduate eligibility.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "GE HealthCare",
-        "role": "Graduate Engineer Trainee",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050257EXTERNALENGLOBAL/Graduate-Engineer-Trainee",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Recent graduate or up to 1 year of internship/project experience",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "GE HealthCare Careers",
-        "desc": "Graduate engineering training role supporting equipment maintenance, troubleshooting, reporting and new-equipment qualification.",
-        "elig": "Bachelor's degree in Electrical or Electronics Engineering; recent graduate or up to one year of relevant internship or academic-project experience.",
-        "resp": [
-          "Assist with breakdown and preventive maintenance activities.",
-          "Prepare uptime reports, documentation and presentations.",
-          "Support troubleshooting, installation and equipment qualification."
-        ],
-        "skills": [
-          "Electrical engineering",
-          "Troubleshooting",
-          "Equipment maintenance",
-          "Excel",
-          "Documentation"
-        ],
-        "workMode": "On-site",
-        "jobId": "R4050257",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-12T03:30:33Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "GE HealthCare's exact official role page was indexed as active on 12 Dec 2026 and states recent-graduate eligibility."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-12T03:36:11.415939+00:00"
     }
   ],
   "discoveryAudit": {
@@ -625,36 +555,24 @@
       }
     },
     "backup": {
-      "size": 4,
+      "size": 2,
       "counts": {
         "fresherIT": 0,
-        "nonIT": 2,
-        "training": 2,
+        "nonIT": 1,
+        "training": 1,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
-        "nonIT": 0,
-        "training": 0
+        "nonIT": 1,
+        "training": 1
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
-    "remaining": 12,
-    "employerCoverage": {
-      "watchlistVisited": 30,
-      "watchlistNotVisited": 57,
-      "watchlistBlocked": 0,
-      "fallbackVisited": 20
-    },
-    "sourceSummary": {
-      "uniqueExactCandidates": 12,
-      "sourceConfirmedOrExactRouteSeen": 12,
-      "heldSourceUnconfirmedOrExperienced": 10,
-      "expiredOrClosed": 5
-    },
+    "remaining": 10,
     "duplicateExclusions": [
       {
         "company": "Paytm Payments Services",
@@ -670,58 +588,22 @@
         "company": "Duck Creek Technologies",
         "jobId": "REQID55234",
         "reason": "same_employer_role_identity_already_published_under_prior_requisition"
+      },
+      {
+        "id": "wipro-219833",
+        "company": "Wipro",
+        "reason": "already_published",
+        "officialUrl": "https://careers.wipro.com/job/Pune-Process-Associate-IND-411005/219833-en_US/"
+      },
+      {
+        "id": "gehealthcare-r4050257",
+        "company": "GE HealthCare",
+        "reason": "already_published",
+        "officialUrl": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050257EXTERNALENGLOBAL/Graduate-Engineer-Trainee"
       }
     ],
-    "heldCandidates": [
-      {
-        "company": "Deloitte",
-        "reason": "No new exact requisition could be both retrieved and confirmed fresher-eligible; a Strategy internship surfaced in search but the previously checked exact requisition was filled, and generic listing evidence was not used."
-      },
-      {
-        "company": "Citi",
-        "jobId": "261010074",
-        "reason": "Exact official posting active, but current official text did not explicitly establish zero-experience eligibility."
-      },
-      {
-        "company": "NVIDIA",
-        "jobId": "JR2031148",
-        "reason": "Minimum 1+ years required."
-      },
-      {
-        "company": "Google",
-        "jobId": "107018346561446598",
-        "reason": "Early-career title but official page labels the role Mid and requires prior development experience."
-      },
-      {
-        "company": "Flex",
-        "jobId": "WD233546",
-        "reason": "No explicit zero-experience eligibility in official posting."
-      },
-      {
-        "company": "KPMG",
-        "jobId": "30049804",
-        "reason": "Official application deadline had passed."
-      },
-      {
-        "company": "HPE",
-        "reason": "Exact roles returned filled notices."
-      },
-      {
-        "company": "Wabtec",
-        "reason": "Exact trainee posting was expired."
-      },
-      {
-        "company": "Uber",
-        "jobId": "303669",
-        "reason": "Official posting marked removed."
-      },
-      {
-        "company": "Unisys",
-        "reason": "Fresher evidence found, but an exact official requisition URL was not recoverable during this run."
-      }
-    ],
-    "excludedCount": 3,
+    "excludedCount": 5,
     "needsFreshDiscovery": true,
-    "note": "Shortlists remain below 20 because no doubtful, experienced, closed, duplicate or generic-careers candidates were used."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
