@@ -1145,13 +1145,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/solvios-technology-customer-service-representative.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "48958716107",
       "at": "2026-12-12T09:37:59.753544+00:00",
       "telegramMessageId": 823,
       "telegramDeliveredAt": "2026-12-12T09:37:58.116647+00:00",
       "telegramDateIst": "2026-12-12",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrrpsBS.yq7kCk-16oBq53kiM_y2g-Ap4",
+      "acceptedAt": "2026-12-12T09:38:07.058256+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
