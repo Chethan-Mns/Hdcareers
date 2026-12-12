@@ -1,8 +1,8 @@
 {
-  "verifiedThrough": "11 December 2026",
-  "active": 317,
-  "employers": 198,
-  "freshers": 300,
+  "verifiedThrough": "12 December 2026",
+  "active": 319,
+  "employers": 199,
+  "freshers": 302,
   "experienced": 15,
   "locations": [
     {
@@ -100,16 +100,16 @@
       "count": 6
     },
     {
+      "city": "Ahmedabad",
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "count": 5
+    },
+    {
       "city": "Kolkata",
       "lat": 22.5726,
       "lng": 88.3639,
       "count": 5
-    },
-    {
-      "city": "Ahmedabad",
-      "lat": 23.0225,
-      "lng": 72.5714,
-      "count": 4
     },
     {
       "city": "Jaipur",
@@ -225,7 +225,7 @@
     },
     {
       "label": "Problem solving",
-      "count": 24
+      "count": 25
     },
     {
       "label": "Git",
@@ -263,11 +263,11 @@
     },
     {
       "label": "nonit",
-      "count": 79
+      "count": 80
     },
     {
       "label": "internship",
-      "count": 65
+      "count": 66
     },
     {
       "label": "apprenticeship",
@@ -510,6 +510,10 @@
     {
       "date": "2026-12-11",
       "count": 3
+    },
+    {
+      "date": "2026-12-12",
+      "count": 2
     }
   ]
 }
