@@ -1029,6 +1029,16 @@ export async function extractOfficialJob(input) {
       selectionProcess,
       importantDates:[...new Set(importantDates.filter(Boolean))],
       closingAt:validThrough||"",
+      employerJobPosting:structured?{
+        sourceUrl,
+        datePosted:structured.datePosted||"",
+        validThrough:structured.validThrough||"",
+        employmentType:structured.employmentType||[],
+        baseSalary:structured.baseSalary||null,
+        jobLocation:structured.jobLocation||[],
+        jobLocationType:structured.jobLocationType||"",
+        applicantLocationRequirements:structured.applicantLocationRequirements||[]
+      }:null,
       contentPlan:{
         version:"expanded-job-page-v2",
         generatedSections:["Job overview","Eligibility at a glance","Role breakdown","Employer information","Skills to demonstrate","Responsibilities","Who should apply","Preparation","Job FAQ","Selection process when verified","Important dates when verified"],

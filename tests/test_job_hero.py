@@ -120,5 +120,57 @@ class SharedHeroTests(unittest.TestCase):
                 self.assertIn('src="/assets/resume-assessment.js"', body)
 
 
+
+class JobPostingSchemaTests(unittest.TestCase):
+    def fixture(self, **kwargs):
+        job = {"role": "Software Engineer Intern", "company": "Example",
+               "status": "active", "date": "1 Dec 2026", "loc": "Bengaluru, Karnataka, India",
+               "apply": "https://example.com/careers/1", "desc": "Build software.",
+               "workMode": "On-site", "cat": "internship"}
+        job.update(kwargs)
+        return job
+
+    def test_legacy_intern_without_invented_values(self):
+        data = generate.job_schema_data(self.fixture(), "https://hdcareers.in/jobs/example.html")
+        self.assertEqual(data["employmentType"], "INTERN")
+        self.assertEqual(data["jobLocation"]["address"]["addressRegion"], "Karnataka")
+        self.assertNotIn("postalCode", data["jobLocation"]["address"])
+        self.assertNotIn("streetAddress", data["jobLocation"]["address"])
+        self.assertNotIn("baseSalary", data)
+        self.assertNotIn("validThrough", data)
+
+    def test_source_fields_are_preserved_and_visible(self):
+        j = self.fixture()
+        j["employerJobPosting"] = {"sourceUrl": j["apply"], "datePosted": "2026-11-15T12:00:00Z",
+            "validThrough": "2099-01-01", "employmentType": ["INTERN", "FULL_TIME"],
+            "baseSalary": {"currency": "INR", "value": {"minValue": 20000, "maxValue": 30000, "unitText": "MONTH"}},
+            "jobLocation": {"address": {"streetAddress": "Example Road", "postalCode": "560001",
+                "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN"}}}
+        data = generate.job_schema_data(j, "https://hdcareers.in/jobs/example.html")
+        self.assertEqual(data["datePosted"], "2026-11-15")
+        self.assertEqual(data["validThrough"], "2099-01-01")
+        self.assertEqual(data["baseSalary"]["value"]["maxValue"], 30000)
+        self.assertEqual(data["jobLocation"]["address"]["postalCode"], "560001")
+        visible = generate.render_job_schema_details(j, "https://hdcareers.in/jobs/example.html")
+        for value in ("560001", "Example Road", "2099-01-01", "30,000.00", "Full Time"):
+            self.assertIn(value, visible)
+
+    def test_remote_and_unknown_employment(self):
+        j = self.fixture(role="Engineer", cat="it", workMode="Remote", loc="Remote – India")
+        data = generate.job_schema_data(j, "https://hdcareers.in/jobs/example.html")
+        self.assertEqual(data["jobLocationType"], "TELECOMMUTE")
+        self.assertEqual(data["applicantLocationRequirements"]["name"], "India")
+        self.assertNotIn("jobLocation", data)
+        self.assertNotIn("employmentType", data)
+
+    def test_expired_pending_and_passed_deadline(self):
+        for change in ({"status": "expired"}, {"_verification_pending": True}, {"closingAt": "2000-01-01"}):
+            self.assertEqual(generate.job_posting_schema(self.fixture(**change), "https://hdcareers.in/jobs/example.html"), "")
+
+    def test_estimated_salary_and_wrong_source_ignored(self):
+        j = self.fixture(salary="Estimated INR 5 LPA", employerJobPosting={"sourceUrl": "https://other.example/job", "baseSalary": {"currency": "INR", "value": {"value": 5, "unitText": "YEAR"}}})
+        self.assertNotIn("baseSalary", generate.job_schema_data(j, "https://hdcareers.in/jobs/example.html"))
+
+
 if __name__ == "__main__":
     unittest.main()

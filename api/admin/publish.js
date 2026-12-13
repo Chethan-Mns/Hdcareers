@@ -101,6 +101,8 @@ function canonicalJob(input){
     skills:Array.isArray(input.skills)?input.skills.map(x=>String(x).trim()).filter(Boolean):Array.isArray(source.skills)?source.skills.map(x=>String(x).trim()).filter(Boolean):[],
     who:String(input.who||source.who||"Review the official requirements and apply if your education, experience and skills match the role.").trim(),
     closingAt:String(input.closingAt||source.closingAt||"").trim(),
+    employerJobPosting:source.employerJobPosting?.sourceUrl===apply?source.employerJobPosting:
+      input.employerJobPosting?.sourceUrl===apply?input.employerJobPosting:null,
     workMode:String(input.workMode||source.workMode||"Not Specified").trim()||"Not Specified",
     careerIconUrl:String(input.careerIconUrl||source.careerIconUrl||"").trim(),
     companyOverview:String(input.companyOverview||source.companyOverview||"").trim(),

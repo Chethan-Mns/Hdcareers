@@ -588,6 +588,11 @@ def render_related_jobs(job: dict, jobs: list[dict]) -> str:
 
 def schema_date(value: str) -> str:
     raw = str(value or "").strip()
+    if "T" in raw:
+        try:
+            return datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
+        except ValueError:
+            pass
     if not raw or raw.lower() in {"not specified", "n/a"}:
         return ""
     for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
@@ -631,20 +636,177 @@ def annotate_latest_availability(jobs: list[dict]) -> None:
         job["_verification_pending"] = True
 
 
-def job_posting_schema(job: dict, canonical: str) -> str:
-    if str(job.get("status", "active")) != "active" or job.get("_verification_pending"):
+def schema_text(value) -> str:
+    if isinstance(value, dict):
+        value = value.get("name", "")
+    if not isinstance(value, str):
         return ""
-    posted = schema_date(str(job.get("employerPostedAt") or job.get("date", "")))
-    if not posted:
-        return ""
-    closing_raw = str(job.get("closingAt", "")).strip()
-    valid_through = ""
-    if closing_raw:
+    value = value.strip()
+    return "" if value.casefold() in {"", "not specified", "not disclosed", "n/a", "unknown", "none"} else value
+
+
+def employer_schema(job: dict) -> dict:
+    source = job.get("employerJobPosting")
+    if isinstance(source, dict) and source.get("sourceUrl") == job.get("apply"):
+        return source
+    return {}
+
+
+def schema_employment(job: dict, source: dict) -> list[str]:
+    allowed = {"FULL_TIME", "PART_TIME", "CONTRACTOR", "TEMPORARY", "INTERN", "VOLUNTEER", "PER_DIEM", "OTHER"}
+    aliases = {"FULLTIME": "FULL_TIME", "PARTTIME": "PART_TIME", "INTERNSHIP": "INTERN",
+               "CONTRACT": "CONTRACTOR", "APPRENTICESHIP": "OTHER", "APPRENTICE": "OTHER"}
+    raw = source.get("employmentType") or job.get("employmentType") or []
+    raw = raw if isinstance(raw, list) else [raw]
+    result = []
+    for item in raw:
+        key = re.sub(r"[\s-]+", "_", schema_text(item).upper())
+        key = aliases.get(key, key)
+        if key in allowed and key not in result:
+            result.append(key)
+    if result:
+        return result
+    # Employment type is not the same as IT/non-IT or fresher status.
+    title = str(job.get("role", ""))
+    mode = str(job.get("workMode", ""))
+    if re.search(r"\b(?:intern|internship)\b", title, re.I) or job.get("cat") == "internship":
+        result.append("INTERN")
+    elif re.search(r"\bapprentice(?:ship)?s?\b", title, re.I) or job.get("cat") == "apprenticeship":
+        result.append("OTHER")
+    if re.search(r"\bfull[- ]time\b", mode, re.I):
+        result.append("FULL_TIME")
+    if re.search(r"\bpart[- ]time\b", mode, re.I):
+        result.append("PART_TIME")
+    return list(dict.fromkeys(result))
+
+
+def schema_salary(source: dict) -> dict | None:
+    # Google requires actual employer-provided base pay, never CTC, estimates or guesses.
+    raw = source.get("baseSalary")
+    if not isinstance(raw, dict) or not isinstance(raw.get("value"), dict):
+        return None
+    currency = schema_text(raw.get("currency")).upper()
+    value = raw["value"]
+    unit = schema_text(value.get("unitText")).upper()
+    if not re.fullmatch(r"[A-Z]{3}", currency) or unit not in {"HOUR", "DAY", "WEEK", "MONTH", "YEAR"}:
+        return None
+    def amount(v):
+        if isinstance(v, bool):
+            return None
         try:
-            dt = datetime.fromisoformat(closing_raw.replace("Z", "+00:00"))
-            valid_through = dt.isoformat()
+            n = float(str(v).replace(",", ""))
+            return n if 0 < n < 1e12 else None
+        except (ValueError, TypeError, OverflowError):
+            return None
+    exact, low, high = (amount(value.get(k)) for k in ("value", "minValue", "maxValue"))
+    quantitative = {"@type": "QuantitativeValue", "unitText": unit}
+    if exact is not None:
+        quantitative["value"] = exact
+    elif low is not None and high is not None and low <= high:
+        quantitative.update(minValue=low, maxValue=high)
+    else:
+        return None
+    return {"@type": "MonetaryAmount", "currency": currency, "value": quantitative}
+
+
+def schema_place(raw: dict) -> dict | None:
+    if not isinstance(raw, dict):
+        return None
+    address = raw.get("address", raw)
+    if not isinstance(address, dict):
+        return None
+    fields = {key: schema_text(address.get(key)) for key in
+              ("streetAddress", "addressLocality", "addressRegion", "postalCode", "addressCountry")}
+    if fields["addressCountry"].casefold() == "india":
+        fields["addressCountry"] = "IN"
+    if not fields["addressCountry"]:
+        return None
+    return {"@type": "Place", "address": {"@type": "PostalAddress", **{k: v for k, v in fields.items() if v}}}
+
+
+def schema_locations(job: dict, source: dict) -> dict:
+    raw = source.get("jobLocation") or job.get("jobLocation") or []
+    raw = raw if isinstance(raw, list) else [raw]
+    places = [place for item in raw if (place := schema_place(item))]
+    loc = schema_text(job.get("loc"))
+    explicit_india = bool(re.search(r"\bIndia\b", loc, re.I))
+    remote = schema_text(source.get("jobLocationType")).upper() == "TELECOMMUTE"
+    # An explicitly India-based, fully remote job may use applicant country instead of an office.
+    if not remote and str(job.get("workMode", "")).strip().casefold() == "remote":
+        remote = bool(re.fullmatch(r"(?:remote\s*[-—–,]?\s*india|india)", loc, re.I))
+    if remote:
+        requirements = source.get("applicantLocationRequirements") or []
+        requirements = requirements if isinstance(requirements, list) else [requirements]
+        countries = []
+        for item in requirements:
+            if isinstance(item, dict) and item.get("@type") == "Country":
+                name = schema_text(item.get("name"))
+                if name:
+                    countries.append({"@type": "Country", "name": name})
+        if not countries and explicit_india:
+            countries = [{"@type": "Country", "name": "India"}]
+        if countries:
+            result = {"jobLocationType": "TELECOMMUTE",
+                      "applicantLocationRequirements": countries[0] if len(countries) == 1 else countries}
+            if places:
+                result["jobLocation"] = places[0] if len(places) == 1 else places
+            return result
+        # Do not invent applicant geography for an unspecified remote role.
+        return {}
+    if not places and loc:
+        # Preserve precise employer-supplied addresses above. Legacy location strings
+        # contain city/state/country only; never choose a company's HQ or city PIN.
+        parts = [p.strip() for p in loc.split(",") if p.strip()]
+        if explicit_india and parts and parts[-1].casefold() == "india" and len(parts) in (2, 3) and not re.search(r"[/;()]|\b(?:or|remote|multiple|worldwide|not specified)\b", loc, re.I):
+            address = {"addressLocality": parts[0], "addressCountry": "IN"}
+            if len(parts) == 3:
+                address["addressRegion"] = parts[1]
+            place = schema_place(address)
+            if place:
+                places.append(place)
+        elif explicit_india:
+            places.append({"@type": "Place", "address": {"@type": "PostalAddress", "addressCountry": "IN"}})
+        elif not re.search(r"\b(?:remote|worldwide|APAC)\b", loc, re.I):
+            # Existing listings are India-targeted, with some city-only records.
+            places.append({"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": loc, "addressCountry": "IN"}})
+    if places:
+        return {"jobLocation": places[0] if len(places) == 1 else places}
+    return {}
+
+
+def schema_deadline(job: dict, source: dict) -> str:
+    raw = schema_text(job.get("closingAt")) or schema_text(source.get("validThrough"))
+    if not raw:
+        return ""
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")).isoformat() if "T" in raw else schema_date(raw)
+    except ValueError:
+        return schema_date(raw)
+
+
+def job_schema_data(job: dict, canonical: str) -> dict:
+    if str(job.get("status", "active")) != "active" or job.get("_verification_pending"):
+        return {}
+    source = employer_schema(job)
+    posted = next((d for raw in (source.get("datePosted"), job.get("employerPostedAt"),
+                                 job.get("postedDate"), job.get("date")) if (d := schema_date(raw))), "")
+    locations = schema_locations(job, source)
+    if not posted or not locations:
+        return {}
+    deadline = schema_deadline(job, source)
+    if deadline:
+        try:
+            from datetime import timezone, timedelta
+            local = timezone(timedelta(hours=5, minutes=30))
+            dt = datetime.fromisoformat(deadline)
+            if len(deadline) == 10:
+                dt = dt.replace(hour=23, minute=59, second=59)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=local)
+            if dt < datetime.now(timezone.utc):
+                return {}
         except ValueError:
-            valid_through = schema_date(closing_raw)
+            deadline = ""
     description_parts = [
         str(job.get("desc", "")).strip(),
         "Eligibility: " + str(job.get("elig", "")).strip() if job.get("elig") else "",
@@ -652,29 +814,62 @@ def job_posting_schema(job: dict, canonical: str) -> str:
         "Skills: " + ", ".join(str(x) for x in job.get("skills", []) if str(x).strip()),
     ]
     data = {
-        "@context": "https://schema.org",
-        "@type": "JobPosting",
+        "@context": "https://schema.org", "@type": "JobPosting",
         "title": str(job.get("role", "")),
-        "description": "\n\n".join(x for x in description_parts if x),
-        "datePosted": posted,
-        "directApply": False,
-        "url": canonical,
-        "hiringOrganization": {
-            "@type": "Organization",
-            "name": str(job.get("company", "")),
-        },
-        "jobLocation": {
-            "@type": "Place",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": str(job.get("loc", "")),
-                "addressCountry": "IN",
-            },
-        },
+        "description": "".join("<p>" + html.escape(part) + "</p>" for part in description_parts if part),
+        "datePosted": posted, "directApply": False, "url": canonical,
+        "hiringOrganization": {"@type": "Organization", "name": str(job.get("company", ""))},
+        **locations,
     }
-    if valid_through:
-        data["validThrough"] = valid_through
+    types = schema_employment(job, source)
+    if types:
+        data["employmentType"] = types[0] if len(types) == 1 else types
+    salary = schema_salary(source)
+    if salary:
+        data["baseSalary"] = salary
+    if deadline:
+        data["validThrough"] = deadline
+    return data
+
+
+def job_posting_schema(job: dict, canonical: str) -> str:
+    data = job_schema_data(job, canonical)
+    if not data:
+        return ""
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def render_job_schema_details(job: dict, canonical: str) -> str:
+    """Make supplementary schema facts visible on the same listing."""
+    data = job_schema_data(job, canonical)
+    if not data:
+        return ""
+    rows = []
+    types = data.get("employmentType")
+    if types:
+        labels = {"OTHER": "Other / apprenticeship (as applicable)", "INTERN": "Internship"}
+        types = types if isinstance(types, list) else [types]
+        rows.append(("Employment type", ", ".join(labels.get(t, t.replace("_", " ").title()) for t in types)))
+    salary = data.get("baseSalary")
+    if salary:
+        v = salary["value"]
+        amount = f'{v["value"]:,.2f}' if "value" in v else f'{v["minValue"]:,.2f} – {v["maxValue"]:,.2f}'
+        rows.append(("Employer-stated base salary", f'{salary["currency"]} {amount} / {v["unitText"].lower()}'))
+    if data.get("validThrough"):
+        rows.append(("Application deadline", data["validThrough"]))
+    locations = data.get("jobLocation") or []
+    for loc in (locations if isinstance(locations, list) else [locations]):
+        address = loc.get("address", {})
+        if address.get("streetAddress") or address.get("postalCode"):
+            rows.append(("Workplace address", ", ".join(address[k] for k in ("streetAddress", "addressLocality", "addressRegion", "postalCode", "addressCountry") if address.get(k))))
+    if data.get("jobLocationType") == "TELECOMMUTE":
+        countries = data.get("applicantLocationRequirements", [])
+        countries = countries if isinstance(countries, list) else [countries]
+        rows.append(("Remote applicant location", ", ".join(c["name"] for c in countries)))
+    if not rows:
+        return ""
+    facts = "".join(f'<div class="mt-2"><dt class="font-semibold">{esc(label)}</dt><dd>{esc(value)}</dd></div>' for label, value in rows)
+    return '<section class="card bg-white border border-slate-200 rounded-2xl p-5 sm:p-6"><h2 class="text-xl font-black">Additional job details</h2><dl class="mt-3 text-slate-600">' + facts + '</dl></section>'
 
 
 def _company_logo_preview_source(job: dict) -> tuple[str, str, str]:
@@ -893,7 +1088,7 @@ def render_job_page(job: dict, jobs: list[dict]) -> str:
         "who": esc(job["who"]),
         "who_section": who_section,
         "responsibilities": render_responsibilities(job["resp"]),
-        "job_content_sections": render_job_content_sections(job, jobs),
+        "job_content_sections": render_job_schema_details(job, canonical) + render_job_content_sections(job, jobs),
         "role_evidence": render_role_evidence(job),
         "source_name": esc(job["sourceName"]),
         "hero_action": hero_action,
