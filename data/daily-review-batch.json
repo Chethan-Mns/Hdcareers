@@ -7,56 +7,6 @@
   "policyVersion": "verified-auto-publish-2026-11-28",
   "priority": [
     {
-      "id": "amazon-10623018",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "loc": "Bengaluru / Hyderabad, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "University graduate / early-career role; no professional experience minimum stated",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Amazon's exact official requisition 10623018 was indexed as active on 13 Dec 2026 with an Apply route, university-talent designation and degree-level technical qualifications.",
-      "postedDate": "8 Dec 2026",
-      "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-        "loc": "Bengaluru / Hyderabad, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "University graduate / early-career role; no professional experience minimum stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "University-talent software engineering role designing, building and operating scalable Amazon systems.",
-        "elig": "Bachelor's degree in computer science or an equivalent field, with programming and computer-science fundamentals; the posting states no professional-experience minimum.",
-        "resp": [
-          "Design and build scalable software components.",
-          "Write tested production code and participate in design reviews.",
-          "Troubleshoot and improve services with engineering partners."
-        ],
-        "skills": [
-          "Programming",
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "Distributed systems"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "10623018",
-        "postedDate": "8 Dec 2026"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Amazon's exact official requisition 10623018 was indexed as active on 13 Dec 2026 with an Apply route, university-talent designation and degree-level technical qualifications."
-      }
-    },
-    {
       "id": "oracle-352946",
       "company": "Oracle",
       "role": "Software Developer Engineer",
@@ -104,7 +54,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Oracle's exact official requisition 352946 was indexed as active on 13 Dec 2026 and explicitly lists 0 to 2+ years of experience."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "apna-3CC1BC19CF",
@@ -154,7 +107,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Apna's exact official requisition 3CC1BC19CF was live and readable on 13 Dec 2026, marked full-time and open to 0-2 years of experience."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "sap-744000166379149",
@@ -204,57 +160,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "SAP's exact official posting 744000166379149 / REF4946R was live on 13 Dec 2026, full-time, and explicitly described as an early-career application-engineering role without an experience minimum."
-      }
-    },
-    {
-      "id": "micron-44712324",
-      "company": "Micron Technology",
-      "role": "Associate Engineer, IT Engineering Systems",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://careers.micron.com/careers/apply?pid=44712324",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "Fresh graduates with 0 years eligible",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Micron's exact official application route for requisition 44712324 / JR112672 was active on 13 Dec 2026 and its official description explicitly accepts fresh graduates with 0 years.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Micron Technology",
-        "role": "Associate Engineer, IT Engineering Systems",
-        "loc": "Hyderabad, Telangana, India",
-        "apply": "https://careers.micron.com/careers/apply?pid=44712324",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Fresh graduates with 0 years eligible",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Micron Careers",
-        "desc": "Entry-level IT engineering role supporting Linux and Windows systems across lab, data-centre and cloud environments.",
-        "elig": "Fresh graduates with zero years of experience are eligible; Linux and Windows knowledge is mandatory.",
-        "resp": [
-          "Support operating systems, servers, applications and cloud infrastructure.",
-          "Monitor services, troubleshoot incidents and perform root-cause analysis.",
-          "Improve operational workflows with automation and AI-assisted tools."
-        ],
-        "skills": [
-          "Linux",
-          "Windows",
-          "Incident management",
-          "Cloud fundamentals",
-          "Automation"
-        ],
-        "workMode": "On-site",
-        "jobId": "JR112672",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Micron's exact official application route for requisition 44712324 / JR112672 was active on 13 Dec 2026 and its official description explicitly accepts fresh graduates with 0 years."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "aiprise-41af4efa",
@@ -304,107 +213,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "AiPrise's exact Ashby posting was live and readable on 13 Dec 2026, full-time in Bengaluru, and explicitly accepts 0-2 years."
-      }
-    },
-    {
-      "id": "playtolabs-744000144876919",
-      "company": "Playto Labs",
-      "role": "Business Development Associate (Fresher)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000144876919-business-development-associate-fresher",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Freshers only; 2024-2026 graduates",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Playto Labs' exact SmartRecruiters posting was live on 13 Dec 2026, full-time, and explicitly restricted to freshers graduating in 2024-2026.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Playto Labs",
-        "role": "Business Development Associate (Fresher)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000144876919-business-development-associate-fresher",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Freshers only; 2024-2026 graduates",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Playto Labs SmartRecruiters",
-        "desc": "Fresher business-development role engaging prospective customers and supporting the sales pipeline.",
-        "elig": "2024, 2025 or 2026 graduates; freshers only, with strong communication and customer orientation.",
-        "resp": [
-          "Engage prospective customers and explain offerings.",
-          "Qualify leads and support the sales pipeline.",
-          "Maintain accurate follow-ups and customer records."
-        ],
-        "skills": [
-          "Communication",
-          "Business development",
-          "Lead qualification",
-          "Customer engagement",
-          "Sales coordination"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000144876919",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Playto Labs' exact SmartRecruiters posting was live on 13 Dec 2026, full-time, and explicitly restricted to freshers graduating in 2024-2026."
-      }
-    },
-    {
-      "id": "wns-744000066300594",
-      "company": "WNS Global Services",
-      "role": "Associate - Operations",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000066300594-associate-operations",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Freshers; no prior experience required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "WNS's exact SmartRecruiters posting was live on 13 Dec 2026, full-time in Hyderabad, and explicitly accepts graduates with no prior experience.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "WNS Global Services",
-        "role": "Associate - Operations",
-        "loc": "Hyderabad, Telangana, India",
-        "apply": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000066300594-associate-operations",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Freshers; no prior experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "WNS SmartRecruiters",
-        "desc": "Entry-level operations role executing client processes accurately and meeting service-quality requirements.",
-        "elig": "Graduate in any stream; freshers are eligible and no prior experience is required.",
-        "resp": [
-          "Execute assigned operational transactions accurately.",
-          "Follow process controls and service-level requirements.",
-          "Communicate exceptions and support continuous improvement."
-        ],
-        "skills": [
-          "Operations",
-          "Communication",
-          "Process compliance",
-          "Accuracy",
-          "Customer service"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000066300594",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "WNS's exact SmartRecruiters posting was live on 13 Dec 2026, full-time in Hyderabad, and explicitly accepts graduates with no prior experience."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "gushwork-847b5cb1",
@@ -454,57 +266,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Gushwork's exact Lever posting was live with Apply on 13 Dec 2026 and states a six-month internship for graduates able to join in December."
-      }
-    },
-    {
-      "id": "certa-9f7caf0b",
-      "company": "Certa",
-      "role": "Frontend Engineer - Internship",
-      "loc": "India",
-      "apply": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Paid six-month internship",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Certa's exact Ashby internship route was live and readable on 13 Dec 2026, located in India and describing a paid six-month frontend engineering internship.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Certa",
-        "role": "Frontend Engineer - Internship",
-        "loc": "India",
-        "apply": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Paid six-month internship",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Certa Ashby",
-        "desc": "Six-month frontend engineering internship building production React interfaces for an enterprise risk-management platform.",
-        "elig": "Candidates able to complete a six-month India-based internship with frontend engineering foundations.",
-        "resp": [
-          "Build pixel-accurate interactive React components.",
-          "Translate product designs into production-ready code.",
-          "Ship tested features with mentorship from senior engineers."
-        ],
-        "skills": [
-          "React",
-          "JavaScript",
-          "Frontend engineering",
-          "UI implementation",
-          "Testing"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "9f7caf0b-46ff-49ab-ae78-62deadec106e",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Certa's exact Ashby internship route was live and readable on 13 Dec 2026, located in India and describing a paid six-month frontend engineering internship."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     }
   ],
   "backup": [
@@ -556,57 +321,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "ACI Worldwide's exact official Oracle Recruiting requisition 20224 was live on 13 Dec 2026, full-time, and explicitly encourages fresh graduates with 0-2 years."
-      }
-    },
-    {
-      "id": "submer-4948930101",
-      "company": "Submer",
-      "role": "Junior Electrical Engineer (Data Centre)",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://job-boards.greenhouse.io/submer/jobs/4948930101",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0-2 years; fresh graduates encouraged",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Submer's exact Greenhouse posting was live on 13 Dec 2026 and explicitly states 0-2 years with fresh graduates encouraged.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Submer",
-        "role": "Junior Electrical Engineer (Data Centre)",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://job-boards.greenhouse.io/submer/jobs/4948930101",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0-2 years; fresh graduates encouraged",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Submer Greenhouse",
-        "desc": "Junior electrical engineering role supporting liquid-cooled data-centre design, documentation, testing and commissioning.",
-        "elig": "B.E./B.Tech in Electrical Engineering or related stream; 0-2 years and fresh graduates with internships encouraged; ETAP knowledge mandatory.",
-        "resp": [
-          "Prepare electrical layouts, calculations and engineering documents.",
-          "Support commissioning, testing and troubleshooting.",
-          "Coordinate with mechanical, controls and project teams."
-        ],
-        "skills": [
-          "Electrical engineering",
-          "ETAP",
-          "AutoCAD",
-          "Power distribution",
-          "Commissioning"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "4948930101",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Submer's exact Greenhouse posting was live on 13 Dec 2026 and explicitly states 0-2 years with fresh graduates encouraged."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "sutherland-744000156397698",
@@ -656,7 +374,10 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Sutherland's exact SmartRecruiters posting was live on 13 Dec 2026, full-time in Kochi, and explicitly says freshers with suitable communication skills may apply."
-      }
+      },
+      "precheckStatus": "source-closed",
+      "precheckReason": "SmartRecruiters public posting inventory marks the exact job inactive",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     },
     {
       "id": "ieltsmaterial-744000000086545",
@@ -706,188 +427,46 @@
         "currentCheckAt": "2026-12-13T03:34:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "IELTSMaterial's exact SmartRecruiters posting was live on 13 Dec 2026, full-time in Bengaluru, and explicitly accepts freshers with 0-6 months."
-      }
-    },
-    {
-      "id": "hevodata-993a3ed3",
-      "company": "Hevo Data",
-      "role": "Associate Software Development Engineer Intern",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Freshers; internship / associate SDE",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Hevo Data's exact Lever route was live on 13 Dec 2026, based in Bengaluru, and explicitly identifies freshers for its Associate SDE internship.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Hevo Data",
-        "role": "Associate Software Development Engineer Intern",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Freshers; internship / associate SDE",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Hevo Data Lever",
-        "desc": "Backend engineering internship implementing SaaS connectors, REST components and data-pipeline improvements.",
-        "elig": "B.Tech in Computer Science or equivalent; freshers with software-development exposure, ideally through internships or projects.",
-        "resp": [
-          "Implement SaaS connectors and REST API components.",
-          "Debug and optimize data-pipeline code under mentorship.",
-          "Build internal tools and document assigned engineering work."
-        ],
-        "skills": [
-          "Java or TypeScript or Python",
-          "REST APIs",
-          "Data structures",
-          "Object-oriented programming",
-          "Data pipelines"
-        ],
-        "workMode": "On-site",
-        "jobId": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Hevo Data's exact Lever route was live on 13 Dec 2026, based in Bengaluru, and explicitly identifies freshers for its Associate SDE internship."
-      }
-    },
-    {
-      "id": "drivetrain-edb8a8f7",
-      "company": "Drivetrain",
-      "role": "Quality Assurance Engineering Intern",
-      "loc": "India (Remote)",
-      "apply": "https://jobs.lever.co/drivetrain/edb8a8f7-16ac-4177-bf2e-99c36ab47d5f",
-      "cat": "internship",
-      "slotType": "training",
-      "expYears": "Internship; 2023-2025 graduates",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Drivetrain's exact Lever posting was live on 13 Dec 2026, remote in India, and specifies a QA engineering internship for 2023-2025 computer-science graduates.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Drivetrain",
-        "role": "Quality Assurance Engineering Intern",
-        "loc": "India (Remote)",
-        "apply": "https://jobs.lever.co/drivetrain/edb8a8f7-16ac-4177-bf2e-99c36ab47d5f",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Internship; 2023-2025 graduates",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Drivetrain Lever",
-        "desc": "Quality-assurance engineering internship executing tests, maintaining automation and investigating production issues.",
-        "elig": "Bachelor's degree in computer science or computer engineering with a 2023-2025 passing year.",
-        "resp": [
-          "Execute manual and automated tests and examine results.",
-          "Maintain test automation and report defects.",
-          "Reproduce production issues and track QA metrics."
-        ],
-        "skills": [
-          "Software testing",
-          "Test automation",
-          "Browser debugging",
-          "Quality assurance",
-          "Problem solving"
-        ],
-        "workMode": "Remote",
-        "jobId": "edb8a8f7-16ac-4177-bf2e-99c36ab47d5f",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-13T03:34:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Drivetrain's exact Lever posting was live on 13 Dec 2026, remote in India, and specifies a QA engineering internship for 2023-2025 computer-science graduates."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-13T03:41:32.484539+00:00"
     }
   ],
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 5,
       "counts": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 0
+        "fresherIT": 3,
+        "nonIT": 0,
+        "training": 1,
+        "unclassified": 1
       },
       "shortfalls": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0
+        "fresherIT": 3,
+        "nonIT": 2,
+        "training": 1
       }
     },
     "backup": {
-      "size": 6,
+      "size": 3,
       "counts": {
-        "fresherIT": 2,
+        "fresherIT": 1,
         "nonIT": 2,
-        "training": 2,
+        "training": 0,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 4,
+        "fresherIT": 5,
         "nonIT": 0,
-        "training": 0
+        "training": 2
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
-    "remaining": 4,
-    "watchlistCoverage": {
-      "total": 87,
-      "visited": 32,
-      "notVisited": 55,
-      "blocked": 0,
-      "visitedEmployers": [
-        "Deloitte",
-        "KPMG",
-        "EY",
-        "PwC",
-        "Accenture",
-        "Cognizant",
-        "Capgemini",
-        "Amazon",
-        "Microsoft",
-        "Google",
-        "Apple",
-        "Oracle",
-        "SAP",
-        "Cisco",
-        "Intel",
-        "Adobe",
-        "NVIDIA",
-        "Qualcomm",
-        "Micron Technology",
-        "ServiceNow",
-        "Salesforce",
-        "IBM",
-        "Wipro",
-        "HCLTech",
-        "Walmart Global Tech",
-        "Atlassian",
-        "Mastercard",
-        "American Express",
-        "Meesho",
-        "Freshworks",
-        "PhonePe",
-        "Dell Technologies"
-      ],
-      "fallbackEmployersEvaluated": 18
-    },
-    "uniqueExactLiveJobIdsFound": 16,
-    "verifiedForStaging": 16,
-    "heldSourceUnconfirmedOrExperienced": 12,
-    "expiredExcluded": 0,
+    "remaining": 8,
     "duplicateExclusions": [
       {
         "company": "Paytm",
@@ -913,66 +492,58 @@
         "company": "Capgemini",
         "jobId": "530902",
         "reason": "already_published_exact_requisition"
-      }
-    ],
-    "excludedCount": 5,
-    "heldCandidates": [
-      {
-        "company": "Deloitte",
-        "jobId": "119344",
-        "reason": "exact official internship route found but zero-experience/student eligibility not stated; held rather than asserted live-eligible"
       },
       {
-        "company": "Apple",
-        "jobId": "200696475-1052",
-        "reason": "minimum 1-2 years required"
+        "id": "amazon-10623018",
+        "company": "Amazon",
+        "reason": "already_published",
+        "officialUrl": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
       },
       {
-        "company": "Thomson Reuters",
-        "jobId": "JREQ204719",
-        "reason": "requires 4-6 years"
+        "id": "micron-44712324",
+        "company": "Micron Technology",
+        "reason": "already_published",
+        "officialUrl": "https://careers.micron.com/careers/apply?pid=44712324"
       },
       {
-        "company": "NVIDIA",
-        "reason": "requires 1+ years"
+        "id": "playtolabs-744000144876919",
+        "company": "Playto Labs",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/PlaytoLabs/744000144876919-business-development-associate-fresher"
       },
       {
-        "company": "Sigmoid",
-        "reason": "requires 2-4 years"
+        "id": "wns-744000066300594",
+        "company": "WNS Global Services",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000066300594-associate-operations"
       },
       {
-        "company": "Google",
-        "reason": "machine-learning role classified mid-level and requires experience"
+        "id": "certa-9f7caf0b",
+        "company": "Certa",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/"
       },
       {
-        "company": "Cisco",
-        "jobId": "2026331",
-        "reason": "BS path requires 1-3 years"
+        "id": "submer-4948930101",
+        "company": "Submer",
+        "reason": "already_published",
+        "officialUrl": "https://job-boards.greenhouse.io/submer/jobs/4948930101"
       },
       {
-        "company": "Capgemini",
-        "reason": "entry-level result classified experienced or requires more than one year"
+        "id": "hevodata-993a3ed3",
+        "company": "Hevo Data",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
       },
       {
-        "company": "Ramboll",
-        "reason": "contract role and zero-experience eligibility unconfirmed"
-      },
-      {
-        "company": "Jobgether",
-        "reason": "employer identity ambiguous because posting is on behalf of an undisclosed partner"
-      },
-      {
-        "company": "Wing Assistant",
-        "jobId": "749ebeca-a4aa-4351-9634-edddfd485f1a",
-        "reason": "internship route is location-tagged China and does not clearly support India applicants"
-      },
-      {
+        "id": "drivetrain-edb8a8f7",
         "company": "Drivetrain",
-        "reason": "full-time engineering roles require experience or do not explicitly establish zero-experience eligibility"
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/drivetrain/edb8a8f7-16ac-4177-bf2e-99c36ab47d5f"
       }
     ],
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
+    "excludedCount": 13,
     "needsFreshDiscovery": true,
-    "note": "Priority meets 6/2/2. Backup is honestly short four technical full-time roles; no internship, duplicate, experienced or ambiguous posting was used to pad the shortage."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
