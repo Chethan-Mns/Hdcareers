@@ -3043,8 +3043,11 @@
     {
       "page": "jobs/ieltsmaterial-com-business-development-executive-associate-freshers.html",
       "batchId": "admin-49062834398",
-      "status": "pending",
-      "queuedAt": "2026-12-13T03:41:59.321919+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-13T03:41:59.321919+00:00",
+      "dueAt": "2026-12-13T03:41:59.321919+00:00",
+      "claimId": "49062834398",
+      "claimedAt": "2026-12-13T03:42:34.151548+00:00"
     }
   ]
 }
