@@ -1,7 +1,7 @@
 {
   "batchId": "2026-12-14-daily-fresher-auto-20261214090600",
-  "generatedAt": "2026-12-14T03:36:00Z",
-  "updatedAt": "2026-12-14T03:36:00Z",
+  "generatedAt": "2026-12-14T03:32:10Z",
+  "updatedAt": "2026-12-14T03:32:10Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
   "policyVersion": "verified-auto-publish-2026-11-28",
@@ -312,6 +312,11 @@
     ],
     "excludedCount": 19,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs.",
+    "timestampCorrection": {
+      "from": "2026-12-14T03:36:00Z",
+      "to": "2026-12-14T03:32:10Z",
+      "reason": "Original timestamp was four minutes ahead of the GitHub Actions clock and triggered the selector's future-time stale guard; candidates and evidence were not altered."
+    }
   }
 }
