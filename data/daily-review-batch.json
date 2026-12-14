@@ -58,7 +58,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-14T03:32:24.619123+00:00"
+      "precheckCheckedAt": "2026-12-14T03:34:03.566407+00:00"
     },
     {
       "id": "endeavor-114542826",
@@ -112,7 +112,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-14T03:32:24.619123+00:00"
+      "precheckCheckedAt": "2026-12-14T03:34:03.566407+00:00"
     },
     {
       "id": "sarvam-0a5bf81d",
@@ -165,7 +165,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-14T03:32:24.619123+00:00"
+      "precheckCheckedAt": "2026-12-14T03:34:03.566407+00:00"
     }
   ],
   "backup": [],
@@ -312,11 +312,6 @@
     ],
     "excludedCount": 19,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs.",
-    "timestampCorrection": {
-      "from": "2026-12-14T03:36:00Z",
-      "to": "2026-12-14T03:32:10Z",
-      "reason": "Original timestamp was four minutes ahead of the GitHub Actions clock and triggered the selector's future-time stale guard; candidates and evidence were not altered."
-    }
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
