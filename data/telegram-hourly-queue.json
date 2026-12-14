@@ -3054,14 +3054,18 @@
     {
       "page": "jobs/deloitte-analyst-applied-ai-and-data-analytics.html",
       "batchId": "admin-49206245792",
-      "status": "pending",
-      "queuedAt": "2026-12-14T03:34:35.188355+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-14T03:34:35.188355+00:00",
+      "dueAt": "2026-12-14T03:34:35.188355+00:00",
+      "claimId": "49206245792",
+      "claimedAt": "2026-12-14T03:35:09.489856+00:00"
     },
     {
       "page": "jobs/endeavor-it-solution-software-developer-be-bca-fresher.html",
       "batchId": "admin-49206245792",
       "status": "pending",
-      "queuedAt": "2026-12-14T03:34:35.188355+00:00"
+      "queuedAt": "2026-12-14T03:34:35.188355+00:00",
+      "dueAt": "2026-12-14T04:34:35.188355+00:00"
     }
   ]
 }
