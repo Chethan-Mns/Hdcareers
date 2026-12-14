@@ -1,8 +1,8 @@
 {
-  "verifiedThrough": "13 December 2026",
-  "active": 320,
+  "verifiedThrough": "14 December 2026",
+  "active": 322,
   "employers": 200,
-  "freshers": 303,
+  "freshers": 305,
   "experienced": 15,
   "locations": [
     {
@@ -11,18 +11,18 @@
     },
     {
       "label": "Mumbai",
-      "count": 26
+      "count": 27
     },
     {
       "label": "Hyderabad",
       "count": 22
     },
     {
-      "label": "Gurugram",
-      "count": 14
+      "label": "Indore",
+      "count": 15
     },
     {
-      "label": "Indore",
+      "label": "Gurugram",
       "count": 14
     },
     {
@@ -49,7 +49,7 @@
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 26
+      "count": 27
     },
     {
       "city": "Hyderabad",
@@ -58,15 +58,15 @@
       "count": 22
     },
     {
-      "city": "Gurugram",
-      "lat": 28.4595,
-      "lng": 77.0266,
-      "count": 14
-    },
-    {
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
+      "count": 15
+    },
+    {
+      "city": "Gurugram",
+      "lat": 28.4595,
+      "lng": 77.0266,
       "count": 14
     },
     {
@@ -143,14 +143,14 @@
       "logo": "assets/company-approved/amazon-owner-20261019.png"
     },
     {
+      "name": "Deloitte",
+      "count": 12,
+      "logo": "assets/company-icons/deloitte-b9f6b19.png"
+    },
+    {
       "name": "EY",
       "count": 12,
       "logo": "assets/company-approved/ey.webp"
-    },
-    {
-      "name": "Deloitte",
-      "count": 11,
-      "logo": "assets/company-icons/deloitte-b9f6b19.png"
     },
     {
       "name": "Accenture",
@@ -159,7 +159,7 @@
     },
     {
       "name": "Endeavor IT Solution",
-      "count": 8,
+      "count": 9,
       "logo": "assets/company-owner/endeavor-it-solution.png"
     },
     {
@@ -201,11 +201,11 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 59
+      "count": 60
     },
     {
       "label": "SQL",
-      "count": 50
+      "count": 52
     },
     {
       "label": "Communication",
@@ -213,11 +213,11 @@
     },
     {
       "label": "Java",
-      "count": 38
+      "count": 39
     },
     {
       "label": "JavaScript",
-      "count": 31
+      "count": 32
     },
     {
       "label": "REST APIs",
@@ -248,18 +248,18 @@
       "count": 15
     },
     {
-      "label": "HTML",
+      "label": "CSS",
       "count": 13
     },
     {
-      "label": "Data structures",
+      "label": "HTML",
       "count": 13
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 157
+      "count": 159
     },
     {
       "label": "nonit",
@@ -518,6 +518,10 @@
     {
       "date": "2026-12-13",
       "count": 1
+    },
+    {
+      "date": "2026-12-14",
+      "count": 2
     }
   ]
 }
