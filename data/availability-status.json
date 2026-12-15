@@ -1,11 +1,21 @@
 {
-  "checkedAt": "2026-12-14T18:05:20.128171+00:00",
-  "checked": 322,
-  "active": 176,
-  "expired": 0,
-  "review": 146,
-  "changedExpired": 0,
+  "checkedAt": "2026-12-15T22:14:57.654017+00:00",
+  "checked": 323,
+  "active": 178,
+  "expired": 1,
+  "review": 144,
+  "changedExpired": 1,
   "items": [
+    {
+      "id": 488,
+      "company": "Genpact",
+      "role": "Apprenticeship Program, India",
+      "page": "jobs/genpact-apprenticeship-program-india.html",
+      "url": "https://www.genpact.com/careers/apprenticeship-program-india",
+      "state": "active",
+      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "checkedAt": "2026-12-15T22:07:43.176976+00:00"
+    },
     {
       "id": 486,
       "company": "Deloitte",
@@ -14,7 +24,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Mumbai-Analyst-Data-Analytics-Mumbai-Engineering-Data-Modernization-%26-Migration/62234644/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:19.592115+00:00"
+      "checkedAt": "2026-12-15T22:07:43.818859+00:00"
     },
     {
       "id": 487,
@@ -24,7 +34,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/114542826-software-developer-be-bca-fresher-at-indore",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:21.849526+00:00"
+      "checkedAt": "2026-12-15T22:07:45.875192+00:00"
     },
     {
       "id": 485,
@@ -34,7 +44,7 @@
       "url": "https://jobs.smartrecruiters.com/IELTSMaterialcom/744000000086545-business-development-executive-associate-freshers",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:22.292164+00:00"
+      "checkedAt": "2026-12-15T22:07:46.258395+00:00"
     },
     {
       "id": 483,
@@ -44,7 +54,7 @@
       "url": "https://jobs.lever.co/Sprinto/856517f8-cc53-4d48-a5aa-137734e61489",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:22.605597+00:00"
+      "checkedAt": "2026-12-15T22:07:46.602102+00:00"
     },
     {
       "id": 484,
@@ -54,7 +64,7 @@
       "url": "https://jobs.smartrecruiters.com/SolviosTechnology1/744000158882509--customer-service-representative",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:22.823138+00:00"
+      "checkedAt": "2026-12-15T22:07:46.857239+00:00"
     },
     {
       "id": 480,
@@ -64,7 +74,7 @@
       "url": "https://jobs.ashbyhq.com/CUBE/db5a8350-e74f-47e9-90c9-8e161d071348/",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.126710+00:00"
+      "checkedAt": "2026-12-15T22:07:47.179152+00:00"
     },
     {
       "id": 481,
@@ -74,7 +84,7 @@
       "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.263989+00:00"
+      "checkedAt": "2026-12-15T22:07:47.304474+00:00"
     },
     {
       "id": 482,
@@ -84,7 +94,7 @@
       "url": "https://jobs.ashbyhq.com/humanarchive/4c694746-a082-4ee9-9dcd-06a1b82f44ee",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.322162+00:00"
+      "checkedAt": "2026-12-15T22:07:47.396517+00:00"
     },
     {
       "id": 478,
@@ -94,7 +104,7 @@
       "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.376511+00:00"
+      "checkedAt": "2026-12-15T22:07:47.468663+00:00"
     },
     {
       "id": 479,
@@ -104,7 +114,7 @@
       "url": "https://jobs.ashbyhq.com/Certa/9f7caf0b-46ff-49ab-ae78-62deadec106e",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.516661+00:00"
+      "checkedAt": "2026-12-15T22:07:47.682387+00:00"
     },
     {
       "id": 472,
@@ -112,9 +122,9 @@
       "role": "Software Development Engineer 1-2",
       "page": "jobs/wex-software-development-engineer-1-2.html",
       "url": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/India---Bangalore/Software-Development-Engineer-1-2_R22939",
-      "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:58:23.580523+00:00"
+      "state": "active",
+      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "checkedAt": "2026-12-15T22:07:47.752078+00:00"
     },
     {
       "id": 473,
@@ -124,7 +134,7 @@
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4716231006",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:23.727736+00:00"
+      "checkedAt": "2026-12-15T22:07:48.594845+00:00"
     },
     {
       "id": 474,
@@ -134,7 +144,7 @@
       "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8228267003",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:58:24.091269+00:00"
+      "checkedAt": "2026-12-15T22:07:48.759436+00:00"
     },
     {
       "id": 475,
@@ -144,7 +154,7 @@
       "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:24.746443+00:00"
+      "checkedAt": "2026-12-15T22:07:49.390651+00:00"
     },
     {
       "id": 476,
@@ -154,7 +164,7 @@
       "url": "https://jobs.lever.co/wmg/a15e6825-e3fa-456a-a56b-30edb2bda144",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:24.886483+00:00"
+      "checkedAt": "2026-12-15T22:07:49.479330+00:00"
     },
     {
       "id": 477,
@@ -164,7 +174,7 @@
       "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8974090002",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:58:25.077195+00:00"
+      "checkedAt": "2026-12-15T22:07:49.665473+00:00"
     },
     {
       "id": 467,
@@ -172,9 +182,9 @@
       "role": "Engr I-Ntwk Operations",
       "page": "jobs/verizon-engr-i-ntwk-operations.html",
       "url": "https://mycareer.verizon.com/jobs/r-1104265/engr-i-ntwk-operations/",
-      "state": "active",
-      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:25.717580+00:00"
+      "state": "review",
+      "reason": "HTTP 404; availability unconfirmed",
+      "checkedAt": "2026-12-15T22:07:50.352131+00:00"
     },
     {
       "id": 468,
@@ -184,7 +194,7 @@
       "url": "https://jobs.smartrecruiters.com/ToXSLTechnologiesPvtLtd1/98799296-php-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:26.214149+00:00"
+      "checkedAt": "2026-12-15T22:07:51.184186+00:00"
     },
     {
       "id": 469,
@@ -194,7 +204,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10621754/transportation-specialist-relay-ops",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:58:26.517470+00:00"
+      "checkedAt": "2026-12-15T22:07:51.557561+00:00"
     },
     {
       "id": 470,
@@ -204,7 +214,7 @@
       "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:29.804094+00:00"
+      "checkedAt": "2026-12-15T22:07:55.439679+00:00"
     },
     {
       "id": 471,
@@ -214,7 +224,7 @@
       "url": "https://jobs.smartrecruiters.com/phonepelimited/1000000000007254-financial-analyst-accounting",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:29.963624+00:00"
+      "checkedAt": "2026-12-15T22:08:07.323811+00:00"
     },
     {
       "id": 461,
@@ -222,9 +232,9 @@
       "role": "Associate Software Engineer",
       "page": "jobs/niit-associate-software-engineer.html",
       "url": "https://jobs.niit.com/NIITMTS/job/Gurgaon,-Haryana-ASSOCIATE-SOFTWARE-ENGINEER/62105844/",
-      "state": "review",
-      "reason": "Conflicting page evidence: closure text (this position has been filled) and an exact role/application control are both present",
-      "checkedAt": "2026-12-14T17:58:30.447784+00:00"
+      "state": "active",
+      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "checkedAt": "2026-12-15T22:08:08.335963+00:00"
     },
     {
       "id": 462,
@@ -234,7 +244,7 @@
       "url": "https://careers.capgemini.com/job/Noida-Associate-Software-Engineer/1462013633/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:32.031322+00:00"
+      "checkedAt": "2026-12-15T22:08:10.475856+00:00"
     },
     {
       "id": 463,
@@ -244,7 +254,7 @@
       "url": "https://wednesday.zohorecruit.in/jobs/Careers/93419000008470368/Software-Engineer-1?source=CareerSite",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:34.103747+00:00"
+      "checkedAt": "2026-12-15T22:08:12.433010+00:00"
     },
     {
       "id": 464,
@@ -254,7 +264,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:58:41.922143+00:00"
+      "checkedAt": "2026-12-15T22:08:23.146654+00:00"
     },
     {
       "id": 465,
@@ -264,7 +274,7 @@
       "url": "https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000003046001/Trainee-Software-Engineer?source=CareerSite",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:45.114530+00:00"
+      "checkedAt": "2026-12-15T22:08:26.863854+00:00"
     },
     {
       "id": 466,
@@ -274,7 +284,7 @@
       "url": "https://job-boards.greenhouse.io/konovo/jobs/5473954008",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:58:46.263812+00:00"
+      "checkedAt": "2026-12-15T22:08:29.195383+00:00"
     },
     {
       "id": 457,
@@ -284,7 +294,7 @@
       "url": "https://jobs.smartrecruiters.com/turnertownsend/744000143750410",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:46.860057+00:00"
+      "checkedAt": "2026-12-15T22:08:29.724599+00:00"
     },
     {
       "id": 458,
@@ -294,7 +304,7 @@
       "url": "https://jobs.smartrecruiters.com/WCube/743999778342501-category-sourcing-executive",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:47.145825+00:00"
+      "checkedAt": "2026-12-15T22:08:30.029407+00:00"
     },
     {
       "id": 459,
@@ -304,7 +314,7 @@
       "url": "https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:47.458268+00:00"
+      "checkedAt": "2026-12-15T22:08:30.321963+00:00"
     },
     {
       "id": 460,
@@ -314,7 +324,7 @@
       "url": "https://jobs.lever.co/dnb/b153fc05-ee29-45fc-80b6-3620b357e16a",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:58:47.628595+00:00"
+      "checkedAt": "2026-12-15T22:08:30.420925+00:00"
     },
     {
       "id": 454,
@@ -324,7 +334,7 @@
       "url": "https://jobs.smartrecruiters.com/CrimsonAndCo/743999702056345-programmer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:48.511861+00:00"
+      "checkedAt": "2026-12-15T22:08:30.964922+00:00"
     },
     {
       "id": 455,
@@ -334,7 +344,7 @@
       "url": "https://jobs.smartrecruiters.com/Onedirect1/743999838268374-associate-client-care",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:48.805776+00:00"
+      "checkedAt": "2026-12-15T22:08:31.279288+00:00"
     },
     {
       "id": 448,
@@ -344,7 +354,7 @@
       "url": "https://job-boards.greenhouse.io/submer/jobs/4948930101",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:49.102463+00:00"
+      "checkedAt": "2026-12-15T22:08:31.634341+00:00"
     },
     {
       "id": 449,
@@ -354,7 +364,7 @@
       "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12/apply",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:49.237598+00:00"
+      "checkedAt": "2026-12-15T22:08:31.775129+00:00"
     },
     {
       "id": 450,
@@ -364,7 +374,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000132395690-applicant-associate-sr-associate",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:49.337980+00:00"
+      "checkedAt": "2026-12-15T22:08:32.635192+00:00"
     },
     {
       "id": 451,
@@ -374,7 +384,7 @@
       "url": "https://jobs.lever.co/weekdayworks/fe3ab683-9a8a-415f-8fbd-b29f493a7ab4",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:49.597188+00:00"
+      "checkedAt": "2026-12-15T22:08:32.911767+00:00"
     },
     {
       "id": 452,
@@ -384,7 +394,7 @@
       "url": "https://jobs.smartrecruiters.com/SajixSoftwareSolutionPrivateLimited/744000058602446-business-intelligence-analyst",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:50.883160+00:00"
+      "checkedAt": "2026-12-15T22:08:33.122243+00:00"
     },
     {
       "id": 453,
@@ -394,7 +404,7 @@
       "url": "https://jobs.smartrecruiters.com/OptimizedInfotech/743999665634193",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:51.176234+00:00"
+      "checkedAt": "2026-12-15T22:08:33.399163+00:00"
     },
     {
       "id": 447,
@@ -404,7 +414,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Tax-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/60807444/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T17:58:51.465065+00:00"
+      "checkedAt": "2026-12-15T22:08:33.747343+00:00"
     },
     {
       "id": 441,
@@ -414,7 +424,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999658680466-software-developer-fresher-walk-in-or-apply-online",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:53.309699+00:00"
+      "checkedAt": "2026-12-15T22:08:35.757214+00:00"
     },
     {
       "id": 442,
@@ -424,7 +434,7 @@
       "url": "https://jobs.smartrecruiters.com/PrepSmarterInc/743999665738758-ruby-on-rails-ror-developer-freshers-welcome-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:53.571968+00:00"
+      "checkedAt": "2026-12-15T22:08:36.046525+00:00"
     },
     {
       "id": 443,
@@ -434,7 +444,7 @@
       "url": "https://jobs.smartrecruiters.com/playtolabs/744000164124850-business-development-representative-fresher-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:53.867988+00:00"
+      "checkedAt": "2026-12-15T22:08:36.457406+00:00"
     },
     {
       "id": 444,
@@ -444,7 +454,7 @@
       "url": "https://jobs.lever.co/gohighlevel/27767814-2186-4ec1-94c0-a37f9df286c5",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:58:54.138214+00:00"
+      "checkedAt": "2026-12-15T22:08:36.785450+00:00"
     },
     {
       "id": 445,
@@ -454,7 +464,7 @@
       "url": "https://jobs.smartrecruiters.com/accorhotel/744000163842109",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:55.533665+00:00"
+      "checkedAt": "2026-12-15T22:08:37.255261+00:00"
     },
     {
       "id": 446,
@@ -464,7 +474,7 @@
       "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000161218939-internal-auditor-intern",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:55.786347+00:00"
+      "checkedAt": "2026-12-15T22:08:37.575922+00:00"
     },
     {
       "id": 435,
@@ -474,7 +484,7 @@
       "url": "https://careers.hcltech.com/job/Developer/189423-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:58:56.084135+00:00"
+      "checkedAt": "2026-12-15T22:08:37.891758+00:00"
     },
     {
       "id": 436,
@@ -484,7 +494,7 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8203121003",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:58:59.318311+00:00"
+      "checkedAt": "2026-12-15T22:08:40.527780+00:00"
     },
     {
       "id": 437,
@@ -494,7 +504,7 @@
       "url": "https://careers.capgemini.com/job/Gurgaon-Corporate-Tax-%28CA-Fresher%29/1448794733/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:58:59.516479+00:00"
+      "checkedAt": "2026-12-15T22:08:40.623357+00:00"
     },
     {
       "id": 438,
@@ -504,7 +514,7 @@
       "url": "https://jobs.smartrecruiters.com/Webdimensions/743999661523697-php-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:03.633350+00:00"
+      "checkedAt": "2026-12-15T22:08:42.206546+00:00"
     },
     {
       "id": 439,
@@ -514,7 +524,7 @@
       "url": "https://jobs.smartrecruiters.com/tssconsultancypvtltd/744000158666720-associate-data-research-analyst-rajkot",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:03.921475+00:00"
+      "checkedAt": "2026-12-15T22:08:42.609967+00:00"
     },
     {
       "id": 440,
@@ -524,7 +534,7 @@
       "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6200261004",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:59:04.225554+00:00"
+      "checkedAt": "2026-12-15T22:08:42.952418+00:00"
     },
     {
       "id": 434,
@@ -534,7 +544,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Mumbai-Management-Trainee-Fresher-Mumbai-Assurance-National-Leadership/61967444/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T17:59:04.718692+00:00"
+      "checkedAt": "2026-12-15T22:08:43.569794+00:00"
     },
     {
       "id": 425,
@@ -544,7 +554,7 @@
       "url": "https://jobs.ashbyhq.com/aiprise/4994f7fc-b974-420f-9823-32d6c493f5c2",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:06.509795+00:00"
+      "checkedAt": "2026-12-15T22:08:45.507243+00:00"
     },
     {
       "id": 426,
@@ -554,7 +564,7 @@
       "url": "https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:06.560498+00:00"
+      "checkedAt": "2026-12-15T22:08:45.655129+00:00"
     },
     {
       "id": 427,
@@ -564,7 +574,7 @@
       "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419-full-stack-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:06.685459+00:00"
+      "checkedAt": "2026-12-15T22:08:45.738838+00:00"
     },
     {
       "id": 428,
@@ -574,7 +584,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000157959989-pre-sales-business-development-officer-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:06.971605+00:00"
+      "checkedAt": "2026-12-15T22:08:46.072559+00:00"
     },
     {
       "id": 429,
@@ -584,7 +594,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/126485952255140550-software-engineer-phd-early-career-networking-2026-start",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:07.276772+00:00"
+      "checkedAt": "2026-12-15T22:08:46.466286+00:00"
     },
     {
       "id": 430,
@@ -594,7 +604,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999651526185-software-engineer-java-fresher-0-0-yrs-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:08.186848+00:00"
+      "checkedAt": "2026-12-15T22:08:47.251234+00:00"
     },
     {
       "id": 431,
@@ -604,7 +614,7 @@
       "url": "https://jobs.smartrecruiters.com/CapitalAimFinancialAdvisoryPvtLtd/111076850-business-analyst-vacancy-for-fresher-at-indore-location-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:08.452493+00:00"
+      "checkedAt": "2026-12-15T22:08:47.547694+00:00"
     },
     {
       "id": 432,
@@ -614,7 +624,7 @@
       "url": "https://jobs.smartrecruiters.com/QADInc/744000161996879",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:08.716083+00:00"
+      "checkedAt": "2026-12-15T22:08:47.906834+00:00"
     },
     {
       "id": 433,
@@ -624,7 +634,7 @@
       "url": "https://jobs.smartrecruiters.com/AveryDennison/744000158204269",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:08.995585+00:00"
+      "checkedAt": "2026-12-15T22:08:48.209779+00:00"
     },
     {
       "id": 422,
@@ -634,7 +644,7 @@
       "url": "https://jobs.smartrecruiters.com/playtolabs/744000162251452-business-development-associate-freshers-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:09.258967+00:00"
+      "checkedAt": "2026-12-15T22:08:48.502132+00:00"
     },
     {
       "id": 424,
@@ -644,7 +654,7 @@
       "url": "https://jobs.lever.co/paytmpayments/72d00195-7eeb-41df-8d67-e438c898fd92",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:09.547651+00:00"
+      "checkedAt": "2026-12-15T22:08:48.803788+00:00"
     },
     {
       "id": 416,
@@ -654,7 +664,7 @@
       "url": "https://jobs.smartrecruiters.com/ExpertGlobalSolutionsPvtLtd/743999854179216-get-embedded-c-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:09.638402+00:00"
+      "checkedAt": "2026-12-15T22:08:49.118925+00:00"
     },
     {
       "id": 417,
@@ -664,7 +674,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999656865360-android-developer-openings-fresher-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:09.948144+00:00"
+      "checkedAt": "2026-12-15T22:08:49.433909+00:00"
     },
     {
       "id": 418,
@@ -674,7 +684,7 @@
       "url": "https://jobs.smartrecruiters.com/Ramboll3/744000163852185",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:10.235995+00:00"
+      "checkedAt": "2026-12-15T22:08:49.708285+00:00"
     },
     {
       "id": 419,
@@ -684,7 +694,7 @@
       "url": "https://jobs.smartrecruiters.com/KGTiger2/91682637-kgisl-hiring-freshers-and-experinced-for-international-bpo-voice",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:10.521111+00:00"
+      "checkedAt": "2026-12-15T22:08:50.323375+00:00"
     },
     {
       "id": 420,
@@ -694,7 +704,7 @@
       "url": "https://jobs.smartrecruiters.com/ienergizeritservicespvtltd/743999741107823-customer-support-executive",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:10.810519+00:00"
+      "checkedAt": "2026-12-15T22:08:50.652776+00:00"
     },
     {
       "id": 421,
@@ -704,7 +714,7 @@
       "url": "https://jobs.smartrecruiters.com/QADInc/744000161284809-apprentice-engineer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:11.115989+00:00"
+      "checkedAt": "2026-12-15T22:08:50.995465+00:00"
     },
     {
       "id": 412,
@@ -714,7 +724,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01674390_en",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:11.386722+00:00"
+      "checkedAt": "2026-12-15T22:08:51.314194+00:00"
     },
     {
       "id": 413,
@@ -724,7 +734,7 @@
       "url": "https://careers.cognizant.com/india-en/jobs/00071060591/pe-accounts-payable/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:59:12.771704+00:00"
+      "checkedAt": "2026-12-15T22:08:53.156497+00:00"
     },
     {
       "id": 414,
@@ -734,7 +744,7 @@
       "url": "https://careers.gevernova.com/co-op-intern-6/job/R5054938",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:59:13.236649+00:00"
+      "checkedAt": "2026-12-15T22:08:53.644042+00:00"
     },
     {
       "id": 415,
@@ -744,7 +754,7 @@
       "url": "https://cloudepok.com/platform-operations-engineer-i.html",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:14.067103+00:00"
+      "checkedAt": "2026-12-15T22:08:54.397381+00:00"
     },
     {
       "id": 402,
@@ -754,7 +764,7 @@
       "url": "https://jobs.lever.co/brevo/a47f6832-ad50-450a-a220-008a0f76262a/apply",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:59:14.413559+00:00"
+      "checkedAt": "2026-12-15T22:08:54.761036+00:00"
     },
     {
       "id": 403,
@@ -764,7 +774,7 @@
       "url": "https://jobs.smartrecruiters.com/AMGTECHNOLOGY/84257438-entry-level-applications-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:14.922218+00:00"
+      "checkedAt": "2026-12-15T22:08:55.350540+00:00"
     },
     {
       "id": 405,
@@ -774,7 +784,7 @@
       "url": "https://job-boards.greenhouse.io/zinnov/jobs/4412579009",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:15.219112+00:00"
+      "checkedAt": "2026-12-15T22:08:55.658389+00:00"
     },
     {
       "id": 406,
@@ -784,7 +794,7 @@
       "url": "https://jobs.lever.co/jobtwine/c81fe8e0-4ff4-4cd8-a408-3644cd4f288e",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:15.302039+00:00"
+      "checkedAt": "2026-12-15T22:08:55.777802+00:00"
     },
     {
       "id": 407,
@@ -794,7 +804,7 @@
       "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623-platform-engineer-1",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:15.511850+00:00"
+      "checkedAt": "2026-12-15T22:08:56.069693+00:00"
     },
     {
       "id": 408,
@@ -804,7 +814,7 @@
       "url": "https://jobs.smartrecruiters.com/Ignatiuzcom/743999657461569-junior-web-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:16.532309+00:00"
+      "checkedAt": "2026-12-15T22:08:57.064151+00:00"
     },
     {
       "id": 409,
@@ -814,7 +824,7 @@
       "url": "https://jobs.smartrecruiters.com/CapitalAimFinancialAdvisoryPvtLtd/104177101-walk-in-for-business-analyst-position-fresher-at-indore-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:16.839801+00:00"
+      "checkedAt": "2026-12-15T22:08:57.415833+00:00"
     },
     {
       "id": 410,
@@ -824,7 +834,7 @@
       "url": "https://jobs.smartrecruiters.com/KaaproManagementSolutionPvtLtd/99433196-hr-executive-fresher-male-candidates-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:17.101149+00:00"
+      "checkedAt": "2026-12-15T22:08:57.819626+00:00"
     },
     {
       "id": 411,
@@ -834,7 +844,7 @@
       "url": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:17.400758+00:00"
+      "checkedAt": "2026-12-15T22:08:58.139920+00:00"
     },
     {
       "id": 400,
@@ -844,7 +854,7 @@
       "url": "https://jobs.smartrecruiters.com/Connectionphase/109803550-finance-interns",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:17.478773+00:00"
+      "checkedAt": "2026-12-15T22:08:58.250131+00:00"
     },
     {
       "id": 401,
@@ -854,7 +864,7 @@
       "url": "https://cloudkaptan.keka.com/careers/jobdetails/125786",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:17.768146+00:00"
+      "checkedAt": "2026-12-15T22:08:58.560523+00:00"
     },
     {
       "id": 392,
@@ -864,7 +874,7 @@
       "url": "https://amazon.jobs/en/jobs/10547060/associate-quality-services",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:59:19.270185+00:00"
+      "checkedAt": "2026-12-15T22:09:00.162512+00:00"
     },
     {
       "id": 393,
@@ -874,7 +884,7 @@
       "url": "https://www.careers.ford.com/en/job/-/-/48560/101614262848",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:59:21.857862+00:00"
+      "checkedAt": "2026-12-15T22:09:04.354508+00:00"
     },
     {
       "id": 394,
@@ -884,7 +894,7 @@
       "url": "https://careers.zinfi.com/fresher-software-engineer/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:22.937969+00:00"
+      "checkedAt": "2026-12-15T22:09:05.138754+00:00"
     },
     {
       "id": 396,
@@ -894,7 +904,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999653242484-hiring-java-multi-technology-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:23.889221+00:00"
+      "checkedAt": "2026-12-15T22:09:06.215244+00:00"
     },
     {
       "id": 397,
@@ -904,7 +914,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01672656_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:59:24.301000+00:00"
+      "checkedAt": "2026-12-15T22:09:06.517440+00:00"
     },
     {
       "id": 399,
@@ -914,7 +924,7 @@
       "url": "https://jobs.lever.co/veeva/a89d4ff8-b50b-4e56-9b74-0823d2751c66",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:26.007038+00:00"
+      "checkedAt": "2026-12-15T22:09:08.790085+00:00"
     },
     {
       "id": 382,
@@ -924,7 +934,7 @@
       "url": "https://careers.brillio.com/job-details/?job-id=21278",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:26.148271+00:00"
+      "checkedAt": "2026-12-15T22:09:09.015166+00:00"
     },
     {
       "id": 383,
@@ -934,7 +944,7 @@
       "url": "https://chaosology.zohorecruit.com/jobs/Careers/569149000008791001/Junior-Software-developer?source=CareerSite",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:26.924891+00:00"
+      "checkedAt": "2026-12-15T22:09:09.901691+00:00"
     },
     {
       "id": 384,
@@ -944,7 +954,7 @@
       "url": "https://careers.qualcomm.com/careers/job/446722234783",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:28.229531+00:00"
+      "checkedAt": "2026-12-15T22:09:12.451134+00:00"
     },
     {
       "id": 385,
@@ -954,7 +964,7 @@
       "url": "https://vijnoratech.com/careers/software-engineer-graduate",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:28.955525+00:00"
+      "checkedAt": "2026-12-15T22:09:13.074168+00:00"
     },
     {
       "id": 386,
@@ -964,7 +974,7 @@
       "url": "https://careers.synopsys.com/job/noida/cad-design-support-apprenticeship/44408/103503574304",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:59:29.971179+00:00"
+      "checkedAt": "2026-12-15T22:09:13.722919+00:00"
     },
     {
       "id": 387,
@@ -974,7 +984,7 @@
       "url": "https://jobs.lever.co/stable-money1/81f4c801-8444-4793-a46b-dd1394044cd9",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:31.364554+00:00"
+      "checkedAt": "2026-12-15T22:09:14.652374+00:00"
     },
     {
       "id": 388,
@@ -984,7 +994,7 @@
       "url": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:31.640905+00:00"
+      "checkedAt": "2026-12-15T22:09:15.396674+00:00"
     },
     {
       "id": 389,
@@ -994,7 +1004,7 @@
       "url": "https://jansoftglobal.zohorecruit.in/jobs/Careers/201027000004121577/Software-Developer?source=CareerSite",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:36.820184+00:00"
+      "checkedAt": "2026-12-15T22:09:15.621741+00:00"
     },
     {
       "id": 390,
@@ -1004,7 +1014,7 @@
       "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:45.682735+00:00"
+      "checkedAt": "2026-12-15T22:09:24.960354+00:00"
     },
     {
       "id": 391,
@@ -1014,7 +1024,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution10/95365885-walk-in-for-junior-software-engineer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:45.734627+00:00"
+      "checkedAt": "2026-12-15T22:09:25.042669+00:00"
     },
     {
       "id": 379,
@@ -1024,7 +1034,7 @@
       "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016754/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:59:46.029593+00:00"
+      "checkedAt": "2026-12-15T22:09:25.359974+00:00"
     },
     {
       "id": 380,
@@ -1034,7 +1044,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Kolkata-A%26A-Analyst-Ext-Audit-CEC-Kolkata-External-Audit/60548244/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T17:59:47.713324+00:00"
+      "checkedAt": "2026-12-15T22:09:26.536060+00:00"
     },
     {
       "id": 381,
@@ -1044,7 +1054,7 @@
       "url": "https://careers.ey.com/ey/job/Bengaluru-Associate-Analyst-TAX-TMT-TAX-ITTS-Transfer-Pricing-Bangalore-KA-560001/1456886433/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:59:49.592924+00:00"
+      "checkedAt": "2026-12-15T22:09:28.479167+00:00"
     },
     {
       "id": 374,
@@ -1054,7 +1064,7 @@
       "url": "https://jobs.lever.co/thinkahead/3bfeee5c-f9a4-4665-a158-b2b8c9b62d27",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T17:59:53.978660+00:00"
+      "checkedAt": "2026-12-15T22:09:31.284633+00:00"
     },
     {
       "id": 375,
@@ -1064,7 +1074,7 @@
       "url": "https://app.joinsuperset.com/company/cognizant/AT-UG3-2026.html",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:59:54.642643+00:00"
+      "checkedAt": "2026-12-15T22:09:33.841052+00:00"
     },
     {
       "id": 376,
@@ -1074,7 +1084,7 @@
       "url": "https://job-boards.eu.greenhouse.io/icgmedical/jobs/5024601101",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T17:59:54.969546+00:00"
+      "checkedAt": "2026-12-15T22:09:34.230506+00:00"
     },
     {
       "id": 377,
@@ -1084,7 +1094,7 @@
       "url": "https://jobs.lever.co/jobtwine/582a153b-575c-495c-8897-31b9d8a62bdb",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:56.305332+00:00"
+      "checkedAt": "2026-12-15T22:09:36.138806+00:00"
     },
     {
       "id": 378,
@@ -1094,7 +1104,7 @@
       "url": "https://jobs.lever.co/paytmpayments/d63d3620-1543-47dc-b1c0-6197e88d293a",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:56.457641+00:00"
+      "checkedAt": "2026-12-15T22:09:36.307570+00:00"
     },
     {
       "id": 364,
@@ -1104,7 +1114,7 @@
       "url": "https://jobs.ametek.com/job/Bangalore-AI-Engineer-Developer-KA-560048/1441296700/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T17:59:56.585054+00:00"
+      "checkedAt": "2026-12-15T22:09:37.139121+00:00"
     },
     {
       "id": 365,
@@ -1114,7 +1124,7 @@
       "url": "https://jobs.smartrecruiters.com/BlueberryLabsPrivateLimited/93071312-content-operations-assistant",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T17:59:57.760992+00:00"
+      "checkedAt": "2026-12-15T22:09:37.927972+00:00"
     },
     {
       "id": 366,
@@ -1124,7 +1134,7 @@
       "url": "https://group.bnpparibas/en/careers/job-offer/data-science-intern-2?SRC=interndoor",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T17:59:57.994893+00:00"
+      "checkedAt": "2026-12-15T22:09:38.267866+00:00"
     },
     {
       "id": 367,
@@ -1134,7 +1144,7 @@
       "url": "https://careers.ey.com/ey/job/Kancheepuram-District-Associate-Analyst-TAX-TMT-TAX-Indirect-Tax-Core-Chennai-603103/1446377333/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T17:59:59.681208+00:00"
+      "checkedAt": "2026-12-15T22:09:39.604546+00:00"
     },
     {
       "id": 368,
@@ -1144,7 +1154,7 @@
       "url": "https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260140",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:02.767530+00:00"
+      "checkedAt": "2026-12-15T22:09:41.800022+00:00"
     },
     {
       "id": 369,
@@ -1154,7 +1164,7 @@
       "url": "https://jobs.keysight.com/external/jobs/56451?lang=en-us",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:04.510717+00:00"
+      "checkedAt": "2026-12-15T22:09:43.379775+00:00"
     },
     {
       "id": 370,
@@ -1164,7 +1174,7 @@
       "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050404",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:05.421708+00:00"
+      "checkedAt": "2026-12-15T22:09:44.077483+00:00"
     },
     {
       "id": 371,
@@ -1173,8 +1183,8 @@
       "page": "jobs/micron-technology-associate-engineer-it-engineering-system-management.html",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Associate-Engineer--IT-Eng-System-Mgr_JR112672",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:07.247276+00:00"
+      "reason": "Official page loaded but role/application evidence was insufficient",
+      "checkedAt": "2026-12-15T22:09:46.190529+00:00"
     },
     {
       "id": 372,
@@ -1183,8 +1193,8 @@
       "page": "jobs/paypal-software-engineer-intern.html",
       "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:07.511984+00:00"
+      "reason": "Official page loaded but role/application evidence was insufficient",
+      "checkedAt": "2026-12-15T22:09:47.299670+00:00"
     },
     {
       "id": 373,
@@ -1194,7 +1204,7 @@
       "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8927991002",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:00:07.715898+00:00"
+      "checkedAt": "2026-12-15T22:09:48.136525+00:00"
     },
     {
       "id": 357,
@@ -1204,7 +1214,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01671536_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:00:08.370486+00:00"
+      "checkedAt": "2026-12-15T22:09:48.754527+00:00"
     },
     {
       "id": 358,
@@ -1214,7 +1224,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10517894/software-development-engineer-intern-jan-2027-6-month-amazon-university-talent-acquisition",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:00:09.690592+00:00"
+      "checkedAt": "2026-12-15T22:09:50.015231+00:00"
     },
     {
       "id": 359,
@@ -1224,7 +1234,7 @@
       "url": "https://jobs.citi.com/job/mumbai/kyc-operations-analyst/287/102841889728",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:13.394108+00:00"
+      "checkedAt": "2026-12-15T22:09:54.009099+00:00"
     },
     {
       "id": 360,
@@ -1234,7 +1244,7 @@
       "url": "https://careers.ey.com/ey/job/mumbai-associate-analyst-tax-chs-tax-itts-transfer-pricing-mumbai-mh-400028/1445885733",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:13.679938+00:00"
+      "checkedAt": "2026-12-15T22:09:54.468554+00:00"
     },
     {
       "id": 361,
@@ -1244,7 +1254,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (Job not found)",
-      "checkedAt": "2026-12-14T18:00:18.265259+00:00"
+      "checkedAt": "2026-12-15T22:09:56.538434+00:00"
     },
     {
       "id": 362,
@@ -1254,7 +1264,7 @@
       "url": "https://qualcomm.wd12.myworkdayjobs.com/en-US/External/job/XMLNAME-2027-Campus-Hire-Associate-Engineer-SW_3094023",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:19.214214+00:00"
+      "checkedAt": "2026-12-15T22:09:57.376260+00:00"
     },
     {
       "id": 363,
@@ -1264,7 +1274,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:19.844132+00:00"
+      "checkedAt": "2026-12-15T22:09:58.050994+00:00"
     },
     {
       "id": 353,
@@ -1274,7 +1284,7 @@
       "url": "https://jobs.lever.co/cin7/510ff0bd-2b01-4645-bf6f-89be209ad154",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:21.151436+00:00"
+      "checkedAt": "2026-12-15T22:09:59.352250+00:00"
     },
     {
       "id": 354,
@@ -1284,7 +1294,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Delhi-Enabling-Areas-National-Office-Executive-Data-Analysis-%28MS-Excel%29/59619444/",
       "state": "review",
       "reason": "Conflicting page evidence: closure text (this position has been filled) and an exact role/application control are both present",
-      "checkedAt": "2026-12-14T18:00:23.535336+00:00"
+      "checkedAt": "2026-12-15T22:09:59.787094+00:00"
     },
     {
       "id": 355,
@@ -1294,7 +1304,7 @@
       "url": "https://jobs.lever.co/ion/83539ab9-431f-43e3-9179-f891eeb16db9",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:00:25.524583+00:00"
+      "checkedAt": "2026-12-15T22:10:01.777700+00:00"
     },
     {
       "id": 356,
@@ -1304,7 +1314,7 @@
       "url": "https://careers.synopsys.com/en/job/bengaluru/apprentice-technical-engineer/44408/102584673248",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:25.604885+00:00"
+      "checkedAt": "2026-12-15T22:10:01.970427+00:00"
     },
     {
       "id": 345,
@@ -1314,7 +1324,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Financial-Accounts-Bengaluru-Finance-%26-Accounts/61353044/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:00:26.389855+00:00"
+      "checkedAt": "2026-12-15T22:10:02.671727+00:00"
     },
     {
       "id": 346,
@@ -1324,7 +1334,7 @@
       "url": "https://job-boards.greenhouse.io/episodesixlinkedin/jobs/6237558004",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:00:28.234077+00:00"
+      "checkedAt": "2026-12-15T22:10:05.447796+00:00"
     },
     {
       "id": 347,
@@ -1334,7 +1344,7 @@
       "url": "https://hire.medibuddy.in/careers/operations-associate-5nedlq",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:00:28.986778+00:00"
+      "checkedAt": "2026-12-15T22:10:06.095742+00:00"
     },
     {
       "id": 348,
@@ -1344,7 +1354,7 @@
       "url": "https://neilp.nestack.ai/career/cybersecurity-intern",
       "state": "review",
       "reason": "TimeoutError; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:00:29.408820+00:00"
+      "checkedAt": "2026-12-15T22:10:06.879132+00:00"
     },
     {
       "id": 349,
@@ -1354,7 +1364,7 @@
       "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345517",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:09.636596+00:00"
+      "checkedAt": "2026-12-15T22:10:47.105237+00:00"
     },
     {
       "id": 350,
@@ -1364,7 +1374,7 @@
       "url": "https://ats.rippling.com/rippling/jobs/277b7caf-3092-44a7-9e8c-45769e5a3ea5",
       "state": "review",
       "reason": "ValueError; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:11.257042+00:00"
+      "checkedAt": "2026-12-15T22:10:48.643340+00:00"
     },
     {
       "id": 351,
@@ -1374,7 +1384,7 @@
       "url": "https://softmason.keka.com/careers/jobdetails/145720",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:11.648573+00:00"
+      "checkedAt": "2026-12-15T22:10:49.142798+00:00"
     },
     {
       "id": 352,
@@ -1384,7 +1394,7 @@
       "url": "https://tvsnext.keka.com/careers/jobdetails/143692",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:13.580341+00:00"
+      "checkedAt": "2026-12-15T22:10:51.203462+00:00"
     },
     {
       "id": 335,
@@ -1394,7 +1404,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10506542/programmer-analyst-intern-2027",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:01:15.473710+00:00"
+      "checkedAt": "2026-12-15T22:10:53.122872+00:00"
     },
     {
       "id": 336,
@@ -1403,8 +1413,8 @@
       "page": "jobs/avnet-cybersecurity-analyst-i.html",
       "url": "https://avnet.wd1.myworkdayjobs.com/external/job/Bangalore-India/Cybersecurity-Analyst-I_JR-024615",
       "state": "review",
-      "reason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "checkedAt": "2026-12-14T18:01:18.417272+00:00"
+      "reason": "HTTP 429; availability unconfirmed",
+      "checkedAt": "2026-12-15T22:10:56.822077+00:00"
     },
     {
       "id": 337,
@@ -1413,8 +1423,8 @@
       "page": "jobs/cencora-ai-developer-1.html",
       "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Pune-India/AI-Developer-1_R2617120",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:19.150451+00:00"
+      "reason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "checkedAt": "2026-12-15T22:10:57.737578+00:00"
     },
     {
       "id": 338,
@@ -1424,7 +1434,7 @@
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/AI-Operations-Engineer_2030493-1",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:19.359090+00:00"
+      "checkedAt": "2026-12-15T22:10:58.595923+00:00"
     },
     {
       "id": 339,
@@ -1434,7 +1444,7 @@
       "url": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Morinda/Junior-Professional-AI-Engineer_R_00106593",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:19.526857+00:00"
+      "checkedAt": "2026-12-15T22:10:59.083040+00:00"
     },
     {
       "id": 340,
@@ -1444,7 +1454,7 @@
       "url": "https://gocomet.keka.com/careers/jobdetails/98057",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:20.739300+00:00"
+      "checkedAt": "2026-12-15T22:11:00.381347+00:00"
     },
     {
       "id": 341,
@@ -1454,7 +1464,7 @@
       "url": "https://jobs.ashbyhq.com/opengov/3a47a711-c75c-4d90-a596-09c09f409938",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:22.235025+00:00"
+      "checkedAt": "2026-12-15T22:11:01.991527+00:00"
     },
     {
       "id": 342,
@@ -1464,7 +1474,7 @@
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/IN-Associate-Data-Science---Engineering-Data---Analytics-Advisory-Kolkata_DB_005563-1",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:22.533446+00:00"
+      "checkedAt": "2026-12-15T22:11:02.337232+00:00"
     },
     {
       "id": 343,
@@ -1474,7 +1484,7 @@
       "url": "https://careers.qualcomm.com/careers/job/446720761539",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:23.673104+00:00"
+      "checkedAt": "2026-12-15T22:11:03.545485+00:00"
     },
     {
       "id": 344,
@@ -1484,7 +1494,7 @@
       "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:24.218630+00:00"
+      "checkedAt": "2026-12-15T22:11:04.595931+00:00"
     },
     {
       "id": 324,
@@ -1493,8 +1503,8 @@
       "page": "jobs/cigna-healthcare-automation-engineer-associate-analyst.html",
       "url": "https://cigna.wd5.myworkdayjobs.com/CignaCareers/job/Bengaluru-India/Automation-Engineer-Associate-Analysts---Cigna-Healthcare_26013237",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:25.379506+00:00"
+      "reason": "Official page loaded but role/application evidence was insufficient",
+      "checkedAt": "2026-12-15T22:11:05.859898+00:00"
     },
     {
       "id": 325,
@@ -1504,7 +1514,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Delhi-CEC-Executive-Whistleblower-Hotline-%26-Case-Management-Delhi-CEC-Forensic-%26-Financial-Crime/61208344/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:01:25.495254+00:00"
+      "checkedAt": "2026-12-15T22:11:06.668254+00:00"
     },
     {
       "id": 326,
@@ -1514,7 +1524,7 @@
       "url": "https://eaton.eightfold.ai/careers/job/687239808454",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:27.368185+00:00"
+      "checkedAt": "2026-12-15T22:11:09.305368+00:00"
     },
     {
       "id": 327,
@@ -1524,7 +1534,7 @@
       "url": "https://job-boards.greenhouse.io/futurestandard/jobs/8452204002",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:01:28.038119+00:00"
+      "checkedAt": "2026-12-15T22:11:10.058832+00:00"
     },
     {
       "id": 328,
@@ -1533,8 +1543,8 @@
       "page": "jobs/global-payments-software-engineer-c.html",
       "url": "https://tsys.wd1.myworkdayjobs.com/Tsys/job/PUNE--INDIA/Software-Engineer_R0073884-1",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:28.262262+00:00"
+      "reason": "Official page loaded but role/application evidence was insufficient",
+      "checkedAt": "2026-12-15T22:11:10.183857+00:00"
     },
     {
       "id": 329,
@@ -1544,7 +1554,7 @@
       "url": "https://jobs.infineon.com/careers/job/563808972052390",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:28.608897+00:00"
+      "checkedAt": "2026-12-15T22:11:14.733886+00:00"
     },
     {
       "id": 330,
@@ -1553,8 +1563,8 @@
       "page": "jobs/intel-gpu-logic-design-engineer.html",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/GPU-Logic-Design-Engineer_JR0288631",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:29.495496+00:00"
+      "reason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "checkedAt": "2026-12-15T22:11:15.750901+00:00"
     },
     {
       "id": 331,
@@ -1564,7 +1574,7 @@
       "url": "https://michelinhr.wd3.myworkdayjobs.com/michelin/job/Pune/Data-Scientist_R-2026039927-1",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:29.622527+00:00"
+      "checkedAt": "2026-12-15T22:11:16.781496+00:00"
     },
     {
       "id": 332,
@@ -1574,7 +1584,7 @@
       "url": "https://navi.turbohire.co/job/publicjobs/c_7L_1GpylznBtH3NyOg75W7EhzgU4Q1JHo97gA1jEplUNsOxT3nGpOm6fiLvjjW",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:30.787716+00:00"
+      "checkedAt": "2026-12-15T22:11:17.925101+00:00"
     },
     {
       "id": 333,
@@ -1584,7 +1594,7 @@
       "url": "https://wk.wd3.myworkdayjobs.com/External/job/IND---Chennai-Neville-Towers/Associate-Support-Engineer_R0056653",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:32.163028+00:00"
+      "checkedAt": "2026-12-15T22:11:19.535007+00:00"
     },
     {
       "id": 314,
@@ -1594,7 +1604,7 @@
       "url": "https://jobs.lever.co/acronaviation/a464b1a4-01f4-4a28-b636-41dc508b3254",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:33.249825+00:00"
+      "checkedAt": "2026-12-15T22:11:20.632190+00:00"
     },
     {
       "id": 315,
@@ -1604,7 +1614,7 @@
       "url": "https://www.azeus.com/careers/career-opportunities/india/software-tester/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:34.251627+00:00"
+      "checkedAt": "2026-12-15T22:11:21.434403+00:00"
     },
     {
       "id": 318,
@@ -1614,7 +1624,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Delhi-Analyst-IT-STRATEGY-%26-OPERATING-MODEL-Delhi-Technology-Strategy-%26-Transformation/61212744/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:01:39.345251+00:00"
+      "checkedAt": "2026-12-15T22:11:25.100623+00:00"
     },
     {
       "id": 319,
@@ -1624,7 +1634,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000083386435-it-test-automation-engineer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:01:41.307634+00:00"
+      "checkedAt": "2026-12-15T22:11:27.829875+00:00"
     },
     {
       "id": 308,
@@ -1634,7 +1644,7 @@
       "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160486",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:41.671925+00:00"
+      "checkedAt": "2026-12-15T22:11:28.197796+00:00"
     },
     {
       "id": 309,
@@ -1644,7 +1654,7 @@
       "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-BLR-Divyasree-Technopolis/Associate-Software-Engineer_R0124079",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:43.487465+00:00"
+      "checkedAt": "2026-12-15T22:11:29.847350+00:00"
     },
     {
       "id": 311,
@@ -1654,7 +1664,7 @@
       "url": "https://mydbops.keka.com/careers/jobdetails/142736",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:44.554891+00:00"
+      "checkedAt": "2026-12-15T22:11:30.935170+00:00"
     },
     {
       "id": 297,
@@ -1664,7 +1674,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01670923_en",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:46.350941+00:00"
+      "checkedAt": "2026-12-15T22:11:32.832187+00:00"
     },
     {
       "id": 298,
@@ -1674,7 +1684,7 @@
       "url": "https://careers.businessnext.com/default/position_details/current-openings/graduate-engineer-trainee",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:48.229976+00:00"
+      "checkedAt": "2026-12-15T22:11:34.544636+00:00"
     },
     {
       "id": 300,
@@ -1684,7 +1694,7 @@
       "url": "https://careers.ey.com/ey/job/Pune-Analyst-TAX-AMI-TAX-ITTS-Transfer-Pricing-Pune-MH-411001/1431351433/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:01:49.915540+00:00"
+      "checkedAt": "2026-12-15T22:11:36.470608+00:00"
     },
     {
       "id": 302,
@@ -1694,7 +1704,7 @@
       "url": "https://jobs.smartrecruiters.com/playtolabs/744000154717769-business-development-associate-fresher",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:01:52.757332+00:00"
+      "checkedAt": "2026-12-15T22:11:38.638928+00:00"
     },
     {
       "id": 287,
@@ -1704,7 +1714,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01672816_en",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:53.071226+00:00"
+      "checkedAt": "2026-12-15T22:11:38.954680+00:00"
     },
     {
       "id": 288,
@@ -1714,7 +1724,7 @@
       "url": "https://careers.capgemini.com/job/Navi-Mumbai-Chartered-Accountant-%28CA-Fresher%29/1447602933/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:54.859065+00:00"
+      "checkedAt": "2026-12-15T22:11:40.629553+00:00"
     },
     {
       "id": 289,
@@ -1724,7 +1734,7 @@
       "url": "https://careers.cognizant.com/global-en/jobs/00070764861/pe-policy-servicing/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:01:57.019927+00:00"
+      "checkedAt": "2026-12-15T22:11:42.227678+00:00"
     },
     {
       "id": 290,
@@ -1734,7 +1744,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Delhi-Intern-CEO%27S-OFFICE-Delhi-CEO%27s-Office/60770544/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:01:57.318925+00:00"
+      "checkedAt": "2026-12-15T22:11:43.762535+00:00"
     },
     {
       "id": 293,
@@ -1744,7 +1754,7 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050388?hl=en",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:59.250059+00:00"
+      "checkedAt": "2026-12-15T22:11:46.471810+00:00"
     },
     {
       "id": 295,
@@ -1754,7 +1764,7 @@
       "url": "https://jobs.lever.co/paytm/0ecd9d93-e4f3-4dd0-a22e-852fec9b6e02",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:01:59.943745+00:00"
+      "checkedAt": "2026-12-15T22:11:47.835950+00:00"
     },
     {
       "id": 286,
@@ -1764,7 +1774,7 @@
       "url": "https://www.naukri.com/job-listings-digital-specialist-engineer-trainee-infosys-hyderabad-bengaluru-delhi-ncr-0-to-2-years-151026022319",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:01.997056+00:00"
+      "checkedAt": "2026-12-15T22:11:50.098673+00:00"
     },
     {
       "id": 276,
@@ -1774,7 +1784,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01668426_en",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:03.578715+00:00"
+      "checkedAt": "2026-12-15T22:11:51.087489+00:00"
     },
     {
       "id": 277,
@@ -1784,7 +1794,7 @@
       "url": "https://careers.apna.co/_/j/357CEB0335",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:05.437627+00:00"
+      "checkedAt": "2026-12-15T22:11:52.700481+00:00"
     },
     {
       "id": 278,
@@ -1794,7 +1804,7 @@
       "url": "https://berylsystems.com/careers/graduate-engineer-trainee",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:06.916179+00:00"
+      "checkedAt": "2026-12-15T22:11:54.220916+00:00"
     },
     {
       "id": 280,
@@ -1804,7 +1814,7 @@
       "url": "https://career.circuvent.com/jobs/graduate-engineer-trainee-eee-ece-cse?company=circuvent.com",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:02:08.450912+00:00"
+      "checkedAt": "2026-12-15T22:11:55.870954+00:00"
     },
     {
       "id": 282,
@@ -1814,7 +1824,7 @@
       "url": "https://careers.hcltech.com/job/Analyst-%28Support-%26-Operations%29/167256-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:10.047473+00:00"
+      "checkedAt": "2026-12-15T22:11:57.516441+00:00"
     },
     {
       "id": 283,
@@ -1824,7 +1834,7 @@
       "url": "https://www.heizen.work/careers/associate-software-engineer",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:12.122350+00:00"
+      "checkedAt": "2026-12-15T22:11:59.433425+00:00"
     },
     {
       "id": 284,
@@ -1834,7 +1844,7 @@
       "url": "https://jobs.smartrecruiters.com/Konecranes/744000143236649-graduate-engineer-trainee-order-management",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:13.210205+00:00"
+      "checkedAt": "2026-12-15T22:12:00.216575+00:00"
     },
     {
       "id": 285,
@@ -1844,7 +1854,7 @@
       "url": "https://careers.medpace.com/jobs/11932?iis=Job+Board&iisn=LinkedIn&lang=en-us",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:13.469771+00:00"
+      "checkedAt": "2026-12-15T22:12:00.537524+00:00"
     },
     {
       "id": 267,
@@ -1853,8 +1863,8 @@
       "page": "jobs/accenture-procure-to-pay-operations-new-associate.html",
       "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Procure-to-Pay-Operations-New-Associate_AIOC-S01644014-1",
       "state": "review",
-      "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:02:14.995521+00:00"
+      "reason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "checkedAt": "2026-12-15T22:12:02.803413+00:00"
     },
     {
       "id": 268,
@@ -1864,7 +1874,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/113800610-junior-programmer-java-freshers-indore-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:15.990623+00:00"
+      "checkedAt": "2026-12-15T22:12:05.293332+00:00"
     },
     {
       "id": 269,
@@ -1874,7 +1884,7 @@
       "url": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26-Reporting-New-Delhi-Nati-110037/1416906133/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:16.250759+00:00"
+      "checkedAt": "2026-12-15T22:12:05.568984+00:00"
     },
     {
       "id": 270,
@@ -1884,7 +1894,7 @@
       "url": "https://lennoxsoft.co.in/career/junior-software-engineer-freshers-jodhpur",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:19.940594+00:00"
+      "checkedAt": "2026-12-15T22:12:08.014032+00:00"
     },
     {
       "id": 271,
@@ -1894,7 +1904,7 @@
       "url": "https://www.revrag.ai/careers/software-developer-intern-frontend",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:21.583071+00:00"
+      "checkedAt": "2026-12-15T22:12:09.650043+00:00"
     },
     {
       "id": 272,
@@ -1904,7 +1914,7 @@
       "url": "https://stripe.com/careers/listing/software-engineer-new-grad/8157838",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:22.290672+00:00"
+      "checkedAt": "2026-12-15T22:12:10.023333+00:00"
     },
     {
       "id": 273,
@@ -1914,7 +1924,7 @@
       "url": "https://www.willsmarg.com/MainPage/JobDetails/40",
       "state": "review",
       "reason": "URLError; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:02:22.667280+00:00"
+      "checkedAt": "2026-12-15T22:12:10.531389+00:00"
     },
     {
       "id": 274,
@@ -1924,7 +1934,7 @@
       "url": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000111543195",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:23.169830+00:00"
+      "checkedAt": "2026-12-15T22:12:10.888507+00:00"
     },
     {
       "id": 275,
@@ -1934,7 +1944,7 @@
       "url": "https://job-boards.greenhouse.io/zetaglobal/jobs/6151249004",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:23.527684+00:00"
+      "checkedAt": "2026-12-15T22:12:11.209583+00:00"
     },
     {
       "id": 260,
@@ -1944,7 +1954,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01667831_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:24.257856+00:00"
+      "checkedAt": "2026-12-15T22:12:11.859839+00:00"
     },
     {
       "id": 261,
@@ -1954,7 +1964,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10454438/software-dev-engineer-i-amazon-university-talent-acquisition",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:25.886987+00:00"
+      "checkedAt": "2026-12-15T22:12:13.051934+00:00"
     },
     {
       "id": 263,
@@ -1962,9 +1972,9 @@
       "role": "Graduate Engineer – AV/IT",
       "page": "jobs/egis-group-graduate-engineer-av-it.html",
       "url": "https://jobs.smartrecruiters.com/EgisGroup/744000123769623-graduate-engineer-av-it",
-      "state": "review",
-      "reason": "Probable closure, awaiting a second independent scheduled check: SmartRecruiters public posting inventory marks the exact job inactive",
-      "checkedAt": "2026-12-14T18:02:29.460645+00:00"
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive",
+      "checkedAt": "2026-12-15T22:12:16.526919+00:00"
     },
     {
       "id": 264,
@@ -1974,7 +1984,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-FS-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1445265533/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:29.739511+00:00"
+      "checkedAt": "2026-12-15T22:12:16.827820+00:00"
     },
     {
       "id": 266,
@@ -1984,7 +1994,7 @@
       "url": "https://zycus.talismatic.com/jobs/JQ2742JNY",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:02:32.228619+00:00"
+      "checkedAt": "2026-12-15T22:12:18.928412+00:00"
     },
     {
       "id": 255,
@@ -1994,7 +2004,7 @@
       "url": "https://jobs.smartrecruiters.com/GameCloudTechnologiesPvtLtd/106961508-hiring-graduates-for-the-position-of-game-testing-quality-assurance-engineer-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:34.895457+00:00"
+      "checkedAt": "2026-12-15T22:12:21.851866+00:00"
     },
     {
       "id": 256,
@@ -2004,7 +2014,7 @@
       "url": "https://jobs.smartrecruiters.com/Lokal/744000096104605-hr-operations-intern",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:35.207045+00:00"
+      "checkedAt": "2026-12-15T22:12:22.189486+00:00"
     },
     {
       "id": 257,
@@ -2014,7 +2024,7 @@
       "url": "https://jobs.smartrecruiters.com/ProcDNA/743999738938617-business-analyst",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:35.546336+00:00"
+      "checkedAt": "2026-12-15T22:12:22.521538+00:00"
     },
     {
       "id": 258,
@@ -2024,7 +2034,7 @@
       "url": "https://jobs.smartrecruiters.com/VizExperts/85947251",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:35.919055+00:00"
+      "checkedAt": "2026-12-15T22:12:22.993913+00:00"
     },
     {
       "id": 259,
@@ -2034,7 +2044,7 @@
       "url": "https://jobs.smartrecruiters.com/Wiingy/743999791757305-marketing-intern",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:36.228558+00:00"
+      "checkedAt": "2026-12-15T22:12:23.293959+00:00"
     },
     {
       "id": 246,
@@ -2044,7 +2054,7 @@
       "url": "https://jobs.smartrecruiters.com/Connectionphase/90713530-hr-executive",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:36.516035+00:00"
+      "checkedAt": "2026-12-15T22:12:23.750847+00:00"
     },
     {
       "id": 247,
@@ -2054,7 +2064,7 @@
       "url": "https://jobs.lever.co/drivetrain/d7808cbe-0c2f-47f0-9261-f10f6cfea9aa",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:36.861932+00:00"
+      "checkedAt": "2026-12-15T22:12:24.074040+00:00"
     },
     {
       "id": 248,
@@ -2064,7 +2074,7 @@
       "url": "https://jobs.smartrecruiters.com/EJOBS/71309406-software-engineer-web-application-fresher",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:41.317283+00:00"
+      "checkedAt": "2026-12-15T22:12:24.314265+00:00"
     },
     {
       "id": 249,
@@ -2074,7 +2084,7 @@
       "url": "https://jobs.smartrecruiters.com/LinuxBeanSolutionPvtLtd/92873752-it-business-analyst-be-mba-fresher",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:41.634434+00:00"
+      "checkedAt": "2026-12-15T22:12:24.634779+00:00"
     },
     {
       "id": 250,
@@ -2084,7 +2094,7 @@
       "url": "https://jobs.smartrecruiters.com/MovingPictureCompany/94087102-mpc-academy-roto",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:42.052337+00:00"
+      "checkedAt": "2026-12-15T22:12:24.996247+00:00"
     },
     {
       "id": 251,
@@ -2094,7 +2104,7 @@
       "url": "https://jobs.lever.co/omnidesigntech/8e008a89-5fc8-40b2-9ba7-f5a8a9e6297d",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:42.377903+00:00"
+      "checkedAt": "2026-12-15T22:12:25.325676+00:00"
     },
     {
       "id": 253,
@@ -2104,7 +2114,7 @@
       "url": "https://jobs.smartrecruiters.com/VivifyHealthcarePvtLtd/744000062986529-software-engineer-trainee",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:42.541771+00:00"
+      "checkedAt": "2026-12-15T22:12:25.527558+00:00"
     },
     {
       "id": 241,
@@ -2114,7 +2124,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01666783_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:42.862180+00:00"
+      "checkedAt": "2026-12-15T22:12:25.858832+00:00"
     },
     {
       "id": 243,
@@ -2124,7 +2134,7 @@
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:44.237254+00:00"
+      "checkedAt": "2026-12-15T22:12:27.464490+00:00"
     },
     {
       "id": 244,
@@ -2134,7 +2144,7 @@
       "url": "https://encardio.keka.com/careers/jobdetails/6010",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:44.450395+00:00"
+      "checkedAt": "2026-12-15T22:12:27.618648+00:00"
     },
     {
       "id": 245,
@@ -2144,7 +2154,7 @@
       "url": "https://job-boards.greenhouse.io/formaaiinc3/jobs/4235664005",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:02:46.017759+00:00"
+      "checkedAt": "2026-12-15T22:12:29.245470+00:00"
     },
     {
       "id": 230,
@@ -2154,7 +2164,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01664425_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:46.101289+00:00"
+      "checkedAt": "2026-12-15T22:12:29.351602+00:00"
     },
     {
       "id": 231,
@@ -2164,7 +2174,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10496769/data-engineer-intern-2027",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:02:47.641183+00:00"
+      "checkedAt": "2026-12-15T22:12:30.694743+00:00"
     },
     {
       "id": 232,
@@ -2174,7 +2184,7 @@
       "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26014753",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:50.148605+00:00"
+      "checkedAt": "2026-12-15T22:12:34.201490+00:00"
     },
     {
       "id": 234,
@@ -2184,7 +2194,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-TAX-CHS-TAX-ITTS-Transfer-Pricing-Mumbai-MH-400028/1430003233/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:02:51.321924+00:00"
+      "checkedAt": "2026-12-15T22:12:35.567804+00:00"
     },
     {
       "id": 236,
@@ -2194,7 +2204,7 @@
       "url": "https://jobs.lever.co/hevodata/433ffdef-3125-48ed-a131-52c697c321ee",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:02:53.737576+00:00"
+      "checkedAt": "2026-12-15T22:12:37.787408+00:00"
     },
     {
       "id": 237,
@@ -2204,7 +2214,7 @@
       "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:00.296015+00:00"
+      "checkedAt": "2026-12-15T22:12:38.995394+00:00"
     },
     {
       "id": 238,
@@ -2214,7 +2224,7 @@
       "url": "https://jobs.smartrecruiters.com/PlaytoLabs/744000154392811-business-development-representative-bdr-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:00.552081+00:00"
+      "checkedAt": "2026-12-15T22:12:40.420845+00:00"
     },
     {
       "id": 219,
@@ -2224,7 +2234,7 @@
       "url": "https://jobs.smartrecruiters.com/CaribouMediaPvtLtd/84098168-php-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:00.915883+00:00"
+      "checkedAt": "2026-12-15T22:12:40.830791+00:00"
     },
     {
       "id": 220,
@@ -2234,7 +2244,7 @@
       "url": "https://jobs.lever.co/dnb/d6f935d0-5fdd-4f07-8dab-96b49dcce2a7",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:01.221551+00:00"
+      "checkedAt": "2026-12-15T22:12:41.154461+00:00"
     },
     {
       "id": 221,
@@ -2244,7 +2254,7 @@
       "url": "https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:01.918215+00:00"
+      "checkedAt": "2026-12-15T22:12:41.648094+00:00"
     },
     {
       "id": 222,
@@ -2254,7 +2264,7 @@
       "url": "https://jobs.lever.co/gohighlevel/48265533-1a1c-405b-a805-7dae16ce8c16",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:02.208722+00:00"
+      "checkedAt": "2026-12-15T22:12:42.029573+00:00"
     },
     {
       "id": 223,
@@ -2264,7 +2274,7 @@
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4686783006",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:02.727556+00:00"
+      "checkedAt": "2026-12-15T22:12:42.647171+00:00"
     },
     {
       "id": 227,
@@ -2274,7 +2284,7 @@
       "url": "https://jobs.lever.co/Sprinto/b0f52d4a-c9ac-414d-86c9-2f2f35868aef",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:02.839588+00:00"
+      "checkedAt": "2026-12-15T22:12:42.735507+00:00"
     },
     {
       "id": 228,
@@ -2284,7 +2294,7 @@
       "url": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000105344195-associate-operations",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:03.504195+00:00"
+      "checkedAt": "2026-12-15T22:12:43.728273+00:00"
     },
     {
       "id": 217,
@@ -2294,7 +2304,7 @@
       "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26209&siteid=5179&PageType=JobDetails&jobid=1434746#jobDetails=1434746_5179",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:03:03.774403+00:00"
+      "checkedAt": "2026-12-15T22:12:44.001603+00:00"
     },
     {
       "id": 209,
@@ -2304,7 +2314,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/109077867-internship-opportunities-for-graduates",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:08.439391+00:00"
+      "checkedAt": "2026-12-15T22:12:47.664244+00:00"
     },
     {
       "id": 210,
@@ -2314,7 +2324,7 @@
       "url": "https://jobs.smartrecruiters.com/Kredx/744000123904890-corporate-sales-trainee-freshers-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:08.691551+00:00"
+      "checkedAt": "2026-12-15T22:12:47.925443+00:00"
     },
     {
       "id": 211,
@@ -2324,7 +2334,7 @@
       "url": "https://jobs.smartrecruiters.com/LinuxBeanSolutionPvtLtd/743999653274272-business-development-executive-fresher",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:08.974702+00:00"
+      "checkedAt": "2026-12-15T22:12:48.236360+00:00"
     },
     {
       "id": 214,
@@ -2334,7 +2344,7 @@
       "url": "https://jobs.smartrecruiters.com/PentozTechnology/743999709555215-business-development-executive-internship",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:09.275306+00:00"
+      "checkedAt": "2026-12-15T22:12:48.544601+00:00"
     },
     {
       "id": 199,
@@ -2344,7 +2354,7 @@
       "url": "https://jobs.smartrecruiters.com/BlueberryLabsPrivateLimited/91749878-software-engineer-intern",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:09.598163+00:00"
+      "checkedAt": "2026-12-15T22:12:48.877544+00:00"
     },
     {
       "id": 200,
@@ -2354,7 +2364,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Bengaluru-Consultant-FT-Strategy-%26-Ops-Bengaluru-Finance-Transformation-Finance-Strategy/59276544/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:03:09.946601+00:00"
+      "checkedAt": "2026-12-15T22:12:49.196671+00:00"
     },
     {
       "id": 201,
@@ -2364,7 +2374,7 @@
       "url": "https://jobs.lever.co/drivetrain/edb8a8f7-16ac-4177-bf2e-99c36ab47d5f",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:11.907413+00:00"
+      "checkedAt": "2026-12-15T22:12:52.523861+00:00"
     },
     {
       "id": 204,
@@ -2374,7 +2384,7 @@
       "url": "https://jobs.smartrecruiters.com/NECSWS/744000154970739-finance-intern",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:12.050719+00:00"
+      "checkedAt": "2026-12-15T22:12:52.758961+00:00"
     },
     {
       "id": 205,
@@ -2384,7 +2394,7 @@
       "url": "https://jobs.lever.co/portcast/f18cc64e-c34a-416c-b213-62a39906260e",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:12.329336+00:00"
+      "checkedAt": "2026-12-15T22:12:53.032883+00:00"
     },
     {
       "id": 206,
@@ -2394,7 +2404,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:13.795271+00:00"
+      "checkedAt": "2026-12-15T22:12:55.492832+00:00"
     },
     {
       "id": 207,
@@ -2404,7 +2414,7 @@
       "url": "https://stripe.com/careers/listing/operations-associate-apprenticeship/8131339?gh_jid=8131339",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (no longer accepting applications)",
-      "checkedAt": "2026-12-14T18:03:15.266085+00:00"
+      "checkedAt": "2026-12-15T22:12:56.879351+00:00"
     },
     {
       "id": 208,
@@ -2414,7 +2424,7 @@
       "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6194313004",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:03:15.791598+00:00"
+      "checkedAt": "2026-12-15T22:12:57.439517+00:00"
     },
     {
       "id": 191,
@@ -2424,7 +2434,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/109375266236572358",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:03:16.545500+00:00"
+      "checkedAt": "2026-12-15T22:12:58.153964+00:00"
     },
     {
       "id": 193,
@@ -2434,7 +2444,7 @@
       "url": "https://jobs.lever.co/neuron7/3e5b2afa-c8f0-4ad0-adea-34e7604773cc",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:17.474492+00:00"
+      "checkedAt": "2026-12-15T22:12:58.917630+00:00"
     },
     {
       "id": 194,
@@ -2444,7 +2454,7 @@
       "url": "https://jobs.lever.co/paytm/a2f53649-1fe8-4a0d-97ee-24dab719a9e8",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:18.011693+00:00"
+      "checkedAt": "2026-12-15T22:12:59.349697+00:00"
     },
     {
       "id": 195,
@@ -2454,7 +2464,7 @@
       "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8617401002",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:18.491428+00:00"
+      "checkedAt": "2026-12-15T22:13:00.118057+00:00"
     },
     {
       "id": 196,
@@ -2464,7 +2474,7 @@
       "url": "https://stripe.com/careers/listing/software-engineer-intern/8031833",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (no longer accepting applications)",
-      "checkedAt": "2026-12-14T18:03:18.575759+00:00"
+      "checkedAt": "2026-12-15T22:13:00.276338+00:00"
     },
     {
       "id": 197,
@@ -2474,7 +2484,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000151046829",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:19.038934+00:00"
+      "checkedAt": "2026-12-15T22:13:00.865719+00:00"
     },
     {
       "id": 187,
@@ -2484,7 +2494,7 @@
       "url": "https://careers.tieto.com/job/junior-service-desk-specialist-tieto-tech-consulting-m-f-d-in-mohali-india-jid-2812",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:19.315631+00:00"
+      "checkedAt": "2026-12-15T22:13:01.145804+00:00"
     },
     {
       "id": 188,
@@ -2494,7 +2504,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1444748133/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:21.397769+00:00"
+      "checkedAt": "2026-12-15T22:13:02.788532+00:00"
     },
     {
       "id": 176,
@@ -2504,7 +2514,7 @@
       "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6",
       "state": "active",
       "reason": "Ashby public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:23.839314+00:00"
+      "checkedAt": "2026-12-15T22:13:05.044605+00:00"
     },
     {
       "id": 177,
@@ -2514,7 +2524,7 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000135641599-in-bosch-rexroth-india-graduate-management-traninee-engineering-application",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:23.972532+00:00"
+      "checkedAt": "2026-12-15T22:13:05.167923+00:00"
     },
     {
       "id": 178,
@@ -2524,7 +2534,7 @@
       "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Know-Pk-B4-B5/Apprentice---Non-Technology_R0357981",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:24.237771+00:00"
+      "checkedAt": "2026-12-15T22:13:05.477803+00:00"
     },
     {
       "id": 180,
@@ -2534,7 +2544,7 @@
       "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735?gh_src=514fhkze1us",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:03:25.338700+00:00"
+      "checkedAt": "2026-12-15T22:13:06.675930+00:00"
     },
     {
       "id": 181,
@@ -2544,7 +2554,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/142115-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:25.967781+00:00"
+      "checkedAt": "2026-12-15T22:13:07.293822+00:00"
     },
     {
       "id": 183,
@@ -2554,7 +2564,7 @@
       "url": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:28.197447+00:00"
+      "checkedAt": "2026-12-15T22:13:09.291941+00:00"
     },
     {
       "id": 184,
@@ -2564,7 +2574,7 @@
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/346482",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:03:28.368228+00:00"
+      "checkedAt": "2026-12-15T22:13:09.554782+00:00"
     },
     {
       "id": 173,
@@ -2574,7 +2584,7 @@
       "url": "https://job-boards.greenhouse.io/glance/jobs/7916115",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:03:30.227313+00:00"
+      "checkedAt": "2026-12-15T22:13:11.166205+00:00"
     },
     {
       "id": 174,
@@ -2584,7 +2594,7 @@
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:30.825632+00:00"
+      "checkedAt": "2026-12-15T22:13:11.781383+00:00"
     },
     {
       "id": 171,
@@ -2594,7 +2604,7 @@
       "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:30.923933+00:00"
+      "checkedAt": "2026-12-15T22:13:11.972784+00:00"
     },
     {
       "id": 161,
@@ -2604,7 +2614,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/170239-en_US/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:03:30.999848+00:00"
+      "checkedAt": "2026-12-15T22:13:12.096956+00:00"
     },
     {
       "id": 164,
@@ -2614,7 +2624,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-%26-Compliance-Mumbai-MH-400028/1426376333/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:03:33.272212+00:00"
+      "checkedAt": "2026-12-15T22:13:14.291956+00:00"
     },
     {
       "id": 165,
@@ -2624,7 +2634,7 @@
       "url": "https://careers.wipro.com/job/Process-Associate/207145-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:35.783535+00:00"
+      "checkedAt": "2026-12-15T22:13:16.446960+00:00"
     },
     {
       "id": 166,
@@ -2634,7 +2644,7 @@
       "url": "https://careers.cognizant.com/global-en/jobs/00069443878/analyst-cash-position-reconciliation/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:37.994716+00:00"
+      "checkedAt": "2026-12-15T22:13:18.891421+00:00"
     },
     {
       "id": 151,
@@ -2644,7 +2654,7 @@
       "url": "https://jobs.smartrecruiters.com/FretronPrivateLtd/743999812282138-technical-engineer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:38.362792+00:00"
+      "checkedAt": "2026-12-15T22:13:19.229193+00:00"
     },
     {
       "id": 152,
@@ -2654,7 +2664,7 @@
       "url": "https://jobs.smartrecruiters.com/DataFlairWebServicesPvtLtd/743999667075811-software-engineer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:38.654550+00:00"
+      "checkedAt": "2026-12-15T22:13:19.550048+00:00"
     },
     {
       "id": 153,
@@ -2664,7 +2674,7 @@
       "url": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999651528856-software-engineer-java-fresher",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:38.956397+00:00"
+      "checkedAt": "2026-12-15T22:13:19.888285+00:00"
     },
     {
       "id": 154,
@@ -2674,7 +2684,7 @@
       "url": "https://jobs.smartrecruiters.com/TaurusHardSoftSolutionsPvtLtd/82091961-java-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:39.235062+00:00"
+      "checkedAt": "2026-12-15T22:13:20.148389+00:00"
     },
     {
       "id": 155,
@@ -2684,7 +2694,7 @@
       "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:39.551754+00:00"
+      "checkedAt": "2026-12-15T22:13:20.522532+00:00"
     },
     {
       "id": 156,
@@ -2694,7 +2704,7 @@
       "url": "https://jobs.smartrecruiters.com/SwappitWebSoftwareSolutions/743999679880263-android-application-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:39.657979+00:00"
+      "checkedAt": "2026-12-15T22:13:22.063243+00:00"
     },
     {
       "id": 158,
@@ -2704,7 +2714,7 @@
       "url": "https://jobs.smartrecruiters.com/MarkTeQ/80440901-web-software-developer",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:39.986391+00:00"
+      "checkedAt": "2026-12-15T22:13:22.416410+00:00"
     },
     {
       "id": 159,
@@ -2714,7 +2724,7 @@
       "url": "https://jobs.smartrecruiters.com/PlaytoLabs/744000154718244-business-development-representative-fresher-",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:40.312300+00:00"
+      "checkedAt": "2026-12-15T22:13:22.768702+00:00"
     },
     {
       "id": 150,
@@ -2724,7 +2734,7 @@
       "url": "https://www.wayfair.com/careers/job/software-engineer-intern/2-20829",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:03:40.592270+00:00"
+      "checkedAt": "2026-12-15T22:13:23.154960+00:00"
     },
     {
       "id": 139,
@@ -2734,7 +2744,7 @@
       "url": "https://jobs.lever.co/thinkahead/3fd5cb37-6541-4e97-a827-d644468e6535",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:03:42.180578+00:00"
+      "checkedAt": "2026-12-15T22:13:24.851551+00:00"
     },
     {
       "id": 140,
@@ -2742,9 +2752,9 @@
       "role": "Data Science Architect",
       "page": "jobs/capgemini-data-science-architect.html",
       "url": "https://careers.capgemini.com/job/Bangalore-Data-Science-Architect/1416207133/?feedId=388633&tcsource=apply",
-      "state": "active",
-      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:03:42.667679+00:00"
+      "state": "review",
+      "reason": "Conflicting page evidence: closure text (this position has been filled) and an exact role/application control are both present",
+      "checkedAt": "2026-12-15T22:13:25.469554+00:00"
     },
     {
       "id": 144,
@@ -2754,7 +2764,7 @@
       "url": "https://job-boards.greenhouse.io/mdbgeneralreferrals/jobs/7922676",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:03:44.318014+00:00"
+      "checkedAt": "2026-12-15T22:13:27.058041+00:00"
     },
     {
       "id": 145,
@@ -2764,7 +2774,7 @@
       "url": "https://job-boards.greenhouse.io/startree/jobs/6147925004",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:45.055640+00:00"
+      "checkedAt": "2026-12-15T22:13:27.765446+00:00"
     },
     {
       "id": 146,
@@ -2774,7 +2784,7 @@
       "url": "https://job-boards.greenhouse.io/superapp/jobs/8859685002",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:45.132325+00:00"
+      "checkedAt": "2026-12-15T22:13:27.877964+00:00"
     },
     {
       "id": 147,
@@ -2784,7 +2794,7 @@
       "url": "https://jobs.lever.co/trackmind/ad66c0ec-1ae9-47cb-9d5d-83ae1cb6d200",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:03:45.218492+00:00"
+      "checkedAt": "2026-12-15T22:13:28.001526+00:00"
     },
     {
       "id": 138,
@@ -2794,7 +2804,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-FS-TAX-GCR-Global-Compliance-%26-Reporting-Mumbai-MH-400028/1445632533/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:03:45.330634+00:00"
+      "checkedAt": "2026-12-15T22:13:28.233483+00:00"
     },
     {
       "id": 128,
@@ -2804,7 +2814,7 @@
       "url": "https://jobs.lever.co/thinkahead/7950d5ca-0cf8-4fa5-a2fc-6210c711411f",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:03:48.494739+00:00"
+      "checkedAt": "2026-12-15T22:13:30.162077+00:00"
     },
     {
       "id": 131,
@@ -2814,7 +2824,7 @@
       "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite/job/GRADUATE-ENGINEERING-TRAINEE_R4043087-1",
       "state": "review",
       "reason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "checkedAt": "2026-12-14T18:04:07.144821+00:00"
+      "checkedAt": "2026-12-15T22:13:41.279153+00:00"
     },
     {
       "id": 135,
@@ -2824,7 +2834,7 @@
       "url": "https://jobs.lever.co/omnidian/e4bd2d30-9fb0-443f-a7c6-628851828074",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:07.589719+00:00"
+      "checkedAt": "2026-12-15T22:13:42.061531+00:00"
     },
     {
       "id": 119,
@@ -2834,7 +2844,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/73379279982731974-silicon-engineer-platform-and-devices-university-graduate-2026",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (Job not found)",
-      "checkedAt": "2026-12-14T18:04:07.877909+00:00"
+      "checkedAt": "2026-12-15T22:13:42.267267+00:00"
     },
     {
       "id": 124,
@@ -2844,7 +2854,7 @@
       "url": "https://careers.cognizant.com/apj-en/jobs/00070164991/dx-associate-business-analyst/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:08.840318+00:00"
+      "checkedAt": "2026-12-15T22:13:43.041881+00:00"
     },
     {
       "id": 125,
@@ -2854,7 +2864,7 @@
       "url": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-TMT-TAX-Indirect-Tax-Core-New-Delhi-Nati-110037/1446287633/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:09.101763+00:00"
+      "checkedAt": "2026-12-15T22:13:43.909549+00:00"
     },
     {
       "id": 126,
@@ -2864,7 +2874,7 @@
       "url": "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Technical-Internship-2027_R-10066434",
       "state": "review",
       "reason": "HTTP 429; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:11.802118+00:00"
+      "checkedAt": "2026-12-15T22:13:46.207028+00:00"
     },
     {
       "id": 127,
@@ -2873,8 +2883,8 @@
       "page": "jobs/amazon-software-development-engineer-i-iesp-merchant-tech.html",
       "url": "https://www.amazon.jobs/en/jobs/10511883/software-development-engineer-i-iesp-merchant-tech",
       "state": "review",
-      "reason": "HTTP 500; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:12.883038+00:00"
+      "reason": "Redirected source requires browser/ATS verification",
+      "checkedAt": "2026-12-15T22:13:47.342790+00:00"
     },
     {
       "id": 112,
@@ -2884,7 +2894,7 @@
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01665344_en",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:04:22.639207+00:00"
+      "checkedAt": "2026-12-15T22:13:53.349574+00:00"
     },
     {
       "id": 113,
@@ -2892,9 +2902,9 @@
       "role": "Associate Software Engineer",
       "page": "jobs/new-street-technologies-associate-software-engineer-bengaluru-ns-fre-001.html",
       "url": "https://newstreettech.com/careers/associate-software-engineer",
-      "state": "review",
-      "reason": "URLError; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:24.146295+00:00"
+      "state": "active",
+      "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "checkedAt": "2026-12-15T22:13:54.874638+00:00"
     },
     {
       "id": 114,
@@ -2904,7 +2914,7 @@
       "url": "https://job-boards.greenhouse.io/singlestore/jobs/8000966",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:04:25.306414+00:00"
+      "checkedAt": "2026-12-15T22:13:57.623327+00:00"
     },
     {
       "id": 116,
@@ -2914,7 +2924,7 @@
       "url": "https://job-boards.greenhouse.io/superapp/jobs/8829824002",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:25.830874+00:00"
+      "checkedAt": "2026-12-15T22:13:58.173405+00:00"
     },
     {
       "id": 117,
@@ -2924,7 +2934,7 @@
       "url": "https://careers.capgemini.com/job/Navi-Mumbai-Group-Internal-Auditor/1445633133/",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:04:25.913944+00:00"
+      "checkedAt": "2026-12-15T22:13:58.324124+00:00"
     },
     {
       "id": 111,
@@ -2934,7 +2944,7 @@
       "url": "https://careers.ey.com/ey/job/Mumbai-Associate-Analyst-TAX-National-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1445891333/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:28.416681+00:00"
+      "checkedAt": "2026-12-15T22:13:59.838266+00:00"
     },
     {
       "id": 109,
@@ -2944,7 +2954,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8258200?gh_jid=8258200",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:31.457892+00:00"
+      "checkedAt": "2026-12-15T22:14:01.768216+00:00"
     },
     {
       "id": 105,
@@ -2954,7 +2964,7 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557026313?hl=en",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:32.707937+00:00"
+      "checkedAt": "2026-12-15T22:14:02.839504+00:00"
     },
     {
       "id": 101,
@@ -2964,7 +2974,7 @@
       "url": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003",
       "state": "active",
       "reason": "Greenhouse public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:33.462219+00:00"
+      "checkedAt": "2026-12-15T22:14:04.113711+00:00"
     },
     {
       "id": 99,
@@ -2974,7 +2984,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/120415858164933318-software-engineer-phd-early-career-2026",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:04:33.562085+00:00"
+      "checkedAt": "2026-12-15T22:14:04.243908+00:00"
     },
     {
       "id": 89,
@@ -2984,7 +2994,7 @@
       "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:34.465723+00:00"
+      "checkedAt": "2026-12-15T22:14:05.040551+00:00"
     },
     {
       "id": 88,
@@ -2994,7 +3004,7 @@
       "url": "https://zycus.sensehq.com/careers/jobs/57681",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:34.826371+00:00"
+      "checkedAt": "2026-12-15T22:14:05.239983+00:00"
     },
     {
       "id": 78,
@@ -3004,7 +3014,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414-software-engineering-phd-intern-summer-2027",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:04:35.047512+00:00"
+      "checkedAt": "2026-12-15T22:14:05.674568+00:00"
     },
     {
       "id": 74,
@@ -3014,7 +3024,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/153688-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:35.796457+00:00"
+      "checkedAt": "2026-12-15T22:14:06.494669+00:00"
     },
     {
       "id": 70,
@@ -3024,7 +3034,7 @@
       "url": "https://jobs.smartrecruiters.com/boschgroup/744000135641599",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:37.990591+00:00"
+      "checkedAt": "2026-12-15T22:14:08.575440+00:00"
     },
     {
       "id": 69,
@@ -3034,7 +3044,7 @@
       "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000150146400-graduate-trainee-procurement",
       "state": "active",
       "reason": "SmartRecruiters public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:04:38.372618+00:00"
+      "checkedAt": "2026-12-15T22:14:08.914017+00:00"
     },
     {
       "id": 64,
@@ -3044,7 +3054,7 @@
       "url": "https://www.virtusa.com/careers/job-search/global/en/job/CREQ260022/Associate",
       "state": "review",
       "reason": "HTTP 403; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:04:38.621425+00:00"
+      "checkedAt": "2026-12-15T22:14:09.191481+00:00"
     },
     {
       "id": 60,
@@ -3054,7 +3064,7 @@
       "url": "https://nitm.ac.in/beta/news_details.php?p=1794",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:04:39.643072+00:00"
+      "checkedAt": "2026-12-15T22:14:10.965359+00:00"
     },
     {
       "id": 54,
@@ -3064,7 +3074,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/156839-en_US/",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:41.798464+00:00"
+      "checkedAt": "2026-12-15T22:14:13.355571+00:00"
     },
     {
       "id": 53,
@@ -3074,7 +3084,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/154180-en_US",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:04:43.992939+00:00"
+      "checkedAt": "2026-12-15T22:14:16.007157+00:00"
     },
     {
       "id": 48,
@@ -3084,7 +3094,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Data-Analytics-Delhi-Artificial-Intelligence-&-Data-AI-Insights-&-Engageme/59869044/",
       "state": "review",
       "reason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
-      "checkedAt": "2026-12-14T18:04:46.215139+00:00"
+      "checkedAt": "2026-12-15T22:14:18.278658+00:00"
     },
     {
       "id": 42,
@@ -3094,7 +3104,7 @@
       "url": "https://www.ecil.co.in/jobopenings",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:04:48.140792+00:00"
+      "checkedAt": "2026-12-15T22:14:20.951534+00:00"
     },
     {
       "id": 40,
@@ -3104,7 +3114,7 @@
       "url": "https://cochinshipyard.in/careerdetail/career_locations/815",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:04:52.170327+00:00"
+      "checkedAt": "2026-12-15T22:14:25.170321+00:00"
     },
     {
       "id": 37,
@@ -3114,7 +3124,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10541345/sde-i-intern-amazon-university-talent-acquisition",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:04:55.153291+00:00"
+      "checkedAt": "2026-12-15T22:14:28.521036+00:00"
     },
     {
       "id": 36,
@@ -3124,7 +3134,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10498163/support-engineer-intern-2027",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:04:58.382266+00:00"
+      "checkedAt": "2026-12-15T22:14:32.490266+00:00"
     },
     {
       "id": 35,
@@ -3134,7 +3144,7 @@
       "url": "https://www.amazon.jobs/en-gb/jobs/10498161/systems-development-engineer-intern-2027",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:05:01.094077+00:00"
+      "checkedAt": "2026-12-15T22:14:35.712453+00:00"
     },
     {
       "id": 34,
@@ -3144,7 +3154,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10513277/software-development-engineer-intern-may-2027-2-month-amazon-university-talent-acquisition",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:05:05.022187+00:00"
+      "checkedAt": "2026-12-15T22:14:39.214722+00:00"
     },
     {
       "id": 33,
@@ -3154,7 +3164,7 @@
       "url": "https://careers.qualcomm.com/careers/job/446719783487?hl=en-US",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Verification terms and registration/submit control found on official URL)",
-      "checkedAt": "2026-12-14T18:05:08.822306+00:00"
+      "checkedAt": "2026-12-15T22:14:44.470682+00:00"
     },
     {
       "id": 31,
@@ -3164,7 +3174,7 @@
       "url": "https://jobs.sap.com/en/jobs/744000152662098/senior-machine-learning-engineer-int-abs-api-business-services/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:05:09.551699+00:00"
+      "checkedAt": "2026-12-15T22:14:45.115679+00:00"
     },
     {
       "id": 29,
@@ -3174,7 +3184,7 @@
       "url": "https://careers.hcltech.com/job/Campus-Beginner/168116-en_US",
       "state": "review",
       "reason": "Official page loaded but role/application evidence was insufficient",
-      "checkedAt": "2026-12-14T18:05:10.019087+00:00"
+      "checkedAt": "2026-12-15T22:14:46.336275+00:00"
     },
     {
       "id": 28,
@@ -3184,7 +3194,7 @@
       "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
       "state": "active",
       "reason": "Lever public posting inventory contains the exact published job",
-      "checkedAt": "2026-12-14T18:05:12.220674+00:00"
+      "checkedAt": "2026-12-15T22:14:48.667831+00:00"
     },
     {
       "id": 26,
@@ -3194,7 +3204,7 @@
       "url": "https://careers.priceline.com/job/r5631/",
       "state": "review",
       "reason": "HTTP 404; availability unconfirmed",
-      "checkedAt": "2026-12-14T18:05:12.975505+00:00"
+      "checkedAt": "2026-12-15T22:14:48.924017+00:00"
     },
     {
       "id": 22,
@@ -3204,7 +3214,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Ahmedabad-Analyst-Onestream-All-Ahmedabad-Finance-Transformation-Business-Finance/59843244/",
       "state": "review",
       "reason": "Conflicting page evidence: closure text (this position has been filled) and an exact role/application control are both present",
-      "checkedAt": "2026-12-14T18:05:13.371903+00:00"
+      "checkedAt": "2026-12-15T22:14:49.757682+00:00"
     },
     {
       "id": 17,
@@ -3214,7 +3224,7 @@
       "url": "https://careers.wipro.com/job/Java-Fullstack-Developer/99036-en_US",
       "state": "active",
       "reason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "checkedAt": "2026-12-14T18:05:15.197449+00:00"
+      "checkedAt": "2026-12-15T22:14:52.509503+00:00"
     },
     {
       "id": 15,
@@ -3224,7 +3234,7 @@
       "url": "https://www.amazon.jobs/en/jobs/10499657/data-engineer-i-cmt",
       "state": "review",
       "reason": "Redirected source requires browser/ATS verification",
-      "checkedAt": "2026-12-14T18:05:17.427250+00:00"
+      "checkedAt": "2026-12-15T22:14:54.540090+00:00"
     }
   ]
 }
