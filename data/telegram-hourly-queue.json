@@ -3075,8 +3075,11 @@
     {
       "page": "jobs/genpact-apprenticeship-program-india.html",
       "batchId": "admin-49455848092",
-      "status": "pending",
-      "queuedAt": "2026-12-15T03:33:03.933844+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-15T03:33:03.933844+00:00",
+      "dueAt": "2026-12-15T03:33:03.933844+00:00",
+      "claimId": "49455848092",
+      "claimedAt": "2026-12-15T03:35:22.300188+00:00"
     }
   ]
 }
