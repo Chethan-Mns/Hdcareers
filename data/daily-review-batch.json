@@ -55,109 +55,10 @@
         "currentCheckAt": "2026-12-16T03:35:30Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Deloitte's exact official requisition 62350944 is live, dated 15 Dec 2026, identifies the Business Analyst title and explicitly accepts 0-2 years of experience."
-      }
-    },
-    {
-      "id": "amazon-10623018",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-      "loc": "Bengaluru / Hyderabad, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "2025 or 2026 graduates; no minimum professional experience stated",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Amazon's official India inventory currently lists exact Job ID 10623018 as Software Dev Engineer I under University Talent Acquisition, posted 8 Dec 2026 for 2025/2026 graduates.",
-      "postedDate": "8 Dec 2026",
-      "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I, Amazon University Talent Acquisition",
-        "loc": "Bengaluru / Hyderabad, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "2025 or 2026 graduates; no minimum professional experience stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "University-talent software engineering role designing, coding and operating scalable distributed systems and customer-facing services at Amazon.",
-        "elig": "Bachelor's degree or above in computer science, computer engineering or a related field; the posting is intended for 2025 and 2026 graduates and states no minimum professional experience.",
-        "resp": [
-          "Design and build technologies in large distributed computing environments.",
-          "Develop scalable, fault-tolerant storage, indexing and query systems.",
-          "Write and deliver high-quality code in an Agile engineering environment."
-        ],
-        "skills": [
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "C++",
-          "Python",
-          "Java"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "10623018",
-        "postedDate": "8 Dec 2026"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-16T03:35:30Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Amazon's official India inventory currently lists exact Job ID 10623018 as Software Dev Engineer I under University Talent Acquisition, posted 8 Dec 2026 for 2025/2026 graduates."
-      }
-    },
-    {
-      "id": "stripe-8130876",
-      "company": "Stripe",
-      "role": "Software Engineer, New Grad",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876",
-      "cat": "it",
-      "slotType": "it",
-      "expYears": "0-18 months professional experience, excluding internships",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Stripe's exact official listing 8130876 is active today with an Apply route, Bengaluru office, full-time University team classification and a new-grad maximum of 18 months professional experience.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "Stripe",
-        "role": "Software Engineer, New Grad",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0-18 months professional experience, excluding internships",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Stripe Careers",
-        "desc": "Full-time university engineering role building and improving reliable financial infrastructure, APIs and products used by businesses around the world.",
-        "elig": "Bachelor's or master's degree in computer science or a directly related field by summer 2027, or equivalent experience; no more than 18 months of professional experience excluding internships.",
-        "resp": [
-          "Build and deploy product and infrastructure improvements for Stripe users.",
-          "Learn unfamiliar systems and collaborate on multi-person engineering projects.",
-          "Use programming and AI-assisted development tools with rigorous review and judgment."
-        ],
-        "skills": [
-          "Programming fundamentals",
-          "Java",
-          "Ruby",
-          "JavaScript",
-          "Scala",
-          "Go"
-        ],
-        "workMode": "Hybrid / office expectations apply",
-        "jobId": "8130876",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-16T03:35:30Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Stripe's exact official listing 8130876 is active today with an Apply route, Bengaluru office, full-time University team classification and a new-grad maximum of 18 months professional experience."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-16T03:37:28.015380+00:00"
     },
     {
       "id": "apple-200694892-1052",
@@ -208,7 +109,10 @@
         "currentCheckAt": "2026-12-16T03:35:30Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Apple's exact official Role Number 200694892-1052 is active for Hyderabad, posted 1 Dec 2026, and explicitly accepts 0-2 years including internships, co-ops and substantial projects."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-16T03:37:28.015380+00:00"
     },
     {
       "id": "ey-1769356",
@@ -259,58 +163,10 @@
         "currentCheckAt": "2026-12-16T03:35:30Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "EY's exact official requisition 1769356 is live today, dated 14 Dec 2026, with an Apply route and explicit fresher eligibility for MBA Finance, CA dropout and M.Com candidates."
-      }
-    },
-    {
-      "id": "capgemini-530902",
-      "company": "Capgemini",
-      "role": "Chartered Accountant (CA Fresher)",
-      "loc": "Navi Mumbai, Maharashtra, India",
-      "apply": "https://careers.capgemini.com/job/Navi-Mumbai-Chartered-Accountant-%28CA-Fresher%29/1447602933/",
-      "cat": "nonit",
-      "slotType": "nonit",
-      "expYears": "Fresher; 2025 or 2026 CA batch",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Capgemini's exact official reference 530902 is active today, posted 11 Dec 2026, and explicitly requires a CA fresher from the 2025 or 2026 batch.",
-      "postedDate": "11 Dec 2026",
-      "job": {
-        "company": "Capgemini",
-        "role": "Chartered Accountant (CA Fresher)",
-        "loc": "Navi Mumbai, Maharashtra, India",
-        "apply": "https://careers.capgemini.com/job/Navi-Mumbai-Chartered-Accountant-%28CA-Fresher%29/1447602933/",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher; 2025 or 2026 CA batch",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Capgemini Careers",
-        "desc": "Fresher chartered-accountant role supporting statutory and IFRS reporting, financial close, audits, controls, analysis and finance-process improvement.",
-        "elig": "Qualified Chartered Accountant fresher from the 2025 or 2026 batch with knowledge of Ind AS, IFRS and financial-reporting requirements.",
-        "resp": [
-          "Prepare and review statutory financial statements and IFRS reporting.",
-          "Support audits, consolidation, accounting operations and month-end close.",
-          "Analyze financial results and improve reporting controls and processes."
-        ],
-        "skills": [
-          "Ind AS",
-          "IFRS",
-          "Financial reporting",
-          "Audit coordination",
-          "Excel",
-          "Variance analysis"
-        ],
-        "workMode": "Not Specified",
-        "jobId": "530902",
-        "postedDate": "11 Dec 2026"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-16T03:35:30Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Capgemini's exact official reference 530902 is active today, posted 11 Dec 2026, and explicitly requires a CA fresher from the 2025 or 2026 batch."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-16T03:37:28.015380+00:00"
     },
     {
       "id": "highlevel-bef12ecf",
@@ -361,74 +217,26 @@
         "currentCheckAt": "2026-12-16T03:35:30Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "HighLevel's exact Lever posting is active today with an Apply route, Remote India location, nine-month apprenticeship and explicit recent-graduate/career-starter eligibility."
-      }
-    },
-    {
-      "id": "qad-744000161996879",
-      "company": "QAD, Inc.",
-      "role": "Apprentice - Finance Shared Services",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/QADInc/744000161996879",
-      "cat": "apprenticeship",
-      "slotType": "apprenticeship",
-      "expYears": "Fresher",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "QAD's exact SmartRecruiters requisition 744000161996879 is active today, has an application route, and explicitly lists experience as Fresher.",
-      "postedDate": "Not Specified",
-      "job": {
-        "company": "QAD, Inc.",
-        "role": "Apprentice - Finance Shared Services",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/QADInc/744000161996879",
-        "cat": "apprenticeship",
-        "field": "internship",
-        "expType": "internship/apprenticeship",
-        "expYears": "Fresher",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "QAD Careers (SmartRecruiters)",
-        "desc": "Finance shared-services apprenticeship supporting accounting, order-to-cash, travel and expense, reporting, audit documentation and supervised process improvement.",
-        "elig": "Bachelor's degree in accounting or finance, or completed CA articleship, with at least 60% in graduation; the official posting explicitly states Fresher.",
-        "resp": [
-          "Support general-ledger reconciliation, journal entries and financial close tasks.",
-          "Prepare invoices, verify billing data and maintain accurate accounting records.",
-          "Assist audits, compliance work and finance-process automation under supervision."
-        ],
-        "skills": [
-          "Accounting",
-          "Microsoft Excel",
-          "Google Sheets",
-          "Invoicing",
-          "Financial reporting",
-          "Attention to detail"
-        ],
-        "workMode": "Virtual first",
-        "jobId": "744000161996879",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-16T03:35:30Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "QAD's exact SmartRecruiters requisition 744000161996879 is active today, has an application route, and explicitly lists experience as Fresher."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-16T03:37:28.015380+00:00"
     }
   ],
   "backup": [],
   "discoveryAudit": {
     "priority": {
-      "size": 8,
+      "size": 4,
       "counts": {
-        "fresherIT": 4,
-        "nonIT": 2,
-        "training": 2,
+        "fresherIT": 2,
+        "nonIT": 1,
+        "training": 1,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 2,
-        "nonIT": 0,
-        "training": 0
+        "fresherIT": 4,
+        "nonIT": 1,
+        "training": 1
       }
     },
     "backup": {
@@ -449,15 +257,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 8,
-    "employerCoverage": {
-      "watchlistVisited": 22,
-      "watchlistNotVisited": 65,
-      "watchlistBlocked": 2,
-      "fallbackVisited": 8,
-      "distinctEmployersStaged": 8,
-      "uniqueExactLiveJobIdsFound": 8
-    },
+    "remaining": 4,
     "duplicateExclusions": [
       {
         "id": "ey-1727886",
@@ -488,29 +288,34 @@
         "company": "Aon",
         "reason": "previously_reviewed_exact_requisition",
         "officialUrl": "https://jobs.aon.com/jobs/107301"
-      }
-    ],
-    "heldCandidates": [
-      {
-        "company": "ServiceNow",
-        "jobId": "JBR0002639",
-        "reason": "official route present but zero-experience requirement not proven in current accessible evidence"
       },
       {
-        "company": "Honeywell",
-        "jobId": "00240154",
-        "reason": "official inventory shows Software Engr I but exact eligibility content was inconclusive"
+        "id": "amazon-10623018",
+        "company": "Amazon",
+        "reason": "already_published",
+        "officialUrl": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition"
       },
       {
-        "company": "Deloitte",
-        "jobId": "M&A-intern-15-dec",
-        "reason": "exact requisition URL not resolved; generic inventory entry is insufficient"
+        "id": "stripe-8130876",
+        "company": "Stripe",
+        "reason": "already_published",
+        "officialUrl": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876"
+      },
+      {
+        "id": "capgemini-530902",
+        "company": "Capgemini",
+        "reason": "already_published",
+        "officialUrl": "https://careers.capgemini.com/job/Navi-Mumbai-Chartered-Accountant-%28CA-Fresher%29/1447602933/"
+      },
+      {
+        "id": "qad-744000161996879",
+        "company": "QAD, Inc.",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/QADInc/744000161996879"
       }
     ],
-    "expiredExclusions": [],
-    "excludedCount": 8,
+    "excludedCount": 9,
     "needsFreshDiscovery": true,
-    "deloitteOutcome": "Reserved one new verified 0-2 year Deloitte requisition (62350944) in Priority technical.",
-    "note": "Shortlists are incomplete because only eight publish-ready exact-source candidates satisfied today's zero-experience and duplicate rules. No retired October sample or doubtful filler was used."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
