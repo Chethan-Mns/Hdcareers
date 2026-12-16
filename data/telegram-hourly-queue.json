@@ -3086,8 +3086,11 @@
     {
       "page": "jobs/highlevel-customer-support-apprentice.html",
       "batchId": "admin-49711595966",
-      "status": "pending",
-      "queuedAt": "2026-12-16T03:38:07.098995+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-16T03:38:07.098995+00:00",
+      "dueAt": "2026-12-16T03:38:07.098995+00:00",
+      "claimId": "49711595966",
+      "claimedAt": "2026-12-16T03:38:43.334262+00:00"
     }
   ]
 }
