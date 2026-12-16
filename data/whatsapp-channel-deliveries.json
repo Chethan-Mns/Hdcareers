@@ -1205,13 +1205,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/highlevel-customer-support-apprentice.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "49711595966",
       "at": "2026-12-16T03:39:17.963006+00:00",
       "telegramMessageId": 828,
       "telegramDeliveredAt": "2026-12-16T03:39:16.072057+00:00",
       "telegramDateIst": "2026-12-16",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psp94qcBm1ABPqQ-16MBq53kiM_y2g-AqM",
+      "acceptedAt": "2026-12-16T03:39:26.116363+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
