@@ -68,7 +68,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Oracle Careers requisition 352946 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "10570646",
@@ -133,7 +136,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Amazon Jobs requisition 10570646 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "744000161242645",
@@ -196,7 +202,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official SmartRecruiters requisition 744000161242645 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "77908326",
@@ -263,7 +272,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official SmartRecruiters requisition 77908326 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "41af4efa-a550-484e-afde-a9f5f3807eca",
@@ -328,7 +340,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Ashby requisition 41af4efa-a550-484e-afde-a9f5f3807eca was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "0e8c7c4c-698e-4758-b530-fa172348b31a",
@@ -393,7 +408,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Ashby requisition 0e8c7c4c-698e-4758-b530-fa172348b31a was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "1765480",
@@ -456,7 +474,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official EY Careers requisition 1765480 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "5397891008",
@@ -519,7 +540,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Greenhouse requisition 5397891008 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
@@ -583,7 +607,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Lever requisition 572e7bf8-6a5b-4393-b550-f66fa409fb02 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     },
     {
       "id": "83229282-68cb-475c-8948-f293850e8657",
@@ -647,7 +674,10 @@
         "currentCheckAt": "2026-12-17T03:35:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Ashby requisition 83229282-68cb-475c-8948-f293850e8657 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
     }
   ],
   "backup": [],
@@ -716,5 +746,44 @@
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Priority is quota-complete. Backup remains empty because no additional evidence-safe distinct-employer candidates were verified before staging; the shortage is explicit and must not be padded."
+  },
+  "discoveryAudit": {
+    "priority": {
+      "size": 10,
+      "counts": {
+        "fresherIT": 3,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 3
+      },
+      "shortfalls": {
+        "fresherIT": 3,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 0,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 10,
+    "duplicateExclusions": [],
+    "excludedCount": 0,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
