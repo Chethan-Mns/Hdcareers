@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "17 December 2026",
-  "active": 324,
-  "employers": 200,
-  "freshers": 307,
+  "verifiedThrough": "18 December 2026",
+  "active": 328,
+  "employers": 202,
+  "freshers": 311,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 107
+      "count": 109
     },
     {
       "label": "Mumbai",
@@ -19,7 +19,7 @@
     },
     {
       "label": "Indore",
-      "count": 15
+      "count": 16
     },
     {
       "label": "Gurugram",
@@ -35,7 +35,7 @@
     },
     {
       "label": "Chennai",
-      "count": 8
+      "count": 9
     }
   ],
   "cityPins": [
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 107
+      "count": 109
     },
     {
       "city": "Mumbai",
@@ -61,7 +61,7 @@
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
-      "count": 15
+      "count": 16
     },
     {
       "city": "Gurugram",
@@ -85,7 +85,7 @@
       "city": "Chennai",
       "lat": 13.0827,
       "lng": 80.2707,
-      "count": 8
+      "count": 9
     },
     {
       "city": "Navi Mumbai",
@@ -159,7 +159,7 @@
     },
     {
       "name": "Endeavor IT Solution",
-      "count": 9,
+      "count": 10,
       "logo": "assets/company-owner/endeavor-it-solution.png"
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "label": "SQL",
-      "count": 52
+      "count": 54
     },
     {
       "label": "Communication",
@@ -217,7 +217,7 @@
     },
     {
       "label": "JavaScript",
-      "count": 32
+      "count": 33
     },
     {
       "label": "REST APIs",
@@ -233,11 +233,11 @@
     },
     {
       "label": "Documentation",
-      "count": 18
+      "count": 19
     },
     {
       "label": "Excel",
-      "count": 18
+      "count": 19
     },
     {
       "label": "Linux",
@@ -248,26 +248,26 @@
       "count": 15
     },
     {
-      "label": "CSS",
-      "count": 13
+      "label": "HTML",
+      "count": 14
     },
     {
-      "label": "HTML",
+      "label": "CSS",
       "count": 13
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 158
+      "count": 160
     },
     {
       "label": "nonit",
-      "count": 81
+      "count": 82
     },
     {
       "label": "internship",
-      "count": 67
+      "count": 68
     },
     {
       "label": "apprenticeship",
@@ -534,6 +534,10 @@
     {
       "date": "2026-12-17",
       "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "count": 4
     }
   ]
 }
