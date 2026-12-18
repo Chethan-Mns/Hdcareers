@@ -3108,26 +3108,32 @@
     {
       "page": "jobs/trs-forms-services-project-associate.html",
       "batchId": "admin-50218884322",
-      "status": "pending",
-      "queuedAt": "2026-12-18T03:40:37.953834+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-18T03:40:37.953834+00:00",
+      "dueAt": "2026-12-18T03:40:37.953834+00:00",
+      "claimId": "50218884322",
+      "claimedAt": "2026-12-18T03:41:16.101061+00:00"
     },
     {
       "page": "jobs/endeavor-it-solution-java-developer-fresher.html",
       "batchId": "admin-50218884322",
       "status": "pending",
-      "queuedAt": "2026-12-18T03:40:37.953834+00:00"
+      "queuedAt": "2026-12-18T03:40:37.953834+00:00",
+      "dueAt": "2026-12-18T04:40:37.953834+00:00"
     },
     {
       "page": "jobs/turner-townsend-project-assistant-procurement.html",
       "batchId": "admin-50218884322",
       "status": "pending",
-      "queuedAt": "2026-12-18T03:40:37.953834+00:00"
+      "queuedAt": "2026-12-18T03:40:37.953834+00:00",
+      "dueAt": "2026-12-18T05:40:37.953834+00:00"
     },
     {
       "page": "jobs/fam-security-engineer-intern.html",
       "batchId": "admin-50218884322",
       "status": "pending",
-      "queuedAt": "2026-12-18T03:40:37.953834+00:00"
+      "queuedAt": "2026-12-18T03:40:37.953834+00:00",
+      "dueAt": "2026-12-18T06:40:37.953834+00:00"
     }
   ]
 }
