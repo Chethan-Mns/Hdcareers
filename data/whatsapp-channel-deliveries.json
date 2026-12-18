@@ -1253,13 +1253,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/turner-townsend-project-assistant-procurement.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "50329418835",
       "at": "2026-12-18T15:42:16.323071+00:00",
       "telegramMessageId": 832,
       "telegramDeliveredAt": "2026-12-18T15:42:14.565686+00:00",
       "telegramDateIst": "2026-12-18",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqbSoFhH0.174U-14UBq53kiM_y2g-Aqc",
+      "acceptedAt": "2026-12-18T15:42:23.371767+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
