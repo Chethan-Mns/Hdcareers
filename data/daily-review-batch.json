@@ -73,7 +73,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Amazon Jobs requisition 10624106 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "113134",
@@ -141,141 +144,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Aon Careers requisition 113134 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "AIOC-S01674392",
-      "company": "Accenture",
-      "role": "Web Developer New Associate",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "0–1 year",
-      "postedDate": "Not Specified",
-      "sourceName": "Accenture Careers",
-      "elig": "Any graduate with 0–1 year of experience and relevant web application development capability.",
-      "desc": "Support web application development by implementing, testing and maintaining application components with guidance from the delivery team.",
-      "resp": [
-        "Develop and maintain web application components",
-        "Test changes and resolve defects",
-        "Collaborate with the application delivery team"
-      ],
-      "skills": [
-        "Web application development",
-        "Programming",
-        "Testing",
-        "Debugging"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "Accenture",
-        "role": "Web Developer New Associate",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Accenture Careers",
-        "desc": "Support web application development by implementing, testing and maintaining application components with guidance from the delivery team.",
-        "elig": "Any graduate with 0–1 year of experience and relevant web application development capability.",
-        "resp": [
-          "Develop and maintain web application components",
-          "Test changes and resolve defects",
-          "Collaborate with the application delivery team"
-        ],
-        "skills": [
-          "Web application development",
-          "Programming",
-          "Testing",
-          "Debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "AIOC-S01674392",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Accenture Careers requisition AIOC-S01674392 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "744000163388442",
-      "company": "CRUX",
-      "role": "Full Stack Developer",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "0–2 years",
-      "postedDate": "Not Specified",
-      "sourceName": "SmartRecruiters",
-      "elig": "Bachelor's degree in Computer Science, IT, Engineering or a related field; freshers and final-year students may apply; 0–2 years.",
-      "desc": "Develop responsive web interfaces, backend services, APIs and database-backed features as part of a full-stack product team.",
-      "resp": [
-        "Build frontend and backend features",
-        "Develop and integrate APIs",
-        "Work with databases and troubleshoot application issues"
-      ],
-      "skills": [
-        "Frontend development",
-        "Backend development",
-        "REST APIs",
-        "Databases",
-        "Git"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "CRUX",
-        "role": "Full Stack Developer",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "SmartRecruiters",
-        "desc": "Develop responsive web interfaces, backend services, APIs and database-backed features as part of a full-stack product team.",
-        "elig": "Bachelor's degree in Computer Science, IT, Engineering or a related field; freshers and final-year students may apply; 0–2 years.",
-        "resp": [
-          "Build frontend and backend features",
-          "Develop and integrate APIs",
-          "Work with databases and troubleshoot application issues"
-        ],
-        "skills": [
-          "Frontend development",
-          "Backend development",
-          "REST APIs",
-          "Databases",
-          "Git"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000163388442",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 744000163388442 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "744000166879606",
@@ -341,7 +213,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official SmartRecruiters requisition 744000166879606 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "743999652823794",
@@ -409,7 +284,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official SmartRecruiters requisition 743999652823794 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "1769404",
@@ -475,7 +353,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official EY Careers requisition 1769404 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "744000148159671",
@@ -543,7 +424,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official SmartRecruiters requisition 744000148159671 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
@@ -609,7 +493,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Ashby requisition 0a5bf81d-3370-47e6-88f4-14aa5102ba72 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     },
     {
       "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
@@ -677,7 +564,10 @@
         "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Lever requisition bbbbbfd2-1855-4991-82d5-84ef57607c24 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
     }
   ],
   "backup": [],
@@ -761,5 +651,57 @@
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Priority is quota-complete. Backup remains empty because no additional evidence-safe distinct-employer candidates were verified before staging; the shortage is explicit and must not be padded."
+  },
+  "discoveryAudit": {
+    "priority": {
+      "size": 8,
+      "counts": {
+        "fresherIT": 4,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 2,
+        "nonIT": 0,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 0,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 8,
+    "duplicateExclusions": [
+      {
+        "id": "AIOC-S01674392",
+        "company": "Accenture",
+        "reason": "already_published",
+        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate"
+      },
+      {
+        "id": "744000163388442",
+        "company": "CRUX",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer"
+      }
+    ],
+    "excludedCount": 2,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
