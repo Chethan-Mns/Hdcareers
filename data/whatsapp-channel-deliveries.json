@@ -1229,13 +1229,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/trs-forms-services-project-associate.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "50218884322",
       "at": "2026-12-18T03:41:41.302983+00:00",
       "telegramMessageId": 830,
       "telegramDeliveredAt": "2026-12-18T03:41:39.408177+00:00",
       "telegramDateIst": "2026-12-18",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrvWWYWgHG.Rjc-16IBq53kiM_y2g-AqU",
+      "acceptedAt": "2026-12-18T03:41:48.643894+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
