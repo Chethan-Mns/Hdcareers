@@ -1,178 +1,317 @@
 {
-  "batchId": "2026-12-17-daily-fresher-auto-20261217090500",
-  "generatedAt": "2026-12-17T03:35:00Z",
-  "updatedAt": "2026-12-17T03:35:00Z",
+  "batchId": "2026-12-18-daily-fresher-auto-20261218090200",
+  "generatedAt": "2026-12-18T03:32:00Z",
+  "updatedAt": "2026-12-18T03:32:00Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
   "policyVersion": "verified-auto-publish-2026-11-28",
   "sourcePolicy": "Fresh same-day official requisition routes only; downstream workflow must independently verify source availability.",
   "priority": [
     {
-      "id": "352946",
-      "company": "Oracle",
-      "role": "Software Developer Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946/?location=India&locationId=300000000106947",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "0–2+ years",
-      "postedDate": "2026-12-05",
-      "sourceName": "Oracle Careers",
-      "elig": "Applicants with 0–2+ years; technical and education fit as stated on the official requisition.",
-      "desc": "Build and operate distributed software, telemetry, reliability and automation capabilities.",
-      "resp": [
-        "Develop distributed services",
-        "Improve telemetry and reliability",
-        "Automate operational workflows"
-      ],
-      "skills": [
-        "Distributed systems",
-        "Software development",
-        "Telemetry",
-        "Automation"
-      ],
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "Oracle",
-        "role": "Software Developer Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946/?location=India&locationId=300000000106947",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–2+ years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Oracle Careers",
-        "desc": "Build and operate distributed software, telemetry, reliability and automation capabilities.",
-        "elig": "Applicants with 0–2+ years; technical and education fit as stated on the official requisition.",
-        "resp": [
-          "Develop distributed services",
-          "Improve telemetry and reliability",
-          "Automate operational workflows"
-        ],
-        "skills": [
-          "Distributed systems",
-          "Software development",
-          "Telemetry",
-          "Automation"
-        ],
-        "workMode": "On-site",
-        "jobId": "352946",
-        "postedDate": "2026-12-05"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Oracle Careers requisition 352946 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
-    },
-    {
-      "id": "10570646",
+      "id": "10624106",
       "company": "Amazon",
-      "role": "Programmer/Analyst",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10570646/programmer-analyst",
+      "role": "System Development Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer",
       "slotType": "it",
       "cat": "it",
-      "expYears": "No minimum stated",
-      "postedDate": "2026-10-28",
+      "expYears": "New graduate; no minimum professional experience stated",
+      "postedDate": "2026-12-09",
       "sourceName": "Amazon Jobs",
-      "elig": "Bachelor's degree in Computer Science, Engineering or a related technical field; no minimum experience requirement stated in the basic qualifications.",
-      "desc": "Develop and support program-analysis solutions using mainstream programming languages and databases.",
+      "elig": "Bachelor's degree in Computer Science, Engineering or a related field, or equivalent experience; new-graduate-level coding plus scripting and Linux/Unix fundamentals.",
+      "desc": "Build automation, tools, dashboards and small services that improve the reliability and efficiency of Kindle publishing systems.",
       "resp": [
-        "Develop and maintain application components",
-        "Analyze technical and data issues",
-        "Support reliable program operations"
+        "Build automation and self-service workflows",
+        "Develop tools, dashboards and services",
+        "Diagnose production issues and improve operational reliability"
       ],
       "skills": [
-        "Java",
-        "C++",
-        "C#",
-        "SQL",
-        "Python"
+        "Python or another modern language",
+        "Shell scripting",
+        "Linux/Unix",
+        "Networking",
+        "CI/CD"
       ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
         "company": "Amazon",
-        "role": "Programmer/Analyst",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10570646/programmer-analyst",
+        "role": "System Development Engineer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "No minimum stated",
+        "expYears": "New graduate; no minimum professional experience stated",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Amazon Jobs",
-        "desc": "Develop and support program-analysis solutions using mainstream programming languages and databases.",
-        "elig": "Bachelor's degree in Computer Science, Engineering or a related technical field; no minimum experience requirement stated in the basic qualifications.",
+        "desc": "Build automation, tools, dashboards and small services that improve the reliability and efficiency of Kindle publishing systems.",
+        "elig": "Bachelor's degree in Computer Science, Engineering or a related field, or equivalent experience; new-graduate-level coding plus scripting and Linux/Unix fundamentals.",
         "resp": [
-          "Develop and maintain application components",
-          "Analyze technical and data issues",
-          "Support reliable program operations"
+          "Build automation and self-service workflows",
+          "Develop tools, dashboards and services",
+          "Diagnose production issues and improve operational reliability"
         ],
         "skills": [
-          "Java",
-          "C++",
-          "C#",
-          "SQL",
-          "Python"
+          "Python or another modern language",
+          "Shell scripting",
+          "Linux/Unix",
+          "Networking",
+          "CI/CD"
         ],
         "workMode": "On-site",
-        "jobId": "10570646",
-        "postedDate": "2026-10-28"
+        "jobId": "10624106",
+        "postedDate": "2026-12-09"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Amazon Jobs requisition 10570646 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official Amazon Jobs requisition 10624106 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "744000161242645",
-      "company": "Eurofins",
-      "role": "Junior Financial Systems Support Engineer / IT Product Support",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/Eurofins/744000161242645-it-product-support",
+      "id": "113134",
+      "company": "Aon",
+      "role": "Associate Software Engineer",
+      "loc": "Gurgaon, Haryana, India",
+      "apply": "https://jobs.aon.com/jobs/113134",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "0–1 year",
+      "postedDate": "2026-11-24",
+      "sourceName": "Aon Careers",
+      "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 passout; 0–1 year; available full-time and able to attend the in-person Gurgaon interview process.",
+      "desc": "Build and test product features across C#/.NET services, SQL data access and React interfaces with structured mentorship and code review.",
+      "resp": [
+        "Implement scoped features and bug fixes",
+        "Write unit and integration tests",
+        "Participate in code reviews and production support"
+      ],
+      "skills": [
+        "C#/.NET",
+        "SQL",
+        "JavaScript",
+        "React",
+        "Data structures"
+      ],
+      "workMode": "Hybrid",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "job": {
+        "company": "Aon",
+        "role": "Associate Software Engineer",
+        "loc": "Gurgaon, Haryana, India",
+        "apply": "https://jobs.aon.com/jobs/113134",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Aon Careers",
+        "desc": "Build and test product features across C#/.NET services, SQL data access and React interfaces with structured mentorship and code review.",
+        "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 passout; 0–1 year; available full-time and able to attend the in-person Gurgaon interview process.",
+        "resp": [
+          "Implement scoped features and bug fixes",
+          "Write unit and integration tests",
+          "Participate in code reviews and production support"
+        ],
+        "skills": [
+          "C#/.NET",
+          "SQL",
+          "JavaScript",
+          "React",
+          "Data structures"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "113134",
+        "postedDate": "2026-11-24"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Aon Careers requisition 113134 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "AIOC-S01674392",
+      "company": "Accenture",
+      "role": "Web Developer New Associate",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "0–1 year",
+      "postedDate": "Not Specified",
+      "sourceName": "Accenture Careers",
+      "elig": "Any graduate with 0–1 year of experience and relevant web application development capability.",
+      "desc": "Support web application development by implementing, testing and maintaining application components with guidance from the delivery team.",
+      "resp": [
+        "Develop and maintain web application components",
+        "Test changes and resolve defects",
+        "Collaborate with the application delivery team"
+      ],
+      "skills": [
+        "Web application development",
+        "Programming",
+        "Testing",
+        "Debugging"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "job": {
+        "company": "Accenture",
+        "role": "Web Developer New Associate",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Accenture Careers",
+        "desc": "Support web application development by implementing, testing and maintaining application components with guidance from the delivery team.",
+        "elig": "Any graduate with 0–1 year of experience and relevant web application development capability.",
+        "resp": [
+          "Develop and maintain web application components",
+          "Test changes and resolve defects",
+          "Collaborate with the application delivery team"
+        ],
+        "skills": [
+          "Web application development",
+          "Programming",
+          "Testing",
+          "Debugging"
+        ],
+        "workMode": "On-site",
+        "jobId": "AIOC-S01674392",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Accenture Careers requisition AIOC-S01674392 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "744000163388442",
+      "company": "CRUX",
+      "role": "Full Stack Developer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "0–2 years",
+      "postedDate": "Not Specified",
+      "sourceName": "SmartRecruiters",
+      "elig": "Bachelor's degree in Computer Science, IT, Engineering or a related field; freshers and final-year students may apply; 0–2 years.",
+      "desc": "Develop responsive web interfaces, backend services, APIs and database-backed features as part of a full-stack product team.",
+      "resp": [
+        "Build frontend and backend features",
+        "Develop and integrate APIs",
+        "Work with databases and troubleshoot application issues"
+      ],
+      "skills": [
+        "Frontend development",
+        "Backend development",
+        "REST APIs",
+        "Databases",
+        "Git"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "job": {
+        "company": "CRUX",
+        "role": "Full Stack Developer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "SmartRecruiters",
+        "desc": "Develop responsive web interfaces, backend services, APIs and database-backed features as part of a full-stack product team.",
+        "elig": "Bachelor's degree in Computer Science, IT, Engineering or a related field; freshers and final-year students may apply; 0–2 years.",
+        "resp": [
+          "Build frontend and backend features",
+          "Develop and integrate APIs",
+          "Work with databases and troubleshoot application issues"
+        ],
+        "skills": [
+          "Frontend development",
+          "Backend development",
+          "REST APIs",
+          "Databases",
+          "Git"
+        ],
+        "workMode": "On-site",
+        "jobId": "744000163388442",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official SmartRecruiters requisition 744000163388442 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "744000166879606",
+      "company": "TRS Forms & Services",
+      "role": "Project Associate",
+      "loc": "Chennai, Tamil Nadu, India; pan-India travel",
+      "apply": "https://jobs.smartrecruiters.com/TRSFormsServicesPvtLtd/744000166879606",
       "slotType": "it",
       "cat": "it",
       "expYears": "0–1 year",
       "postedDate": "Not Specified",
       "sourceName": "SmartRecruiters",
-      "elig": "Fresh graduates and candidates with 0–1 year; bachelor's in Computer Science, IT, Computer Applications, Finance or Accounting.",
-      "desc": "Support financial systems and IT products, troubleshoot issues, work with data and automate routine support tasks.",
+      "elig": "BCA, B.Sc Computer Science, BE/B.Tech in IT, CSE or ECE; 0–1 year; willing to travel across India for project execution.",
+      "desc": "Support technology project execution, data validation, SQL-based checks, implementation reporting and coordination at client locations.",
       "resp": [
-        "Provide product and systems support",
-        "Troubleshoot application issues",
-        "Work with business and technical teams"
+        "Support project implementation and execution",
+        "Validate data and prepare reports",
+        "Coordinate issue tracking and project updates"
       ],
       "skills": [
         "SQL",
-        "Excel",
-        "Scripting",
-        "Application support"
+        "Data validation",
+        "Project implementation",
+        "Reporting"
       ],
+      "workMode": "On-site / travel",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
-        "company": "Eurofins",
-        "role": "Junior Financial Systems Support Engineer / IT Product Support",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/Eurofins/744000161242645-it-product-support",
+        "company": "TRS Forms & Services",
+        "role": "Project Associate",
+        "loc": "Chennai, Tamil Nadu, India; pan-India travel",
+        "apply": "https://jobs.smartrecruiters.com/TRSFormsServicesPvtLtd/744000166879606",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
@@ -181,270 +320,132 @@
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "SmartRecruiters",
-        "desc": "Support financial systems and IT products, troubleshoot issues, work with data and automate routine support tasks.",
-        "elig": "Fresh graduates and candidates with 0–1 year; bachelor's in Computer Science, IT, Computer Applications, Finance or Accounting.",
+        "desc": "Support technology project execution, data validation, SQL-based checks, implementation reporting and coordination at client locations.",
+        "elig": "BCA, B.Sc Computer Science, BE/B.Tech in IT, CSE or ECE; 0–1 year; willing to travel across India for project execution.",
         "resp": [
-          "Provide product and systems support",
-          "Troubleshoot application issues",
-          "Work with business and technical teams"
+          "Support project implementation and execution",
+          "Validate data and prepare reports",
+          "Coordinate issue tracking and project updates"
         ],
         "skills": [
           "SQL",
-          "Excel",
-          "Scripting",
-          "Application support"
+          "Data validation",
+          "Project implementation",
+          "Reporting"
         ],
-        "workMode": "On-site",
-        "jobId": "744000161242645",
+        "workMode": "On-site / travel",
+        "jobId": "744000166879606",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 744000161242645 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official SmartRecruiters requisition 744000166879606 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "77908326",
-      "company": "VizExperts",
-      "role": "System Administrator / Support Engineer",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://jobs.smartrecruiters.com/VizExperts/77908326-system-administrator-support-engineer",
+      "id": "743999652823794",
+      "company": "Endeavor IT Solution",
+      "role": "Java Developer Fresher",
+      "loc": "Indore, Madhya Pradesh, India",
+      "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999652823794-java-developer-fresher-walk-in",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–2 years",
+      "expYears": "0–1 year",
       "postedDate": "Not Specified",
       "sourceName": "SmartRecruiters",
-      "elig": "BE/BTech, MCA, MTech, ME or MSc applicants with 0–2 years.",
-      "desc": "Administer and support Windows/Linux systems, networks and hardware while diagnosing user and infrastructure issues.",
+      "elig": "Graduate applicant with 0–1 year of development experience and foundations in algorithms, data structures, OOP, Java/J2EE, SQL and web technologies.",
+      "desc": "Develop and support Java-based web applications using object-oriented programming, SQL and standard web technologies in a product delivery team.",
       "resp": [
-        "Administer operating systems",
-        "Troubleshoot networks and hardware",
-        "Provide technical support"
+        "Develop Java and web application components",
+        "Apply data structures and object-oriented design",
+        "Work with SQL and application frameworks"
       ],
       "skills": [
-        "Windows",
-        "Linux",
-        "Networking",
-        "Hardware",
-        "Shell scripting",
-        "C/C++"
+        "Java/J2EE",
+        "SQL",
+        "JavaScript",
+        "HTML",
+        "Object-oriented programming"
       ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
-        "company": "VizExperts",
-        "role": "System Administrator / Support Engineer",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://jobs.smartrecruiters.com/VizExperts/77908326-system-administrator-support-engineer",
+        "company": "Endeavor IT Solution",
+        "role": "Java Developer Fresher",
+        "loc": "Indore, Madhya Pradesh, India",
+        "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999652823794-java-developer-fresher-walk-in",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "0–2 years",
+        "expYears": "0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "SmartRecruiters",
-        "desc": "Administer and support Windows/Linux systems, networks and hardware while diagnosing user and infrastructure issues.",
-        "elig": "BE/BTech, MCA, MTech, ME or MSc applicants with 0–2 years.",
+        "desc": "Develop and support Java-based web applications using object-oriented programming, SQL and standard web technologies in a product delivery team.",
+        "elig": "Graduate applicant with 0–1 year of development experience and foundations in algorithms, data structures, OOP, Java/J2EE, SQL and web technologies.",
         "resp": [
-          "Administer operating systems",
-          "Troubleshoot networks and hardware",
-          "Provide technical support"
+          "Develop Java and web application components",
+          "Apply data structures and object-oriented design",
+          "Work with SQL and application frameworks"
         ],
         "skills": [
-          "Windows",
-          "Linux",
-          "Networking",
-          "Hardware",
-          "Shell scripting",
-          "C/C++"
-        ],
-        "workMode": "On-site",
-        "jobId": "77908326",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 77908326 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
-    },
-    {
-      "id": "41af4efa-a550-484e-afde-a9f5f3807eca",
-      "company": "AiPrise",
-      "role": "Software Engineer I, Full Stack (Frontend Focused)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.ashbyhq.com/aiprise/41af4efa-a550-484e-afde-a9f5f3807eca",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "0–2 years",
-      "postedDate": "Not Specified",
-      "sourceName": "Ashby",
-      "elig": "Early-career applicants with 0–2 years and relevant full-stack/frontend capability.",
-      "desc": "Build frontend-heavy full-stack product features, integrate APIs and work with application data.",
-      "resp": [
-        "Build React and TypeScript interfaces",
-        "Integrate backend APIs",
-        "Contribute to full-stack product delivery"
-      ],
-      "skills": [
-        "TypeScript",
-        "React",
-        "Python or Node.js",
-        "SQL",
-        "APIs"
-      ],
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "AiPrise",
-        "role": "Software Engineer I, Full Stack (Frontend Focused)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.ashbyhq.com/aiprise/41af4efa-a550-484e-afde-a9f5f3807eca",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Ashby",
-        "desc": "Build frontend-heavy full-stack product features, integrate APIs and work with application data.",
-        "elig": "Early-career applicants with 0–2 years and relevant full-stack/frontend capability.",
-        "resp": [
-          "Build React and TypeScript interfaces",
-          "Integrate backend APIs",
-          "Contribute to full-stack product delivery"
-        ],
-        "skills": [
-          "TypeScript",
-          "React",
-          "Python or Node.js",
+          "Java/J2EE",
           "SQL",
-          "APIs"
+          "JavaScript",
+          "HTML",
+          "Object-oriented programming"
         ],
         "workMode": "On-site",
-        "jobId": "41af4efa-a550-484e-afde-a9f5f3807eca",
+        "jobId": "743999652823794",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Ashby requisition 41af4efa-a550-484e-afde-a9f5f3807eca was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official SmartRecruiters requisition 743999652823794 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "0e8c7c4c-698e-4758-b530-fa172348b31a",
-      "company": "NETGEAR",
-      "role": "Engineer II, Software Development",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://jobs.ashbyhq.com/netgear/0e8c7c4c-698e-4758-b530-fa172348b31a",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Entry level",
-      "postedDate": "Not Specified",
-      "sourceName": "Ashby",
-      "elig": "Entry-level opportunity described as suitable for recent graduates and early-career engineers.",
-      "desc": "Develop and debug embedded networking software, protocols and device drivers, and support testing.",
-      "resp": [
-        "Develop embedded networking software",
-        "Implement and test protocols and drivers",
-        "Debug software and hardware interactions"
-      ],
-      "skills": [
-        "Embedded C",
-        "L2/L3 protocols",
-        "Device drivers",
-        "Testing",
-        "Debugging"
-      ],
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "NETGEAR",
-        "role": "Engineer II, Software Development",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://jobs.ashbyhq.com/netgear/0e8c7c4c-698e-4758-b530-fa172348b31a",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Entry level",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Ashby",
-        "desc": "Develop and debug embedded networking software, protocols and device drivers, and support testing.",
-        "elig": "Entry-level opportunity described as suitable for recent graduates and early-career engineers.",
-        "resp": [
-          "Develop embedded networking software",
-          "Implement and test protocols and drivers",
-          "Debug software and hardware interactions"
-        ],
-        "skills": [
-          "Embedded C",
-          "L2/L3 protocols",
-          "Device drivers",
-          "Testing",
-          "Debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "0e8c7c4c-698e-4758-b530-fa172348b31a",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Ashby requisition 0e8c7c4c-698e-4758-b530-fa172348b31a was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
-    },
-    {
-      "id": "1765480",
+      "id": "1769404",
       "company": "EY",
-      "role": "Associate Analyst – BRIDGE Research – Independence",
-      "loc": "Kochi, Kerala, India",
-      "apply": "https://careers.ey.com/ey/job/Kochi-Associate-Analyst-BRIDGE-Research-Independence-KL-682303/1464891533/",
+      "role": "Analyst – Tax Policy and Controversy",
+      "loc": "Gurugram, Haryana, India",
+      "apply": "https://careers.ey.com/ey/job/Gurugram-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1465737533/",
       "slotType": "nonit",
       "cat": "nonit",
       "expYears": "0–2 years",
-      "postedDate": "2026-12-10",
+      "postedDate": "2026-12-14",
       "sourceName": "EY Careers",
-      "elig": "Graduate or postgraduate applicants with 0–2 years.",
-      "desc": "Conduct independence, risk-management and compliance research and support related analysis and reporting.",
+      "elig": "Undergraduate or postgraduate degree in Economics or a related discipline; 0–2 years; interest in macroeconomics, tax policy and public-policy research.",
+      "desc": "Research tax policy and macroeconomic developments, analyze policy material and prepare concise client-ready reports and presentations.",
       "resp": [
-        "Perform research and analysis",
-        "Support independence and compliance processes",
-        "Prepare accurate work products"
+        "Research tax and public-policy developments",
+        "Analyze economic and policy information",
+        "Prepare reports, presentations and knowledge material"
       ],
       "skills": [
-        "Research",
-        "Risk management",
-        "Compliance",
-        "Analysis"
+        "Economic research",
+        "Tax policy",
+        "Data analysis",
+        "Written communication"
       ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
         "company": "EY",
-        "role": "Associate Analyst – BRIDGE Research – Independence",
-        "loc": "Kochi, Kerala, India",
-        "apply": "https://careers.ey.com/ey/job/Kochi-Associate-Analyst-BRIDGE-Research-Independence-KL-682303/1464891533/",
+        "role": "Analyst – Tax Policy and Controversy",
+        "loc": "Gurugram, Haryana, India",
+        "apply": "https://careers.ey.com/ey/job/Gurugram-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1465737533/",
         "cat": "nonit",
         "field": "nonit",
         "expType": "fresher",
@@ -453,64 +454,65 @@
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "EY Careers",
-        "desc": "Conduct independence, risk-management and compliance research and support related analysis and reporting.",
-        "elig": "Graduate or postgraduate applicants with 0–2 years.",
+        "desc": "Research tax policy and macroeconomic developments, analyze policy material and prepare concise client-ready reports and presentations.",
+        "elig": "Undergraduate or postgraduate degree in Economics or a related discipline; 0–2 years; interest in macroeconomics, tax policy and public-policy research.",
         "resp": [
-          "Perform research and analysis",
-          "Support independence and compliance processes",
-          "Prepare accurate work products"
+          "Research tax and public-policy developments",
+          "Analyze economic and policy information",
+          "Prepare reports, presentations and knowledge material"
         ],
         "skills": [
-          "Research",
-          "Risk management",
-          "Compliance",
-          "Analysis"
+          "Economic research",
+          "Tax policy",
+          "Data analysis",
+          "Written communication"
         ],
         "workMode": "On-site",
-        "jobId": "1765480",
-        "postedDate": "2026-12-10"
+        "jobId": "1769404",
+        "postedDate": "2026-12-14"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official EY Careers requisition 1765480 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official EY Careers requisition 1769404 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "5397891008",
-      "company": "Commvault",
-      "role": "Associate Staff Accountant",
+      "id": "744000148159671",
+      "company": "Turner & Townsend",
+      "role": "Project Assistant – Procurement",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/commvault/jobs/5397891008",
+      "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000148159671-project-assistant-procurement-banglore?trid=7d1dcdfa-96a8-4e55-bb9c-0db211f5a9b3",
       "slotType": "nonit",
       "cat": "nonit",
       "expYears": "0–2 years",
       "postedDate": "Not Specified",
-      "sourceName": "Greenhouse",
-      "elig": "Bachelor's in Finance, Accounting, Commerce or Business with 0–2 years in finance, accounting, operations, reporting or data analysis.",
-      "desc": "Support accounting and commission processes, reporting, reconciliations and financial data analysis.",
+      "sourceName": "SmartRecruiters",
+      "elig": "Bachelor's degree in Supply Chain, Procurement, Business, Commerce, Engineering or a related field; fresh graduates with relevant internships are encouraged; 0–2 years.",
+      "desc": "Assist procurement planning, tender documentation, supplier coordination, record keeping and reporting for project delivery teams.",
       "resp": [
-        "Support accounting operations",
-        "Prepare reports and reconciliations",
-        "Analyze financial data"
+        "Support procurement and tender activities",
+        "Maintain supplier and project records",
+        "Coordinate documentation and status reporting"
       ],
       "skills": [
-        "Accounting",
+        "Procurement",
+        "Supply chain",
+        "Documentation",
         "Excel",
-        "Financial reporting",
-        "Data analysis"
+        "Stakeholder coordination"
       ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
-        "company": "Commvault",
-        "role": "Associate Staff Accountant",
+        "company": "Turner & Townsend",
+        "role": "Project Assistant – Procurement",
         "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/commvault/jobs/5397891008",
+        "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000148159671-project-assistant-procurement-banglore?trid=7d1dcdfa-96a8-4e55-bb9c-0db211f5a9b3",
         "cat": "nonit",
         "field": "nonit",
         "expType": "fresher",
@@ -518,166 +520,164 @@
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Greenhouse",
-        "desc": "Support accounting and commission processes, reporting, reconciliations and financial data analysis.",
-        "elig": "Bachelor's in Finance, Accounting, Commerce or Business with 0–2 years in finance, accounting, operations, reporting or data analysis.",
+        "sourceName": "SmartRecruiters",
+        "desc": "Assist procurement planning, tender documentation, supplier coordination, record keeping and reporting for project delivery teams.",
+        "elig": "Bachelor's degree in Supply Chain, Procurement, Business, Commerce, Engineering or a related field; fresh graduates with relevant internships are encouraged; 0–2 years.",
         "resp": [
-          "Support accounting operations",
-          "Prepare reports and reconciliations",
-          "Analyze financial data"
+          "Support procurement and tender activities",
+          "Maintain supplier and project records",
+          "Coordinate documentation and status reporting"
         ],
         "skills": [
-          "Accounting",
+          "Procurement",
+          "Supply chain",
+          "Documentation",
           "Excel",
-          "Financial reporting",
-          "Data analysis"
+          "Stakeholder coordination"
         ],
         "workMode": "On-site",
-        "jobId": "5397891008",
+        "jobId": "744000148159671",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Greenhouse requisition 5397891008 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official SmartRecruiters requisition 744000148159671 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
-      "company": "Paytm",
-      "role": "Talent Acquisition Intern – South Indian Languages",
-      "loc": "Remote, India / Bengaluru, Karnataka",
-      "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "id": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
+      "company": "Sarvam",
+      "role": "Product User Research Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
       "slotType": "internship",
       "cat": "internship",
-      "expYears": "0–1 year",
+      "expYears": "6-month internship",
       "postedDate": "Not Specified",
-      "sourceName": "Lever",
-      "elig": "Students or recent graduates in HR or Business; fluent English plus Malayalam, Tamil, Kannada or Telugu; 0–1 year.",
-      "desc": "Three-month remote internship supporting candidate sourcing, screening and recruitment coordination.",
+      "sourceName": "Ashby",
+      "elig": "Final-year students or graduates from the last 12 months in Engineering, Psychology, Economics, Design, Social Science or related fields; available full-time in office for six months.",
+      "desc": "Conduct user and product research, synthesize qualitative findings and support product teams with evidence about customer needs and behavior.",
       "resp": [
-        "Source and screen candidates",
-        "Coordinate recruitment activities",
-        "Maintain candidate information"
+        "Plan and conduct user research",
+        "Synthesize interviews and observations",
+        "Share actionable insights with product teams"
       ],
       "skills": [
-        "Talent acquisition",
-        "Communication",
-        "English",
-        "South Indian language"
+        "User research",
+        "Interviewing",
+        "Qualitative analysis",
+        "Product thinking"
       ],
-      "workMode": "Remote",
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
       "job": {
-        "company": "Paytm",
-        "role": "Talent Acquisition Intern – South Indian Languages",
-        "loc": "Remote, India / Bengaluru, Karnataka",
-        "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+        "company": "Sarvam",
+        "role": "Product User Research Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
         "cat": "internship",
         "field": "internship",
         "expType": "internship",
-        "expYears": "0–1 year",
+        "expYears": "6-month internship",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Ashby",
+        "desc": "Conduct user and product research, synthesize qualitative findings and support product teams with evidence about customer needs and behavior.",
+        "elig": "Final-year students or graduates from the last 12 months in Engineering, Psychology, Economics, Design, Social Science or related fields; available full-time in office for six months.",
+        "resp": [
+          "Plan and conduct user research",
+          "Synthesize interviews and observations",
+          "Share actionable insights with product teams"
+        ],
+        "skills": [
+          "User research",
+          "Interviewing",
+          "Qualitative analysis",
+          "Product thinking"
+        ],
+        "workMode": "On-site",
+        "jobId": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Ashby requisition 0a5bf81d-3370-47e6-88f4-14aa5102ba72 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
+      "company": "Fam",
+      "role": "Security Engineer Intern",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Internship; no minimum professional experience stated",
+      "postedDate": "Not Specified",
+      "sourceName": "Lever",
+      "elig": "Early-career security applicants with practical interest in application security, vulnerability assessment, secure coding, APIs and automation; on-site internship in Bengaluru.",
+      "desc": "Support application-security testing, secure code review, bug triage and security automation across web, mobile and API products.",
+      "resp": [
+        "Perform vulnerability assessments and penetration testing",
+        "Review code and triage security reports",
+        "Help automate security checks in CI/CD"
+      ],
+      "skills": [
+        "Application security",
+        "VAPT",
+        "Secure code review",
+        "Web and API security",
+        "CI/CD"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "job": {
+        "company": "Fam",
+        "role": "Security Engineer Intern",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "internship",
+        "expYears": "Internship; no minimum professional experience stated",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Lever",
-        "desc": "Three-month remote internship supporting candidate sourcing, screening and recruitment coordination.",
-        "elig": "Students or recent graduates in HR or Business; fluent English plus Malayalam, Tamil, Kannada or Telugu; 0–1 year.",
+        "desc": "Support application-security testing, secure code review, bug triage and security automation across web, mobile and API products.",
+        "elig": "Early-career security applicants with practical interest in application security, vulnerability assessment, secure coding, APIs and automation; on-site internship in Bengaluru.",
         "resp": [
-          "Source and screen candidates",
-          "Coordinate recruitment activities",
-          "Maintain candidate information"
+          "Perform vulnerability assessments and penetration testing",
+          "Review code and triage security reports",
+          "Help automate security checks in CI/CD"
         ],
         "skills": [
-          "Talent acquisition",
-          "Communication",
-          "English",
-          "South Indian language"
-        ],
-        "workMode": "Remote",
-        "jobId": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Lever requisition 572e7bf8-6a5b-4393-b550-f66fa409fb02 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
-    },
-    {
-      "id": "83229282-68cb-475c-8948-f293850e8657",
-      "company": "Josys",
-      "role": "IT Administrator Intern",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.ashbyhq.com/josys/83229282-68cb-475c-8948-f293850e8657",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship",
-      "postedDate": "Not Specified",
-      "sourceName": "Ashby",
-      "elig": "Bachelor's degree or diploma in IT or Computer Science; six-month internship.",
-      "desc": "Support installation, configuration and maintenance of IT assets, user systems and basic networks.",
-      "resp": [
-        "Install and configure devices",
-        "Support users and IT assets",
-        "Assist with network and system maintenance"
-      ],
-      "skills": [
-        "IT support",
-        "Hardware",
-        "Operating systems",
-        "Networking"
-      ],
-      "salary": "₹30,000 per month",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 17 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "Josys",
-        "role": "IT Administrator Intern",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.ashbyhq.com/josys/83229282-68cb-475c-8948-f293850e8657",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship",
-        "expYears": "Internship",
-        "salary": "₹30,000 per month",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Ashby",
-        "desc": "Support installation, configuration and maintenance of IT assets, user systems and basic networks.",
-        "elig": "Bachelor's degree or diploma in IT or Computer Science; six-month internship.",
-        "resp": [
-          "Install and configure devices",
-          "Support users and IT assets",
-          "Assist with network and system maintenance"
-        ],
-        "skills": [
-          "IT support",
-          "Hardware",
-          "Operating systems",
-          "Networking"
+          "Application security",
+          "VAPT",
+          "Secure code review",
+          "Web and API security",
+          "CI/CD"
         ],
         "workMode": "On-site",
-        "jobId": "83229282-68cb-475c-8948-f293850e8657",
+        "jobId": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-17T03:35:00Z",
+        "currentCheckAt": "2026-12-18T03:32:00Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Ashby requisition 83229282-68cb-475c-8948-f293850e8657 was reachable in discovery on 17 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-17T03:39:56.316070+00:00"
+        "officialEvidence": "Exact official Lever requisition bbbbbfd2-1855-4991-82d5-84ef57607c24 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
+      }
     }
   ],
   "backup": [],
@@ -718,72 +718,48 @@
       "notVisited": 57,
       "blocked": 0
     },
-    "fallbackEmployersVisited": 30,
+    "watchlistEmployersStaged": 3,
+    "fallbackEmployersVisited": 17,
+    "fallbackEmployersStaged": 7,
     "distinctEmployersStaged": 10,
-    "uniqueExactOfficialCandidateIdsFound": 10,
-    "duplicatePostingsExcluded": 6,
-    "sourceUnconfirmedOrExperiencedHeld": 5,
+    "uniqueExactOfficialCandidateIdsFound": 21,
+    "duplicatePostingsExcluded": 11,
+    "sourceUnconfirmedOrExperiencedHeld": 7,
+    "expiredOrClosedExcluded": 3,
     "ineligibleLocationExcluded": 3,
     "duplicateExclusions": [
-      "QAD 744000161284809",
-      "Greenland 5498797008",
-      "Enterpret 7847134003",
-      "Amazon 10506542",
-      "Secfix 596704d1-3e26-4bc9-96ee-6ed160281088",
-      "Composio cceb579e-9035-4474-be9e-5dc53369a680"
+      "AiPrise 3763c791-a387-4078-9ca4-00cbfbf9b1a6",
+      "Fretron 743999812282138",
+      "PhonePe 1000000000007254",
+      "Wayground bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "Instawork 4706444006",
+      "Enterpret 7723230003",
+      "Hevo Data 6cbbe304-e065-4711-bf3e-756795d2bc2a",
+      "Hevo Data 4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+      "Hevo Data 993a3ed3-3014-432f-b0f4-28d300d58d9a",
+      "AMG TECHNOLOGY 84257438",
+      "Paytm Payments Services 72d00195-7eeb-41df-8d67-e438c898fd92"
     ],
     "heldCandidates": [
-      "Deloitte 62395644 — fresher eligibility not stated clearly enough",
-      "Deloitte 62421644 — eligibility evidence insufficient",
-      "Experian 744000164509430 — India location not confirmed",
-      "Cloudflare 8392302 — route resolves to generic careers inventory",
-      "Capgemini 476610 — requires 3–5 years"
+      "Deloitte Human Resources Intern — exact fresher eligibility not established",
+      "Deloitte Growth Office Intern — exact fresher eligibility not established",
+      "Deloitte Business Tax Intern, Income Tax Laws — exact fresher eligibility not established",
+      "Jobs for Humanity 744000164250179 — India city/location not confirmed",
+      "Procore R0019290 — minimum 1+ years stated",
+      "Capgemini 526572 — official page classifies the role for experienced professionals",
+      "Oracle 353825 — minimum 1–2 years required"
+    ],
+    "expiredOrClosedExclusions": [
+      "NielsenIQ 744000163147769 — official page states expired",
+      "Lowe's JR-02707710 — official page states the job has been filled",
+      "Konovo 5473974008 — exact posting no longer resolves to an active requisition"
     ],
     "ineligibleExclusions": [
-      "Bosch 744000165920789 — Vietnam",
-      "Bosch 744000152846464 — Vietnam",
-      "Western Digital 744000163879939 — Shenzhen, China"
+      "Bosch 744000165917475 — Vietnam",
+      "Western Digital 744000163612519 — Shenzhen, China",
+      "Celonis early-career roles checked — United States and no supported India route"
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Priority is quota-complete. Backup remains empty because no additional evidence-safe distinct-employer candidates were verified before staging; the shortage is explicit and must not be padded."
-  },
-  "discoveryAudit": {
-    "priority": {
-      "size": 10,
-      "counts": {
-        "fresherIT": 3,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 3
-      },
-      "shortfalls": {
-        "fresherIT": 3,
-        "nonIT": 0,
-        "training": 0
-      }
-    },
-    "backup": {
-      "size": 0,
-      "counts": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 10,
-    "duplicateExclusions": [],
-    "excludedCount": 0,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
