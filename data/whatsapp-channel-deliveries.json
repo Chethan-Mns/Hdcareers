@@ -1289,13 +1289,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/academian-trainee-software-engineer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "50471765024",
       "at": "2026-12-19T09:38:51.354662+00:00",
       "telegramMessageId": 835,
       "telegramDeliveredAt": "2026-12-19T09:38:49.700975+00:00",
       "telegramDateIst": "2026-12-19",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoXrhNTY72Lrv0-13cBq53kiM_y2g-Aqo",
+      "acceptedAt": "2026-12-19T09:39:00.549131+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
