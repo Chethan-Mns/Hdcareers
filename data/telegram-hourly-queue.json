@@ -3149,14 +3149,18 @@
     {
       "page": "jobs/playto-labs-robotics-engineer-freshers.html",
       "batchId": "admin-50438626423",
-      "status": "pending",
-      "queuedAt": "2026-12-19T03:37:25.293633+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-19T03:37:25.293633+00:00",
+      "dueAt": "2026-12-19T03:42:35.478338+00:00",
+      "claimId": "50438626423",
+      "claimedAt": "2026-12-19T03:38:05.016809+00:00"
     },
     {
       "page": "jobs/academian-trainee-software-engineer.html",
       "batchId": "admin-50438626423",
       "status": "pending",
-      "queuedAt": "2026-12-19T03:37:25.293633+00:00"
+      "queuedAt": "2026-12-19T03:37:25.293633+00:00",
+      "dueAt": "2026-12-19T04:42:35.478338+00:00"
     }
   ]
 }
