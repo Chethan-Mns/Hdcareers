@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "18 December 2026",
-  "active": 328,
-  "employers": 202,
-  "freshers": 311,
+  "verifiedThrough": "19 December 2026",
+  "active": 330,
+  "employers": 203,
+  "freshers": 313,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 109
+      "count": 110
     },
     {
       "label": "Mumbai",
@@ -27,7 +27,7 @@
     },
     {
       "label": "Pune",
-      "count": 11
+      "count": 12
     },
     {
       "label": "Noida",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 109
+      "count": 110
     },
     {
       "city": "Mumbai",
@@ -73,7 +73,7 @@
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
-      "count": 11
+      "count": 12
     },
     {
       "city": "Noida",
@@ -168,6 +168,11 @@
       "logo": "assets/company-icons/hcltech-4735861.png"
     },
     {
+      "name": "Playto Labs",
+      "count": 6,
+      "logo": "assets/company-icons/playto-labs-0ba3a42-e71d639822.svg"
+    },
+    {
       "name": "Google",
       "count": 6,
       "logo": "assets/company-approved/google-owner-20261019.svg"
@@ -176,11 +181,6 @@
       "name": "Capgemini",
       "count": 5,
       "logo": "assets/company-icons/capgemini-10eefd0.png"
-    },
-    {
-      "name": "Playto Labs",
-      "count": 5,
-      "logo": "assets/company-icons/playto-labs-0ba3a42-e71d639822.svg"
     },
     {
       "name": "Cognizant",
@@ -221,7 +221,7 @@
     },
     {
       "label": "REST APIs",
-      "count": 28
+      "count": 29
     },
     {
       "label": "Problem solving",
@@ -229,7 +229,7 @@
     },
     {
       "label": "Git",
-      "count": 21
+      "count": 22
     },
     {
       "label": "Documentation",
@@ -259,7 +259,7 @@
   "categories": [
     {
       "label": "it",
-      "count": 160
+      "count": 162
     },
     {
       "label": "nonit",
@@ -538,6 +538,10 @@
     {
       "date": "2026-12-18",
       "count": 4
+    },
+    {
+      "date": "2026-12-19",
+      "count": 2
     }
   ]
 }
