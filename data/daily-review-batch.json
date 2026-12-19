@@ -73,7 +73,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Deloitte South Asia Careers requisition 62493844 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "10623018",
@@ -143,7 +146,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Amazon Jobs requisition 10623018 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "26045561",
@@ -213,7 +219,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Bank of America Careers requisition 26045561 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "744000165753214",
@@ -283,77 +292,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Playto Labs SmartRecruiters requisition 744000165753214 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "2031618",
-      "company": "Cisco",
-      "role": "Software Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Bachelor's degree plus 0 years of experience",
-      "postedDate": "2026-12-12",
-      "sourceName": "Cisco Careers (Workday)",
-      "elig": "Bachelor's degree with basic technical knowledge and exposure to current technologies through coursework or an internship.",
-      "desc": "Contribute to secure, user-focused Cisco software by coding and testing small features while learning the full agile software-development lifecycle.",
-      "resp": [
-        "Write and test code with team guidance",
-        "Assist with debugging and reliability testing",
-        "Contribute to technical designs and documentation"
-      ],
-      "skills": [
-        "Programming",
-        "Secure coding",
-        "Testing",
-        "Debugging",
-        "SDLC",
-        "Agile"
-      ],
-      "workMode": "Hybrid",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Cisco",
-        "role": "Software Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Bachelor's degree plus 0 years of experience",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Cisco Careers (Workday)",
-        "desc": "Contribute to secure, user-focused Cisco software by coding and testing small features while learning the full agile software-development lifecycle.",
-        "elig": "Bachelor's degree with basic technical knowledge and exposure to current technologies through coursework or an internship.",
-        "resp": [
-          "Write and test code with team guidance",
-          "Assist with debugging and reliability testing",
-          "Contribute to technical designs and documentation"
-        ],
-        "skills": [
-          "Programming",
-          "Secure coding",
-          "Testing",
-          "Debugging",
-          "SDLC",
-          "Agile"
-        ],
-        "workMode": "Hybrid",
-        "jobId": "2031618",
-        "postedDate": "2026-12-12"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Cisco Careers (Workday) requisition 2031618 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "174397",
@@ -425,7 +367,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Academian Careers (Keka) requisition 174397 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "2640853",
@@ -493,7 +438,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official KLA Careers (Workday) requisition 2640853 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "1769679",
@@ -563,7 +511,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official EY Careers requisition 1769679 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "261009060",
@@ -633,7 +584,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Citi Careers requisition 261009060 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     },
     {
       "id": "8392302",
@@ -703,7 +657,10 @@
         "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Cloudflare Greenhouse requisition 8392302 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
     }
   ],
   "backup": [],
@@ -784,15 +741,15 @@
   },
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 9,
       "counts": {
-        "fresherIT": 6,
+        "fresherIT": 4,
         "nonIT": 2,
         "training": 2,
-        "unclassified": 0
+        "unclassified": 1
       },
       "shortfalls": {
-        "fresherIT": 0,
+        "fresherIT": 2,
         "nonIT": 0,
         "training": 0
       }
@@ -815,7 +772,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 10,
+    "remaining": 9,
     "duplicateExclusions": [
       {
         "id": "3094023",
@@ -852,10 +809,16 @@
         "company": "Hevo Data",
         "reason": "already_published_or_reviewed",
         "officialUrl": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
+      },
+      {
+        "id": "2031618",
+        "company": "Cisco",
+        "reason": "already_published",
+        "officialUrl": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2"
       }
     ],
-    "excludedCount": 18,
+    "excludedCount": 7,
     "needsFreshDiscovery": true,
-    "note": "Priority is complete. Backup remains a transparent shortage; candidates requiring experience, outside supported India scope, closed, ambiguous or already recorded were not used."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
