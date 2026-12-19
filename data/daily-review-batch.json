@@ -1,573 +1,709 @@
 {
-  "batchId": "2026-12-18-daily-fresher-auto-20261218090200",
-  "generatedAt": "2026-12-18T03:32:00Z",
-  "updatedAt": "2026-12-18T03:32:00Z",
+  "batchId": "2026-12-19-daily-fresher-auto-20261219033624",
+  "generatedAt": "2026-12-19T03:36:24.227Z",
+  "updatedAt": "2026-12-19T03:36:24.227Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
-  "policyVersion": "verified-auto-publish-2026-11-28",
-  "sourcePolicy": "Fresh same-day official requisition routes only; downstream workflow must independently verify source availability.",
+  "policyVersion": "2026-11-28-owner-verified-auto-publish",
+  "sourcePolicy": "Fresh exact official employer or recognized ATS requisitions only; staged evidence is not a source-active assertion. Existing rank and verified-auto-publish workflows must independently verify availability, eligibility, content, duplicates and idempotency before selection.",
   "priority": [
     {
-      "id": "10624106",
-      "company": "Amazon",
-      "role": "System Development Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "New graduate; no minimum professional experience stated",
-      "postedDate": "2026-12-09",
-      "sourceName": "Amazon Jobs",
-      "elig": "Bachelor's degree in Computer Science, Engineering or a related field, or equivalent experience; new-graduate-level coding plus scripting and Linux/Unix fundamentals.",
-      "desc": "Build automation, tools, dashboards and small services that improve the reliability and efficiency of Kindle publishing systems.",
+      "id": "62493844",
+      "company": "Deloitte",
+      "role": "Intern – ESG, Accounting & Reporting Assurance",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Commerz-III-Intern-ESG-Mumbai-Commerz-III-Accounting-%26-Reporting-Assurance/62493844/",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Internship; no minimum professional experience stated on the public requisition",
+      "postedDate": "2026-12-18",
+      "sourceName": "Deloitte South Asia Careers",
+      "elig": "Internship opening in Deloitte India ESG, Accounting & Reporting Assurance. The public requisition summary does not state a degree or graduation-year restriction; applicants must confirm the application-form requirements.",
+      "desc": "Support Deloitte India's ESG and accounting and reporting assurance work from the Mumbai Commerz III office.",
       "resp": [
-        "Build automation and self-service workflows",
-        "Develop tools, dashboards and services",
-        "Diagnose production issues and improve operational reliability"
+        "Support ESG and accounting and reporting assurance assignments",
+        "Prepare analysis and working documentation under team guidance",
+        "Coordinate with engagement team members on assigned work"
       ],
       "skills": [
-        "Python or another modern language",
-        "Shell scripting",
-        "Linux/Unix",
-        "Networking",
-        "CI/CD"
+        "Accounting fundamentals",
+        "ESG awareness",
+        "Analysis",
+        "Documentation",
+        "Communication"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Deloitte",
+        "role": "Intern – ESG, Accounting & Reporting Assurance",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Commerz-III-Intern-ESG-Mumbai-Commerz-III-Accounting-%26-Reporting-Assurance/62493844/",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "fresher",
+        "expYears": "Internship; no minimum professional experience stated on the public requisition",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Deloitte South Asia Careers",
+        "desc": "Support Deloitte India's ESG and accounting and reporting assurance work from the Mumbai Commerz III office.",
+        "elig": "Internship opening in Deloitte India ESG, Accounting & Reporting Assurance. The public requisition summary does not state a degree or graduation-year restriction; applicants must confirm the application-form requirements.",
+        "resp": [
+          "Support ESG and accounting and reporting assurance assignments",
+          "Prepare analysis and working documentation under team guidance",
+          "Coordinate with engagement team members on assigned work"
+        ],
+        "skills": [
+          "Accounting fundamentals",
+          "ESG awareness",
+          "Analysis",
+          "Documentation",
+          "Communication"
+        ],
+        "workMode": "On-site",
+        "jobId": "62493844",
+        "postedDate": "2026-12-18"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Deloitte South Asia Careers requisition 62493844 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "10623018",
+      "company": "Amazon",
+      "role": "Software Dev Engineer I – University Talent Acquisition",
+      "loc": "Bengaluru, Karnataka / Hyderabad, Telangana, India",
+      "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "University talent role; no minimum professional experience stated",
+      "postedDate": "2026-12-08",
+      "sourceName": "Amazon Jobs",
+      "elig": "Bachelor's degree or above in Computer Science, Computer Engineering or a related field; knowledge of CS fundamentals and a programming language such as C/C++, Python, Java or Perl.",
+      "desc": "Design, build and deliver software for Amazon using computer-science fundamentals, scalable systems and modern programming languages.",
+      "resp": [
+        "Design and code software solutions",
+        "Collaborate with cross-disciplinary teams",
+        "Test, debug and deliver reliable features"
+      ],
+      "skills": [
+        "Data structures",
+        "Algorithms",
+        "Object-oriented design",
+        "C/C++",
+        "Python",
+        "Java"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
         "company": "Amazon",
-        "role": "System Development Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10624106/system-development-engineer",
+        "role": "Software Dev Engineer I – University Talent Acquisition",
+        "loc": "Bengaluru, Karnataka / Hyderabad, Telangana, India",
+        "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "New graduate; no minimum professional experience stated",
+        "expYears": "University talent role; no minimum professional experience stated",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Amazon Jobs",
-        "desc": "Build automation, tools, dashboards and small services that improve the reliability and efficiency of Kindle publishing systems.",
-        "elig": "Bachelor's degree in Computer Science, Engineering or a related field, or equivalent experience; new-graduate-level coding plus scripting and Linux/Unix fundamentals.",
+        "desc": "Design, build and deliver software for Amazon using computer-science fundamentals, scalable systems and modern programming languages.",
+        "elig": "Bachelor's degree or above in Computer Science, Computer Engineering or a related field; knowledge of CS fundamentals and a programming language such as C/C++, Python, Java or Perl.",
         "resp": [
-          "Build automation and self-service workflows",
-          "Develop tools, dashboards and services",
-          "Diagnose production issues and improve operational reliability"
+          "Design and code software solutions",
+          "Collaborate with cross-disciplinary teams",
+          "Test, debug and deliver reliable features"
         ],
         "skills": [
-          "Python or another modern language",
-          "Shell scripting",
-          "Linux/Unix",
-          "Networking",
-          "CI/CD"
+          "Data structures",
+          "Algorithms",
+          "Object-oriented design",
+          "C/C++",
+          "Python",
+          "Java"
         ],
         "workMode": "On-site",
-        "jobId": "10624106",
-        "postedDate": "2026-12-09"
+        "jobId": "10623018",
+        "postedDate": "2026-12-08"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Amazon Jobs requisition 10624106 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official Amazon Jobs requisition 10623018 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "113134",
-      "company": "Aon",
-      "role": "Associate Software Engineer",
-      "loc": "Gurgaon, Haryana, India",
-      "apply": "https://jobs.aon.com/jobs/113134",
+      "id": "26045561",
+      "company": "Bank of America",
+      "role": "Software Engineer",
+      "loc": "Mumbai / Gurugram / Hyderabad / Gandhinagar / Chennai, India",
+      "apply": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–1 year",
-      "postedDate": "2026-11-24",
-      "sourceName": "Aon Careers",
-      "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 passout; 0–1 year; available full-time and able to attend the in-person Gurgaon interview process.",
-      "desc": "Build and test product features across C#/.NET services, SQL data access and React interfaces with structured mentorship and code review.",
+      "expYears": "No work experience; freshers only",
+      "postedDate": "Not Specified",
+      "sourceName": "Bank of America Careers",
+      "elig": "Final-year Class of 2027 students only; BTech/BE/MTech/ME in CS, Computer Engineering, IT, Mathematics & Computing, Data Science or AI; at least 60% or 6 CGPA and no pending backlogs.",
+      "desc": "Develop and test banking technology solutions across areas such as full stack, SRE, AI/ML, cloud, cybersecurity and enterprise platforms.",
       "resp": [
-        "Implement scoped features and bug fixes",
-        "Write unit and integration tests",
-        "Participate in code reviews and production support"
+        "Translate requirements into technical designs",
+        "Code and unit-test integrated solutions",
+        "Participate in CI/CD and resolve software issues"
       ],
       "skills": [
-        "C#/.NET",
-        "SQL",
-        "JavaScript",
-        "React",
-        "Data structures"
+        "Java or C#/.NET or C++ or Python",
+        "SDLC",
+        "Testing",
+        "Databases",
+        "Linux/Unix",
+        "Problem solving"
+      ],
+      "workMode": "Office-based",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Bank of America",
+        "role": "Software Engineer",
+        "loc": "Mumbai / Gurugram / Hyderabad / Gandhinagar / Chennai, India",
+        "apply": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "No work experience; freshers only",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Bank of America Careers",
+        "desc": "Develop and test banking technology solutions across areas such as full stack, SRE, AI/ML, cloud, cybersecurity and enterprise platforms.",
+        "elig": "Final-year Class of 2027 students only; BTech/BE/MTech/ME in CS, Computer Engineering, IT, Mathematics & Computing, Data Science or AI; at least 60% or 6 CGPA and no pending backlogs.",
+        "resp": [
+          "Translate requirements into technical designs",
+          "Code and unit-test integrated solutions",
+          "Participate in CI/CD and resolve software issues"
+        ],
+        "skills": [
+          "Java or C#/.NET or C++ or Python",
+          "SDLC",
+          "Testing",
+          "Databases",
+          "Linux/Unix",
+          "Problem solving"
+        ],
+        "workMode": "Office-based",
+        "jobId": "26045561",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Bank of America Careers requisition 26045561 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "744000165753214",
+      "company": "Playto Labs",
+      "role": "Robotics Engineer – Freshers",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000165753214",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Freshers; 2026 graduates only",
+      "postedDate": "Not Specified",
+      "sourceName": "Playto Labs SmartRecruiters",
+      "elig": "Any BE or BTech stream; only 2026 graduates may apply. Basic Robotics, Arduino, IoT, electronics and C/C++ or Python knowledge expected.",
+      "desc": "Teach and mentor school students through online robotics, Arduino, IoT, AI and STEM sessions and projects.",
+      "resp": [
+        "Conduct online robotics and STEM classes",
+        "Guide Arduino, IoT and automation projects",
+        "Mentor students for competitions and troubleshoot projects"
+      ],
+      "skills": [
+        "Robotics",
+        "Arduino",
+        "IoT",
+        "Electronics",
+        "C/C++ or Python",
+        "Teaching"
+      ],
+      "workMode": "Bengaluru-based; online teaching",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Playto Labs",
+        "role": "Robotics Engineer – Freshers",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000165753214",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Freshers; 2026 graduates only",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Playto Labs SmartRecruiters",
+        "desc": "Teach and mentor school students through online robotics, Arduino, IoT, AI and STEM sessions and projects.",
+        "elig": "Any BE or BTech stream; only 2026 graduates may apply. Basic Robotics, Arduino, IoT, electronics and C/C++ or Python knowledge expected.",
+        "resp": [
+          "Conduct online robotics and STEM classes",
+          "Guide Arduino, IoT and automation projects",
+          "Mentor students for competitions and troubleshoot projects"
+        ],
+        "skills": [
+          "Robotics",
+          "Arduino",
+          "IoT",
+          "Electronics",
+          "C/C++ or Python",
+          "Teaching"
+        ],
+        "workMode": "Bengaluru-based; online teaching",
+        "jobId": "744000165753214",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Playto Labs SmartRecruiters requisition 744000165753214 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "2031618",
+      "company": "Cisco",
+      "role": "Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Bachelor's degree plus 0 years of experience",
+      "postedDate": "2026-12-12",
+      "sourceName": "Cisco Careers (Workday)",
+      "elig": "Bachelor's degree with basic technical knowledge and exposure to current technologies through coursework or an internship.",
+      "desc": "Contribute to secure, user-focused Cisco software by coding and testing small features while learning the full agile software-development lifecycle.",
+      "resp": [
+        "Write and test code with team guidance",
+        "Assist with debugging and reliability testing",
+        "Contribute to technical designs and documentation"
+      ],
+      "skills": [
+        "Programming",
+        "Secure coding",
+        "Testing",
+        "Debugging",
+        "SDLC",
+        "Agile"
       ],
       "workMode": "Hybrid",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Aon",
-        "role": "Associate Software Engineer",
-        "loc": "Gurgaon, Haryana, India",
-        "apply": "https://jobs.aon.com/jobs/113134",
+        "company": "Cisco",
+        "role": "Software Engineer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "0–1 year",
+        "expYears": "Bachelor's degree plus 0 years of experience",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Aon Careers",
-        "desc": "Build and test product features across C#/.NET services, SQL data access and React interfaces with structured mentorship and code review.",
-        "elig": "B.Tech in IT, Computer Science, Statistics or Mathematics; 2025 or 2026 passout; 0–1 year; available full-time and able to attend the in-person Gurgaon interview process.",
+        "sourceName": "Cisco Careers (Workday)",
+        "desc": "Contribute to secure, user-focused Cisco software by coding and testing small features while learning the full agile software-development lifecycle.",
+        "elig": "Bachelor's degree with basic technical knowledge and exposure to current technologies through coursework or an internship.",
         "resp": [
-          "Implement scoped features and bug fixes",
-          "Write unit and integration tests",
-          "Participate in code reviews and production support"
+          "Write and test code with team guidance",
+          "Assist with debugging and reliability testing",
+          "Contribute to technical designs and documentation"
         ],
         "skills": [
-          "C#/.NET",
-          "SQL",
-          "JavaScript",
-          "React",
-          "Data structures"
+          "Programming",
+          "Secure coding",
+          "Testing",
+          "Debugging",
+          "SDLC",
+          "Agile"
         ],
         "workMode": "Hybrid",
-        "jobId": "113134",
-        "postedDate": "2026-11-24"
+        "jobId": "2031618",
+        "postedDate": "2026-12-12"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Aon Careers requisition 113134 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official Cisco Careers (Workday) requisition 2031618 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "744000166879606",
-      "company": "TRS Forms & Services",
-      "role": "Project Associate",
-      "loc": "Chennai, Tamil Nadu, India; pan-India travel",
-      "apply": "https://jobs.smartrecruiters.com/TRSFormsServicesPvtLtd/744000166879606",
+      "id": "174397",
+      "company": "Academian",
+      "role": "Trainee Software Engineer",
+      "loc": "Pune, Maharashtra, India",
+      "apply": "https://academian.keka.com/careers/jobdetails/174397",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–1 year",
-      "postedDate": "Not Specified",
-      "sourceName": "SmartRecruiters",
-      "elig": "BCA, B.Sc Computer Science, BE/B.Tech in IT, CSE or ECE; 0–1 year; willing to travel across India for project execution.",
-      "desc": "Support technology project execution, data validation, SQL-based checks, implementation reporting and coordination at client locations.",
+      "expYears": "Freshers; 0–1 year",
+      "postedDate": "2026-12-17",
+      "sourceName": "Academian Careers (Keka)",
+      "elig": "BE, BTech, BCA, MCA or equivalent in Computer Science, IT or a related discipline; academic, internship, personal-project or self-learning exposure is accepted.",
+      "desc": "Assist with frontend and backend application development, REST APIs, databases, debugging and testing in Academian's education-technology team.",
       "resp": [
-        "Support project implementation and execution",
-        "Validate data and prepare reports",
-        "Coordinate issue tracking and project updates"
+        "Develop and maintain application features",
+        "Integrate REST APIs and perform database CRUD work",
+        "Debug, test and troubleshoot software"
       ],
       "skills": [
-        "SQL",
-        "Data validation",
-        "Project implementation",
-        "Reporting"
+        "Java or JavaScript or Python",
+        "HTML/CSS",
+        "REST APIs",
+        "MySQL or PostgreSQL",
+        "Git",
+        "OOP",
+        "SDLC"
       ],
-      "workMode": "On-site / travel",
+      "workMode": "Hybrid",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "TRS Forms & Services",
-        "role": "Project Associate",
-        "loc": "Chennai, Tamil Nadu, India; pan-India travel",
-        "apply": "https://jobs.smartrecruiters.com/TRSFormsServicesPvtLtd/744000166879606",
+        "company": "Academian",
+        "role": "Trainee Software Engineer",
+        "loc": "Pune, Maharashtra, India",
+        "apply": "https://academian.keka.com/careers/jobdetails/174397",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "0–1 year",
+        "expYears": "Freshers; 0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "SmartRecruiters",
-        "desc": "Support technology project execution, data validation, SQL-based checks, implementation reporting and coordination at client locations.",
-        "elig": "BCA, B.Sc Computer Science, BE/B.Tech in IT, CSE or ECE; 0–1 year; willing to travel across India for project execution.",
+        "sourceName": "Academian Careers (Keka)",
+        "desc": "Assist with frontend and backend application development, REST APIs, databases, debugging and testing in Academian's education-technology team.",
+        "elig": "BE, BTech, BCA, MCA or equivalent in Computer Science, IT or a related discipline; academic, internship, personal-project or self-learning exposure is accepted.",
         "resp": [
-          "Support project implementation and execution",
-          "Validate data and prepare reports",
-          "Coordinate issue tracking and project updates"
+          "Develop and maintain application features",
+          "Integrate REST APIs and perform database CRUD work",
+          "Debug, test and troubleshoot software"
         ],
         "skills": [
-          "SQL",
-          "Data validation",
-          "Project implementation",
-          "Reporting"
+          "Java or JavaScript or Python",
+          "HTML/CSS",
+          "REST APIs",
+          "MySQL or PostgreSQL",
+          "Git",
+          "OOP",
+          "SDLC"
         ],
-        "workMode": "On-site / travel",
-        "jobId": "744000166879606",
-        "postedDate": "Not Specified"
+        "workMode": "Hybrid",
+        "jobId": "174397",
+        "postedDate": "2026-12-17"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 744000166879606 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official Academian Careers (Keka) requisition 174397 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "743999652823794",
-      "company": "Endeavor IT Solution",
-      "role": "Java Developer Fresher",
-      "loc": "Indore, Madhya Pradesh, India",
-      "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999652823794-java-developer-fresher-walk-in",
+      "id": "2640853",
+      "company": "KLA",
+      "role": "Software Engineer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/software-engineer_2640853",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–1 year",
-      "postedDate": "Not Specified",
-      "sourceName": "SmartRecruiters",
-      "elig": "Graduate applicant with 0–1 year of development experience and foundations in algorithms, data structures, OOP, Java/J2EE, SQL and web technologies.",
-      "desc": "Develop and support Java-based web applications using object-oriented programming, SQL and standard web technologies in a product delivery team.",
+      "expYears": "Master's degree with 0 years related experience; bachelor's route requires 2 years",
+      "postedDate": "2026-12-17",
+      "sourceName": "KLA Careers (Workday)",
+      "elig": "Master's-level degree with 0 years of related work experience. Bachelor's-level applicants require 2 years and are not treated as freshers for this batch.",
+      "desc": "Develop, test and improve software features for KLA semiconductor inspection and analytics platforms with support from technical mentors.",
       "resp": [
-        "Develop Java and web application components",
-        "Apply data structures and object-oriented design",
-        "Work with SQL and application frameworks"
+        "Analyze requirements and design small software features",
+        "Develop and unit-test robust code",
+        "Identify technical risks and troubleshoot complex problems"
       ],
       "skills": [
-        "Java/J2EE",
-        "SQL",
-        "JavaScript",
-        "HTML",
-        "Object-oriented programming"
+        "Software design",
+        "Unit testing",
+        "Algorithms",
+        "Data structures",
+        "Problem solving"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Endeavor IT Solution",
-        "role": "Java Developer Fresher",
-        "loc": "Indore, Madhya Pradesh, India",
-        "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/743999652823794-java-developer-fresher-walk-in",
+        "company": "KLA",
+        "role": "Software Engineer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/software-engineer_2640853",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "0–1 year",
+        "expYears": "Master's degree with 0 years related experience; bachelor's route requires 2 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "SmartRecruiters",
-        "desc": "Develop and support Java-based web applications using object-oriented programming, SQL and standard web technologies in a product delivery team.",
-        "elig": "Graduate applicant with 0–1 year of development experience and foundations in algorithms, data structures, OOP, Java/J2EE, SQL and web technologies.",
+        "sourceName": "KLA Careers (Workday)",
+        "desc": "Develop, test and improve software features for KLA semiconductor inspection and analytics platforms with support from technical mentors.",
+        "elig": "Master's-level degree with 0 years of related work experience. Bachelor's-level applicants require 2 years and are not treated as freshers for this batch.",
         "resp": [
-          "Develop Java and web application components",
-          "Apply data structures and object-oriented design",
-          "Work with SQL and application frameworks"
+          "Analyze requirements and design small software features",
+          "Develop and unit-test robust code",
+          "Identify technical risks and troubleshoot complex problems"
         ],
         "skills": [
-          "Java/J2EE",
-          "SQL",
-          "JavaScript",
-          "HTML",
-          "Object-oriented programming"
+          "Software design",
+          "Unit testing",
+          "Algorithms",
+          "Data structures",
+          "Problem solving"
         ],
         "workMode": "On-site",
-        "jobId": "743999652823794",
-        "postedDate": "Not Specified"
+        "jobId": "2640853",
+        "postedDate": "2026-12-17"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 743999652823794 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official KLA Careers (Workday) requisition 2640853 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "1769404",
+      "id": "1769679",
       "company": "EY",
-      "role": "Analyst – Tax Policy and Controversy",
+      "role": "Associate Analyst – Tax Policy and Controversy",
       "loc": "Gurugram, Haryana, India",
-      "apply": "https://careers.ey.com/ey/job/Gurugram-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1465737533/",
+      "apply": "https://careers.ey.com/ey/job/Gurugram-Associate-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1466003933/",
       "slotType": "nonit",
       "cat": "nonit",
-      "expYears": "0–2 years",
+      "expYears": "0–1 year",
       "postedDate": "2026-12-14",
       "sourceName": "EY Careers",
-      "elig": "Undergraduate or postgraduate degree in Economics or a related discipline; 0–2 years; interest in macroeconomics, tax policy and public-policy research.",
-      "desc": "Research tax policy and macroeconomic developments, analyze policy material and prepare concise client-ready reports and presentations.",
+      "elig": "Postgraduate qualification in Economics with 0–1 year of experience; research, analysis, writing and Microsoft Office skills expected.",
+      "desc": "Support EY India's tax policy and controversy work through economic research, policy analysis, data review and preparation of client-ready material.",
       "resp": [
-        "Research tax and public-policy developments",
-        "Analyze economic and policy information",
-        "Prepare reports, presentations and knowledge material"
+        "Research tax and economic policy developments",
+        "Analyze data and prepare structured summaries",
+        "Support reports, presentations and client deliverables"
       ],
       "skills": [
         "Economic research",
-        "Tax policy",
-        "Data analysis",
-        "Written communication"
+        "Policy analysis",
+        "Excel",
+        "PowerPoint",
+        "Writing",
+        "Attention to detail"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
         "company": "EY",
-        "role": "Analyst – Tax Policy and Controversy",
+        "role": "Associate Analyst – Tax Policy and Controversy",
         "loc": "Gurugram, Haryana, India",
-        "apply": "https://careers.ey.com/ey/job/Gurugram-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1465737533/",
+        "apply": "https://careers.ey.com/ey/job/Gurugram-Associate-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1466003933/",
         "cat": "nonit",
         "field": "nonit",
         "expType": "fresher",
-        "expYears": "0–2 years",
+        "expYears": "0–1 year",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "EY Careers",
-        "desc": "Research tax policy and macroeconomic developments, analyze policy material and prepare concise client-ready reports and presentations.",
-        "elig": "Undergraduate or postgraduate degree in Economics or a related discipline; 0–2 years; interest in macroeconomics, tax policy and public-policy research.",
+        "desc": "Support EY India's tax policy and controversy work through economic research, policy analysis, data review and preparation of client-ready material.",
+        "elig": "Postgraduate qualification in Economics with 0–1 year of experience; research, analysis, writing and Microsoft Office skills expected.",
         "resp": [
-          "Research tax and public-policy developments",
-          "Analyze economic and policy information",
-          "Prepare reports, presentations and knowledge material"
+          "Research tax and economic policy developments",
+          "Analyze data and prepare structured summaries",
+          "Support reports, presentations and client deliverables"
         ],
         "skills": [
           "Economic research",
-          "Tax policy",
-          "Data analysis",
-          "Written communication"
+          "Policy analysis",
+          "Excel",
+          "PowerPoint",
+          "Writing",
+          "Attention to detail"
         ],
         "workMode": "On-site",
-        "jobId": "1769404",
+        "jobId": "1769679",
         "postedDate": "2026-12-14"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official EY Careers requisition 1769404 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official EY Careers requisition 1769679 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "744000148159671",
-      "company": "Turner & Townsend",
-      "role": "Project Assistant – Procurement",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000148159671-project-assistant-procurement-banglore?trid=7d1dcdfa-96a8-4e55-bb9c-0db211f5a9b3",
+      "id": "261009060",
+      "company": "Citi",
+      "role": "Services – Full Time Analyst, India, 2027",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
       "slotType": "nonit",
       "cat": "nonit",
-      "expYears": "0–2 years",
-      "postedDate": "Not Specified",
-      "sourceName": "SmartRecruiters",
-      "elig": "Bachelor's degree in Supply Chain, Procurement, Business, Commerce, Engineering or a related field; fresh graduates with relevant internships are encouraged; 0–2 years.",
-      "desc": "Assist procurement planning, tender documentation, supplier coordination, record keeping and reporting for project delivery teams.",
+      "expYears": "Final-year graduate program; no professional-experience minimum",
+      "postedDate": "2026-12-16",
+      "sourceName": "Citi Careers",
+      "elig": "Final-year college students graduating between December 2026 and June 2027; all disciplines considered. Strong analytical, communication and Excel skills expected; preferred GPA 3.5 or above.",
+      "desc": "Join Citi's 2.5-year Services Analyst rotational program supporting market research, product commercialization, process improvement and client analytics.",
       "resp": [
-        "Support procurement and tender activities",
-        "Maintain supplier and project records",
-        "Coordinate documentation and status reporting"
+        "Conduct market and industry research",
+        "Analyze client data and support business cases",
+        "Prepare reports and presentations for stakeholders"
       ],
       "skills": [
-        "Procurement",
-        "Supply chain",
-        "Documentation",
         "Excel",
-        "Stakeholder coordination"
+        "PowerPoint",
+        "Analytics",
+        "Research",
+        "Communication",
+        "Financial services interest"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Turner & Townsend",
-        "role": "Project Assistant – Procurement",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000148159671-project-assistant-procurement-banglore?trid=7d1dcdfa-96a8-4e55-bb9c-0db211f5a9b3",
+        "company": "Citi",
+        "role": "Services – Full Time Analyst, India, 2027",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
         "cat": "nonit",
         "field": "nonit",
         "expType": "fresher",
-        "expYears": "0–2 years",
+        "expYears": "Final-year graduate program; no professional-experience minimum",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "SmartRecruiters",
-        "desc": "Assist procurement planning, tender documentation, supplier coordination, record keeping and reporting for project delivery teams.",
-        "elig": "Bachelor's degree in Supply Chain, Procurement, Business, Commerce, Engineering or a related field; fresh graduates with relevant internships are encouraged; 0–2 years.",
+        "sourceName": "Citi Careers",
+        "desc": "Join Citi's 2.5-year Services Analyst rotational program supporting market research, product commercialization, process improvement and client analytics.",
+        "elig": "Final-year college students graduating between December 2026 and June 2027; all disciplines considered. Strong analytical, communication and Excel skills expected; preferred GPA 3.5 or above.",
         "resp": [
-          "Support procurement and tender activities",
-          "Maintain supplier and project records",
-          "Coordinate documentation and status reporting"
+          "Conduct market and industry research",
+          "Analyze client data and support business cases",
+          "Prepare reports and presentations for stakeholders"
         ],
         "skills": [
-          "Procurement",
-          "Supply chain",
-          "Documentation",
           "Excel",
-          "Stakeholder coordination"
+          "PowerPoint",
+          "Analytics",
+          "Research",
+          "Communication",
+          "Financial services interest"
         ],
         "workMode": "On-site",
-        "jobId": "744000148159671",
-        "postedDate": "Not Specified"
+        "jobId": "261009060",
+        "postedDate": "2026-12-16"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official SmartRecruiters requisition 744000148159671 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official Citi Careers requisition 261009060 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
-      "company": "Sarvam",
-      "role": "Product User Research Intern",
+      "id": "8392302",
+      "company": "Cloudflare",
+      "role": "People Operations Intern (2026/2027 Batch Only)",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
+      "apply": "https://job-boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302",
       "slotType": "internship",
       "cat": "internship",
-      "expYears": "6-month internship",
+      "expYears": "Internship; prior full-time experience makes applicants ineligible under NAPS",
       "postedDate": "Not Specified",
-      "sourceName": "Ashby",
-      "elig": "Final-year students or graduates from the last 12 months in Engineering, Psychology, Economics, Design, Social Science or related fields; available full-time in office for six months.",
-      "desc": "Conduct user and product research, synthesize qualitative findings and support product teams with evidence about customer needs and behavior.",
+      "sourceName": "Cloudflare Greenhouse",
+      "elig": "Currently pursuing a full-time MBA fourth semester in HR or General Management, 2026/2027 batch. NAPS rules exclude applicants with prior full-time experience or an active PF/UAN account.",
+      "desc": "Six-month People Operations internship starting January 2027, covering employee experience, HR operations, payroll support, compliance and HR technology.",
       "resp": [
-        "Plan and conduct user research",
-        "Synthesize interviews and observations",
-        "Share actionable insights with product teams"
+        "Support employee lifecycle and engagement programs",
+        "Assist payroll, benefits, onboarding and offboarding workflows",
+        "Contribute to compliance audits and people-data analysis"
       ],
       "skills": [
-        "User research",
-        "Interviewing",
-        "Qualitative analysis",
-        "Product thinking"
+        "People operations",
+        "Excel or Google Sheets",
+        "HR technology",
+        "Data analysis",
+        "Communication",
+        "AI tools"
       ],
-      "workMode": "On-site",
+      "workMode": "Hybrid; 3 days in office",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Sarvam",
-        "role": "Product User Research Intern",
+        "company": "Cloudflare",
+        "role": "People Operations Intern (2026/2027 Batch Only)",
         "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72/",
+        "apply": "https://job-boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302",
         "cat": "internship",
         "field": "internship",
-        "expType": "internship",
-        "expYears": "6-month internship",
+        "expType": "fresher",
+        "expYears": "Internship; prior full-time experience makes applicants ineligible under NAPS",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Ashby",
-        "desc": "Conduct user and product research, synthesize qualitative findings and support product teams with evidence about customer needs and behavior.",
-        "elig": "Final-year students or graduates from the last 12 months in Engineering, Psychology, Economics, Design, Social Science or related fields; available full-time in office for six months.",
+        "sourceName": "Cloudflare Greenhouse",
+        "desc": "Six-month People Operations internship starting January 2027, covering employee experience, HR operations, payroll support, compliance and HR technology.",
+        "elig": "Currently pursuing a full-time MBA fourth semester in HR or General Management, 2026/2027 batch. NAPS rules exclude applicants with prior full-time experience or an active PF/UAN account.",
         "resp": [
-          "Plan and conduct user research",
-          "Synthesize interviews and observations",
-          "Share actionable insights with product teams"
+          "Support employee lifecycle and engagement programs",
+          "Assist payroll, benefits, onboarding and offboarding workflows",
+          "Contribute to compliance audits and people-data analysis"
         ],
         "skills": [
-          "User research",
-          "Interviewing",
-          "Qualitative analysis",
-          "Product thinking"
+          "People operations",
+          "Excel or Google Sheets",
+          "HR technology",
+          "Data analysis",
+          "Communication",
+          "AI tools"
         ],
-        "workMode": "On-site",
-        "jobId": "0a5bf81d-3370-47e6-88f4-14aa5102ba72",
+        "workMode": "Hybrid; 3 days in office",
+        "jobId": "8392302",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
+        "currentCheckAt": "2026-12-19T03:36:24.227Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Ashby requisition 0a5bf81d-3370-47e6-88f4-14aa5102ba72 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 404; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
-    },
-    {
-      "id": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
-      "company": "Fam",
-      "role": "Security Engineer Intern",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship; no minimum professional experience stated",
-      "postedDate": "Not Specified",
-      "sourceName": "Lever",
-      "elig": "Early-career security applicants with practical interest in application security, vulnerability assessment, secure coding, APIs and automation; on-site internship in Bengaluru.",
-      "desc": "Support application-security testing, secure code review, bug triage and security automation across web, mobile and API products.",
-      "resp": [
-        "Perform vulnerability assessments and penetration testing",
-        "Review code and triage security reports",
-        "Help automate security checks in CI/CD"
-      ],
-      "skills": [
-        "Application security",
-        "VAPT",
-        "Secure code review",
-        "Web and API security",
-        "CI/CD"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 18 Dec 2026; awaiting repository automated source-availability and editorial preflight.",
-      "job": {
-        "company": "Fam",
-        "role": "Security Engineer Intern",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "internship",
-        "expYears": "Internship; no minimum professional experience stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Lever",
-        "desc": "Support application-security testing, secure code review, bug triage and security automation across web, mobile and API products.",
-        "elig": "Early-career security applicants with practical interest in application security, vulnerability assessment, secure coding, APIs and automation; on-site internship in Bengaluru.",
-        "resp": [
-          "Perform vulnerability assessments and penetration testing",
-          "Review code and triage security reports",
-          "Help automate security checks in CI/CD"
-        ],
-        "skills": [
-          "Application security",
-          "VAPT",
-          "Secure code review",
-          "Web and API security",
-          "CI/CD"
-        ],
-        "workMode": "On-site",
-        "jobId": "bbbbbfd2-1855-4991-82d5-84ef57607c24",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-18T03:32:00Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Lever requisition bbbbbfd2-1855-4991-82d5-84ef57607c24 was reachable in discovery on 18 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Lever public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-18T03:39:18.631690+00:00"
+        "officialEvidence": "Exact official Cloudflare Greenhouse requisition 8392302 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+      }
     }
   ],
   "backup": [],
@@ -604,65 +740,59 @@
     },
     "watchlistCoverage": {
       "total": 87,
-      "visited": 30,
-      "notVisited": 57,
+      "visited": 26,
+      "notVisited": 61,
       "blocked": 0
     },
-    "watchlistEmployersStaged": 3,
-    "fallbackEmployersVisited": 17,
-    "fallbackEmployersStaged": 7,
+    "watchlistEmployersStaged": 6,
+    "fallbackEmployersVisited": 13,
+    "fallbackEmployersStaged": 4,
     "distinctEmployersStaged": 10,
-    "uniqueExactOfficialCandidateIdsFound": 21,
-    "duplicatePostingsExcluded": 11,
-    "sourceUnconfirmedOrExperiencedHeld": 7,
-    "expiredOrClosedExcluded": 3,
-    "ineligibleLocationExcluded": 3,
+    "uniqueExactOfficialCandidateIdsFound": 26,
+    "duplicatePostingsExcluded": 6,
+    "sourceUnconfirmedOrExperiencedHeld": 8,
+    "expiredOrClosedExcluded": 2,
+    "ineligibleLocationExcluded": 2,
     "duplicateExclusions": [
-      "AiPrise 3763c791-a387-4078-9ca4-00cbfbf9b1a6",
-      "Fretron 743999812282138",
-      "PhonePe 1000000000007254",
-      "Wayground bceb284f-56bd-48a1-9c46-dec05d28dc18",
-      "Instawork 4706444006",
-      "Enterpret 7723230003",
-      "Hevo Data 6cbbe304-e065-4711-bf3e-756795d2bc2a",
-      "Hevo Data 4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-      "Hevo Data 993a3ed3-3014-432f-b0f4-28d300d58d9a",
-      "AMG TECHNOLOGY 84257438",
-      "Paytm Payments Services 72d00195-7eeb-41df-8d67-e438c898fd92"
+      "Qualcomm 3094023 — already published",
+      "Enterpret 7847134003 — already published",
+      "Merkle Science e663b69b-264a-4bd7-b04d-fb3c0a824a28 — already published",
+      "QAD 744000161996879 — already published",
+      "QAD 744000161284809 — already published",
+      "Hevo Data 993a3ed3-3014-432f-b0f4-28d300d58d9a — already published or previously reviewed"
     ],
     "heldCandidates": [
-      "Deloitte Human Resources Intern — exact fresher eligibility not established",
-      "Deloitte Growth Office Intern — exact fresher eligibility not established",
-      "Deloitte Business Tax Intern, Income Tax Laws — exact fresher eligibility not established",
-      "Jobs for Humanity 744000164250179 — India city/location not confirmed",
-      "Procore R0019290 — minimum 1+ years stated",
-      "Capgemini 526572 — official page classifies the role for experienced professionals",
-      "Oracle 353825 — minimum 1–2 years required"
+      "Oracle 353825 — minimum 1–2+ years required",
+      "Google 127602843300307654 — minimum 1 year required",
+      "SuperApp 8859685002 — minimum 1–2 years professional experience",
+      "NVIDIA JR2030549 — zero-experience eligibility not established",
+      "DXC exact role checked — minimum 2+ years required",
+      "Capgemini exact role checked — minimum 5+ years required",
+      "PwC 197771WD — technical full-time classification could not be established safely",
+      "Amazon 10580008 — minimum 1+ years required"
     ],
     "expiredOrClosedExclusions": [
-      "NielsenIQ 744000163147769 — official page states expired",
-      "Lowe's JR-02707710 — official page states the job has been filled",
-      "Konovo 5473974008 — exact posting no longer resolves to an active requisition"
+      "CommerceIQ 8217480003 — exact requisition redirected to an error/current-openings page",
+      "Fiserv apprenticeship checked — application window ended 18 Dec 2026"
     ],
     "ineligibleExclusions": [
-      "Bosch 744000165917475 — Vietnam",
-      "Western Digital 744000163612519 — Shenzhen, China",
-      "Celonis early-career roles checked — United States and no supported India route"
+      "Adobe R172083 — United States locations only",
+      "SingleStore 8205389 — United States location only"
     ],
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
-    "note": "Priority is quota-complete. Backup remains empty because no additional evidence-safe distinct-employer candidates were verified before staging; the shortage is explicit and must not be padded."
+    "deloitteOutcome": "Deloitte: one fresh exact official internship route staged in Priority; public qualification details are sparse and remain subject to automated source/editorial preflight.",
+    "note": "Priority is quota-complete at 6/2/2. Backup is empty because no additional evidence-safe, distinct-employer, deduplicated candidates were verified before staging; its 6/2/2 shortage is explicit and must not be padded."
   },
   "discoveryAudit": {
     "priority": {
-      "size": 8,
+      "size": 10,
       "counts": {
-        "fresherIT": 4,
+        "fresherIT": 6,
         "nonIT": 2,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 2,
+        "fresherIT": 0,
         "nonIT": 0,
         "training": 0
       }
@@ -685,23 +815,47 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 8,
+    "remaining": 10,
     "duplicateExclusions": [
       {
-        "id": "AIOC-S01674392",
-        "company": "Accenture",
+        "id": "3094023",
+        "company": "Qualcomm",
         "reason": "already_published",
-        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?SRC=RECNau&id=AIOC-S01674392_en&title=Web+Developer+New+Associate"
+        "officialUrl": "https://qualcomm.wd12.myworkdayjobs.com/en-US/External/job/XMLNAME-2027-Campus-Hire-Associate-Engineer-SW_3094023"
       },
       {
-        "id": "744000163388442",
-        "company": "CRUX",
+        "id": "7847134003",
+        "company": "Enterpret",
         "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer"
+        "officialUrl": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
+      },
+      {
+        "id": "e663b69b-264a-4bd7-b04d-fb3c0a824a28",
+        "company": "Merkle Science",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28"
+      },
+      {
+        "id": "744000161996879",
+        "company": "QAD",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/QADInc/744000161996879"
+      },
+      {
+        "id": "744000161284809",
+        "company": "QAD",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/qadinc/744000161284809"
+      },
+      {
+        "id": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
+        "company": "Hevo Data",
+        "reason": "already_published_or_reviewed",
+        "officialUrl": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
       }
     ],
-    "excludedCount": 2,
+    "excludedCount": 18,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "note": "Priority is complete. Backup remains a transparent shortage; candidates requiring experience, outside supported India scope, closed, ambiguous or already recorded were not used."
   }
 }
