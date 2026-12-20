@@ -78,7 +78,7 @@
       },
       "precheckStatus": "source-active",
       "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "JR2020484",
@@ -151,7 +151,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "HTTP 429; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "3166324",
@@ -224,7 +224,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "45709",
@@ -297,7 +297,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "2637738",
@@ -370,7 +370,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "20000396066",
@@ -443,7 +443,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     },
     {
       "id": "10627794",
@@ -516,7 +516,7 @@
       },
       "precheckStatus": "unsure",
       "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
+      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
     }
   ],
   "backup": [],
@@ -625,13 +625,13 @@
     "priority": {
       "size": 7,
       "counts": {
-        "fresherIT": 2,
+        "fresherIT": 3,
         "nonIT": 1,
         "training": 1,
-        "unclassified": 3
+        "unclassified": 2
       },
       "shortfalls": {
-        "fresherIT": 4,
+        "fresherIT": 3,
         "nonIT": 1,
         "training": 1
       }
