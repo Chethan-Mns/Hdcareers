@@ -75,7 +75,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Oracle Careers requisition 352946 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "JR2020484",
@@ -145,7 +148,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official NVIDIA Careers (Workday) requisition JR2020484 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "3166324",
@@ -215,7 +221,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official HP Careers requisition 3166324 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "45709",
@@ -285,77 +294,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Guidehouse Careers (Workday) requisition 45709 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "744000135640579",
-      "company": "Bosch Rexroth India",
-      "role": "Graduate Management Trainee – Engineering & Application",
-      "loc": "Sanand, Gujarat, India",
-      "apply": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Graduate trainee; no professional-experience minimum stated",
-      "postedDate": "Not Specified",
-      "sourceName": "Bosch Group SmartRecruiters",
-      "elig": "BTech in Mechanical, Mechatronics or a relevant mechanical stream with the stated academic thresholds; mobility across India is required.",
-      "desc": "Complete a full-time 12-month engineering and application graduate program covering hydraulics, industrial automation and cross-functional assignments.",
-      "resp": [
-        "Complete engineering and application assignments across functions",
-        "Learn hydraulics and industrial automation through classroom and on-the-job work",
-        "Develop analytical, decision-making and customer-facing capabilities"
-      ],
-      "skills": [
-        "Mechanical engineering",
-        "Mechatronics",
-        "Industry 4.0",
-        "Presentation",
-        "MS Office",
-        "Customer orientation"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Bosch Rexroth India",
-        "role": "Graduate Management Trainee – Engineering & Application",
-        "loc": "Sanand, Gujarat, India",
-        "apply": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Graduate trainee; no professional-experience minimum stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Bosch Group SmartRecruiters",
-        "desc": "Complete a full-time 12-month engineering and application graduate program covering hydraulics, industrial automation and cross-functional assignments.",
-        "elig": "BTech in Mechanical, Mechatronics or a relevant mechanical stream with the stated academic thresholds; mobility across India is required.",
-        "resp": [
-          "Complete engineering and application assignments across functions",
-          "Learn hydraulics and industrial automation through classroom and on-the-job work",
-          "Develop analytical, decision-making and customer-facing capabilities"
-        ],
-        "skills": [
-          "Mechanical engineering",
-          "Mechatronics",
-          "Industry 4.0",
-          "Presentation",
-          "MS Office",
-          "Customer orientation"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000135640579",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Bosch Group SmartRecruiters requisition 744000135640579 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "2637738",
@@ -425,7 +367,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official KLA Careers (Workday) requisition 2637738 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "20000396066",
@@ -495,77 +440,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Cognizant Careers requisition 20000396066 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
-      "company": "Weekday",
-      "role": "Talent Operations Associate",
-      "loc": "Remote, India",
-      "apply": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Fresh graduates or 0–1 year",
-      "postedDate": "Not Specified",
-      "sourceName": "Weekday Careers (Lever)",
-      "elig": "Completed graduation with 0–1 year of experience; current college students are not eligible. Strong English, screening judgment and documentation skills required.",
-      "desc": "Support Weekday's internal recruiting operations by screening candidates, understanding role criteria and maintaining accurate hiring records.",
-      "resp": [
-        "Understand hiring criteria before screening candidates",
-        "Conduct structured candidate conversations and follow-ups",
-        "Maintain clear screening notes and recruiting documentation"
-      ],
-      "skills": [
-        "Recruiting operations",
-        "Candidate screening",
-        "English communication",
-        "Documentation",
-        "Attention to detail",
-        "Judgment"
-      ],
-      "workMode": "Remote",
-      "salary": "₹10,000–₹25,000/month fixed; performance bonus ₹5,000–₹10,000/month, role-dependent",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Weekday",
-        "role": "Talent Operations Associate",
-        "loc": "Remote, India",
-        "apply": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresh graduates or 0–1 year",
-        "salary": "₹10,000–₹25,000/month fixed; performance bonus ₹5,000–₹10,000/month, role-dependent",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Weekday Careers (Lever)",
-        "desc": "Support Weekday's internal recruiting operations by screening candidates, understanding role criteria and maintaining accurate hiring records.",
-        "elig": "Completed graduation with 0–1 year of experience; current college students are not eligible. Strong English, screening judgment and documentation skills required.",
-        "resp": [
-          "Understand hiring criteria before screening candidates",
-          "Conduct structured candidate conversations and follow-ups",
-          "Maintain clear screening notes and recruiting documentation"
-        ],
-        "skills": [
-          "Recruiting operations",
-          "Candidate screening",
-          "English communication",
-          "Documentation",
-          "Attention to detail",
-          "Judgment"
-        ],
-        "workMode": "Remote",
-        "jobId": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Weekday Careers (Lever) requisition 69bc9e94-a6c5-4166-a50b-95dba61d763a was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     },
     {
       "id": "10627794",
@@ -635,77 +513,10 @@
         "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Amazon Jobs requisition 10627794 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
-    },
-    {
-      "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
-      "company": "Paytm",
-      "role": "Talent Acquisition Intern – South Indian Languages",
-      "loc": "Remote, India",
-      "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "0–1 year; students and recent graduates",
-      "postedDate": "Not Specified",
-      "sourceName": "Paytm Careers (Lever)",
-      "elig": "Pursuing or recently completed a bachelor's or master's degree in HR, Business Administration or a related field; English plus fluent Malayalam, Tamil, Kannada or Telugu; immediate full-time availability for three months.",
-      "desc": "Support high-volume talent acquisition for Paytm through sourcing, localized outreach, candidate calls and screening documentation.",
-      "resp": [
-        "Source and contact candidates for frontline hiring needs",
-        "Conduct telephonic screening and maintain follow-up records",
-        "Use recruiting tools and AI-assisted workflows for outreach and notes"
-      ],
-      "skills": [
-        "Talent acquisition",
-        "South Indian language fluency",
-        "Candidate sourcing",
-        "Excel or Google Sheets",
-        "ATS tools",
-        "Communication"
-      ],
-      "workMode": "Remote",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Paytm",
-        "role": "Talent Acquisition Intern – South Indian Languages",
-        "loc": "Remote, India",
-        "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "fresher",
-        "expYears": "0–1 year; students and recent graduates",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Paytm Careers (Lever)",
-        "desc": "Support high-volume talent acquisition for Paytm through sourcing, localized outreach, candidate calls and screening documentation.",
-        "elig": "Pursuing or recently completed a bachelor's or master's degree in HR, Business Administration or a related field; English plus fluent Malayalam, Tamil, Kannada or Telugu; immediate full-time availability for three months.",
-        "resp": [
-          "Source and contact candidates for frontline hiring needs",
-          "Conduct telephonic screening and maintain follow-up records",
-          "Use recruiting tools and AI-assisted workflows for outreach and notes"
-        ],
-        "skills": [
-          "Talent acquisition",
-          "South Indian language fluency",
-          "Candidate sourcing",
-          "Excel or Google Sheets",
-          "ATS tools",
-          "Communication"
-        ],
-        "workMode": "Remote",
-        "jobId": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Paytm Careers (Lever) requisition 572e7bf8-6a5b-4393-b550-f66fa409fb02 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Redirected source requires browser/ATS verification",
+      "precheckCheckedAt": "2026-12-20T03:41:23.498036+00:00"
     }
   ],
   "backup": [],
@@ -809,5 +620,63 @@
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Priority is quota-complete at 6/2/2. Backup is empty because no additional evidence-safe, distinct-employer, deduplicated candidates were verified before staging; its 6/2/2 shortage is explicit and must not be padded."
+  },
+  "discoveryAudit": {
+    "priority": {
+      "size": 7,
+      "counts": {
+        "fresherIT": 2,
+        "nonIT": 1,
+        "training": 1,
+        "unclassified": 3
+      },
+      "shortfalls": {
+        "fresherIT": 4,
+        "nonIT": 1,
+        "training": 1
+      }
+    },
+    "backup": {
+      "size": 0,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 7,
+    "duplicateExclusions": [
+      {
+        "id": "744000135640579",
+        "company": "Bosch Rexroth India",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application"
+      },
+      {
+        "id": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
+        "company": "Weekday",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a"
+      },
+      {
+        "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
+        "company": "Paytm",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
+      }
+    ],
+    "excludedCount": 3,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
