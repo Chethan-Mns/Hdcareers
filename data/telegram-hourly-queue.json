@@ -3170,8 +3170,11 @@
     {
       "page": "jobs/oracle-software-developer-engineer.html",
       "batchId": "admin-50577114699",
-      "status": "pending",
-      "queuedAt": "2026-12-20T03:44:22.855642+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-20T03:44:22.855642+00:00",
+      "dueAt": "2026-12-20T03:44:22.855642+00:00",
+      "claimId": "50577114699",
+      "claimedAt": "2026-12-20T03:44:58.390594+00:00"
     }
   ]
 }
