@@ -1,666 +1,711 @@
 {
-  "batchId": "2026-12-19-daily-fresher-auto-20261219033624",
-  "generatedAt": "2026-12-19T03:36:24.227Z",
-  "updatedAt": "2026-12-19T03:36:24.227Z",
+  "batchId": "2026-12-20-daily-fresher-auto-20261220034100",
+  "generatedAt": "2026-12-20T03:41:00.287Z",
+  "updatedAt": "2026-12-20T03:41:00.287Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
   "policyVersion": "2026-11-28-owner-verified-auto-publish",
   "sourcePolicy": "Fresh exact official employer or recognized ATS requisitions only; staged evidence is not a source-active assertion. Existing rank and verified-auto-publish workflows must independently verify availability, eligibility, content, duplicates and idempotency before selection.",
   "priority": [
     {
-      "id": "62493844",
-      "company": "Deloitte",
-      "role": "Intern – ESG, Accounting & Reporting Assurance",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Commerz-III-Intern-ESG-Mumbai-Commerz-III-Accounting-%26-Reporting-Assurance/62493844/",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship; no minimum professional experience stated on the public requisition",
-      "postedDate": "2026-12-18",
-      "sourceName": "Deloitte South Asia Careers",
-      "elig": "Internship opening in Deloitte India ESG, Accounting & Reporting Assurance. The public requisition summary does not state a degree or graduation-year restriction; applicants must confirm the application-form requirements.",
-      "desc": "Support Deloitte India's ESG and accounting and reporting assurance work from the Mumbai Commerz III office.",
-      "resp": [
-        "Support ESG and accounting and reporting assurance assignments",
-        "Prepare analysis and working documentation under team guidance",
-        "Coordinate with engagement team members on assigned work"
-      ],
-      "skills": [
-        "Accounting fundamentals",
-        "ESG awareness",
-        "Analysis",
-        "Documentation",
-        "Communication"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Deloitte",
-        "role": "Intern – ESG, Accounting & Reporting Assurance",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Commerz-III-Intern-ESG-Mumbai-Commerz-III-Accounting-%26-Reporting-Assurance/62493844/",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "fresher",
-        "expYears": "Internship; no minimum professional experience stated on the public requisition",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Deloitte South Asia Careers",
-        "desc": "Support Deloitte India's ESG and accounting and reporting assurance work from the Mumbai Commerz III office.",
-        "elig": "Internship opening in Deloitte India ESG, Accounting & Reporting Assurance. The public requisition summary does not state a degree or graduation-year restriction; applicants must confirm the application-form requirements.",
-        "resp": [
-          "Support ESG and accounting and reporting assurance assignments",
-          "Prepare analysis and working documentation under team guidance",
-          "Coordinate with engagement team members on assigned work"
-        ],
-        "skills": [
-          "Accounting fundamentals",
-          "ESG awareness",
-          "Analysis",
-          "Documentation",
-          "Communication"
-        ],
-        "workMode": "On-site",
-        "jobId": "62493844",
-        "postedDate": "2026-12-18"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Deloitte South Asia Careers requisition 62493844 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
-    },
-    {
-      "id": "10623018",
-      "company": "Amazon",
-      "role": "Software Dev Engineer I – University Talent Acquisition",
-      "loc": "Bengaluru, Karnataka / Hyderabad, Telangana, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+      "id": "352946",
+      "company": "Oracle",
+      "role": "Software Developer Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
       "slotType": "it",
       "cat": "it",
-      "expYears": "University talent role; no minimum professional experience stated",
-      "postedDate": "2026-12-08",
-      "sourceName": "Amazon Jobs",
-      "elig": "Bachelor's degree or above in Computer Science, Computer Engineering or a related field; knowledge of CS fundamentals and a programming language such as C/C++, Python, Java or Perl.",
-      "desc": "Design, build and deliver software for Amazon using computer-science fundamentals, scalable systems and modern programming languages.",
+      "expYears": "0 to 2+ years",
+      "postedDate": "2026-12-05",
+      "sourceName": "Oracle Careers",
+      "elig": "Entry-level regular role open to applicants in the 0–2+ years band; English required. Visa or work-permit sponsorship is not available.",
+      "desc": "Implement and optimize components in distributed systems, including scalability, resilience, telemetry, testing and operational automation.",
       "resp": [
-        "Design and code software solutions",
-        "Collaborate with cross-disciplinary teams",
-        "Test, debug and deliver reliable features"
+        "Implement scoped distributed-system components under guidance",
+        "Build tests, telemetry, alerts and operational runbooks",
+        "Troubleshoot services and maintain automation or infrastructure-as-code scripts"
       ],
       "skills": [
-        "Data structures",
-        "Algorithms",
-        "Object-oriented design",
-        "C/C++",
-        "Python",
-        "Java"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Amazon",
-        "role": "Software Dev Engineer I – University Talent Acquisition",
-        "loc": "Bengaluru, Karnataka / Hyderabad, Telangana, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "University talent role; no minimum professional experience stated",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "Design, build and deliver software for Amazon using computer-science fundamentals, scalable systems and modern programming languages.",
-        "elig": "Bachelor's degree or above in Computer Science, Computer Engineering or a related field; knowledge of CS fundamentals and a programming language such as C/C++, Python, Java or Perl.",
-        "resp": [
-          "Design and code software solutions",
-          "Collaborate with cross-disciplinary teams",
-          "Test, debug and deliver reliable features"
-        ],
-        "skills": [
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "C/C++",
-          "Python",
-          "Java"
-        ],
-        "workMode": "On-site",
-        "jobId": "10623018",
-        "postedDate": "2026-12-08"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Amazon Jobs requisition 10623018 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
-    },
-    {
-      "id": "26045561",
-      "company": "Bank of America",
-      "role": "Software Engineer",
-      "loc": "Mumbai / Gurugram / Hyderabad / Gandhinagar / Chennai, India",
-      "apply": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "No work experience; freshers only",
-      "postedDate": "Not Specified",
-      "sourceName": "Bank of America Careers",
-      "elig": "Final-year Class of 2027 students only; BTech/BE/MTech/ME in CS, Computer Engineering, IT, Mathematics & Computing, Data Science or AI; at least 60% or 6 CGPA and no pending backlogs.",
-      "desc": "Develop and test banking technology solutions across areas such as full stack, SRE, AI/ML, cloud, cybersecurity and enterprise platforms.",
-      "resp": [
-        "Translate requirements into technical designs",
-        "Code and unit-test integrated solutions",
-        "Participate in CI/CD and resolve software issues"
-      ],
-      "skills": [
-        "Java or C#/.NET or C++ or Python",
-        "SDLC",
-        "Testing",
-        "Databases",
-        "Linux/Unix",
+        "Distributed systems",
+        "Performance testing",
+        "Reliability engineering",
+        "Telemetry",
+        "Automation",
         "Problem solving"
       ],
-      "workMode": "Office-based",
+      "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Bank of America",
-        "role": "Software Engineer",
-        "loc": "Mumbai / Gurugram / Hyderabad / Gandhinagar / Chennai, India",
-        "apply": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
+        "company": "Oracle",
+        "role": "Software Developer Engineer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "No work experience; freshers only",
+        "expYears": "0 to 2+ years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Bank of America Careers",
-        "desc": "Develop and test banking technology solutions across areas such as full stack, SRE, AI/ML, cloud, cybersecurity and enterprise platforms.",
-        "elig": "Final-year Class of 2027 students only; BTech/BE/MTech/ME in CS, Computer Engineering, IT, Mathematics & Computing, Data Science or AI; at least 60% or 6 CGPA and no pending backlogs.",
+        "sourceName": "Oracle Careers",
+        "desc": "Implement and optimize components in distributed systems, including scalability, resilience, telemetry, testing and operational automation.",
+        "elig": "Entry-level regular role open to applicants in the 0–2+ years band; English required. Visa or work-permit sponsorship is not available.",
         "resp": [
-          "Translate requirements into technical designs",
-          "Code and unit-test integrated solutions",
-          "Participate in CI/CD and resolve software issues"
+          "Implement scoped distributed-system components under guidance",
+          "Build tests, telemetry, alerts and operational runbooks",
+          "Troubleshoot services and maintain automation or infrastructure-as-code scripts"
         ],
         "skills": [
-          "Java or C#/.NET or C++ or Python",
-          "SDLC",
-          "Testing",
-          "Databases",
-          "Linux/Unix",
+          "Distributed systems",
+          "Performance testing",
+          "Reliability engineering",
+          "Telemetry",
+          "Automation",
           "Problem solving"
         ],
-        "workMode": "Office-based",
-        "jobId": "26045561",
-        "postedDate": "Not Specified"
+        "workMode": "On-site",
+        "jobId": "352946",
+        "postedDate": "2026-12-05"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Bank of America Careers requisition 26045561 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
+        "officialEvidence": "Exact official Oracle Careers requisition 352946 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "744000165753214",
-      "company": "Playto Labs",
-      "role": "Robotics Engineer – Freshers",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000165753214",
+      "id": "JR2020484",
+      "company": "NVIDIA",
+      "role": "ASIC Verification Engineer",
+      "loc": "Hyderabad / Bengaluru, India",
+      "apply": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/ASIC-Verification-Engineer_JR2020484",
       "slotType": "it",
       "cat": "it",
-      "expYears": "Freshers; 2026 graduates only",
+      "expYears": "0–2 years",
       "postedDate": "Not Specified",
-      "sourceName": "Playto Labs SmartRecruiters",
-      "elig": "Any BE or BTech stream; only 2026 graduates may apply. Basic Robotics, Arduino, IoT, electronics and C/C++ or Python knowledge expected.",
-      "desc": "Teach and mentor school students through online robotics, Arduino, IoT, AI and STEM sessions and projects.",
+      "sourceName": "NVIDIA Careers (Workday)",
+      "elig": "BS or MS in Computer Science, Electronics Engineering or equivalent experience, with 0–2 years of experience; C, C++ and Python skills expected.",
+      "desc": "Build verification infrastructure, bare-metal boot tools and CPU, GPU and SoC test frameworks across simulation, emulation, FPGA and silicon.",
       "resp": [
-        "Conduct online robotics and STEM classes",
-        "Guide Arduino, IoT and automation projects",
-        "Mentor students for competitions and troubleshoot projects"
+        "Develop SoC verification tools and reusable test frameworks",
+        "Support pre-silicon simulation and silicon bring-up tooling",
+        "Work with boot, security, DMA, interrupts and device-level architecture"
       ],
       "skills": [
-        "Robotics",
-        "Arduino",
-        "IoT",
-        "Electronics",
-        "C/C++ or Python",
-        "Teaching"
+        "C",
+        "C++",
+        "Python",
+        "SoC architecture",
+        "Device drivers",
+        "Verification"
       ],
-      "workMode": "Bengaluru-based; online teaching",
+      "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Playto Labs",
-        "role": "Robotics Engineer – Freshers",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/PlaytoLabs/744000165753214",
+        "company": "NVIDIA",
+        "role": "ASIC Verification Engineer",
+        "loc": "Hyderabad / Bengaluru, India",
+        "apply": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/ASIC-Verification-Engineer_JR2020484",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "Freshers; 2026 graduates only",
+        "expYears": "0–2 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Playto Labs SmartRecruiters",
-        "desc": "Teach and mentor school students through online robotics, Arduino, IoT, AI and STEM sessions and projects.",
-        "elig": "Any BE or BTech stream; only 2026 graduates may apply. Basic Robotics, Arduino, IoT, electronics and C/C++ or Python knowledge expected.",
+        "sourceName": "NVIDIA Careers (Workday)",
+        "desc": "Build verification infrastructure, bare-metal boot tools and CPU, GPU and SoC test frameworks across simulation, emulation, FPGA and silicon.",
+        "elig": "BS or MS in Computer Science, Electronics Engineering or equivalent experience, with 0–2 years of experience; C, C++ and Python skills expected.",
         "resp": [
-          "Conduct online robotics and STEM classes",
-          "Guide Arduino, IoT and automation projects",
-          "Mentor students for competitions and troubleshoot projects"
+          "Develop SoC verification tools and reusable test frameworks",
+          "Support pre-silicon simulation and silicon bring-up tooling",
+          "Work with boot, security, DMA, interrupts and device-level architecture"
         ],
         "skills": [
-          "Robotics",
-          "Arduino",
-          "IoT",
-          "Electronics",
-          "C/C++ or Python",
-          "Teaching"
+          "C",
+          "C++",
+          "Python",
+          "SoC architecture",
+          "Device drivers",
+          "Verification"
         ],
-        "workMode": "Bengaluru-based; online teaching",
-        "jobId": "744000165753214",
+        "workMode": "On-site",
+        "jobId": "JR2020484",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Playto Labs SmartRecruiters requisition 744000165753214 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
+        "officialEvidence": "Exact official NVIDIA Careers (Workday) requisition JR2020484 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "174397",
-      "company": "Academian",
-      "role": "Trainee Software Engineer",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://academian.keka.com/careers/jobdetails/174397",
+      "id": "3166324",
+      "company": "HP",
+      "role": "Field Technical Support Associate",
+      "loc": "Mumbai / Pune, Maharashtra, India",
+      "apply": "https://apply.hp.com/careers/job/43225206?domain=hp.com",
       "slotType": "it",
       "cat": "it",
-      "expYears": "Freshers; 0–1 year",
-      "postedDate": "2026-12-17",
-      "sourceName": "Academian Careers (Keka)",
-      "elig": "BE, BTech, BCA, MCA or equivalent in Computer Science, IT or a related discipline; academic, internship, personal-project or self-learning exposure is accepted.",
-      "desc": "Assist with frontend and backend application development, REST APIs, databases, debugging and testing in Academian's education-technology team.",
+      "expYears": "Typically 0–2 years",
+      "postedDate": "2026-09-01",
+      "sourceName": "HP Careers",
+      "elig": "Higher Secondary education, GED, commensurate work experience or demonstrated competence; typically 0–2 years in customer or technical support-related work.",
+      "desc": "Install, maintain and repair customer equipment while diagnosing IT infrastructure issues and documenting service work.",
       "resp": [
-        "Develop and maintain application features",
-        "Integrate REST APIs and perform database CRUD work",
-        "Debug, test and troubleshoot software"
+        "Install, maintain and repair customer equipment",
+        "Troubleshoot enterprise systems, servers, storage and networking",
+        "Maintain work orders, inventory and technical documentation"
       ],
       "skills": [
-        "Java or JavaScript or Python",
-        "HTML/CSS",
-        "REST APIs",
-        "MySQL or PostgreSQL",
-        "Git",
-        "OOP",
-        "SDLC"
+        "Technical support",
+        "Operating systems",
+        "Networking",
+        "Customer support",
+        "Field service",
+        "Documentation"
+      ],
+      "workMode": "Flex / field-based",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "HP",
+        "role": "Field Technical Support Associate",
+        "loc": "Mumbai / Pune, Maharashtra, India",
+        "apply": "https://apply.hp.com/careers/job/43225206?domain=hp.com",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Typically 0–2 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "HP Careers",
+        "desc": "Install, maintain and repair customer equipment while diagnosing IT infrastructure issues and documenting service work.",
+        "elig": "Higher Secondary education, GED, commensurate work experience or demonstrated competence; typically 0–2 years in customer or technical support-related work.",
+        "resp": [
+          "Install, maintain and repair customer equipment",
+          "Troubleshoot enterprise systems, servers, storage and networking",
+          "Maintain work orders, inventory and technical documentation"
+        ],
+        "skills": [
+          "Technical support",
+          "Operating systems",
+          "Networking",
+          "Customer support",
+          "Field service",
+          "Documentation"
+        ],
+        "workMode": "Flex / field-based",
+        "jobId": "3166324",
+        "postedDate": "2026-09-01"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official HP Careers requisition 3166324 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "45709",
+      "company": "Guidehouse",
+      "role": "Junior Service Desk Engineer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://guidehouse.wd1.myworkdayjobs.com/external/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Fresher",
+      "postedDate": "2026-12-17",
+      "sourceName": "Guidehouse Careers (Workday)",
+      "elig": "Engineering or Science graduate, or equivalent qualification; explicitly marked Fresher. Must be ready for rotational 24/7 shifts.",
+      "desc": "Provide first-level IT support to global users through calls, chats and tickets, resolving common desktop and application issues.",
+      "resp": [
+        "Log and manage incidents and service requests against SLAs",
+        "Troubleshoot Windows, Office, email, connectivity and peripherals",
+        "Document solutions and escalate complex incidents"
+      ],
+      "skills": [
+        "Service desk",
+        "Windows",
+        "Microsoft Office",
+        "Ticketing systems",
+        "Troubleshooting",
+        "Communication"
+      ],
+      "workMode": "On-site / rotational shifts",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Guidehouse",
+        "role": "Junior Service Desk Engineer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://guidehouse.wd1.myworkdayjobs.com/external/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Fresher",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Guidehouse Careers (Workday)",
+        "desc": "Provide first-level IT support to global users through calls, chats and tickets, resolving common desktop and application issues.",
+        "elig": "Engineering or Science graduate, or equivalent qualification; explicitly marked Fresher. Must be ready for rotational 24/7 shifts.",
+        "resp": [
+          "Log and manage incidents and service requests against SLAs",
+          "Troubleshoot Windows, Office, email, connectivity and peripherals",
+          "Document solutions and escalate complex incidents"
+        ],
+        "skills": [
+          "Service desk",
+          "Windows",
+          "Microsoft Office",
+          "Ticketing systems",
+          "Troubleshooting",
+          "Communication"
+        ],
+        "workMode": "On-site / rotational shifts",
+        "jobId": "45709",
+        "postedDate": "2026-12-17"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Guidehouse Careers (Workday) requisition 45709 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "744000135640579",
+      "company": "Bosch Rexroth India",
+      "role": "Graduate Management Trainee – Engineering & Application",
+      "loc": "Sanand, Gujarat, India",
+      "apply": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Graduate trainee; no professional-experience minimum stated",
+      "postedDate": "Not Specified",
+      "sourceName": "Bosch Group SmartRecruiters",
+      "elig": "BTech in Mechanical, Mechatronics or a relevant mechanical stream with the stated academic thresholds; mobility across India is required.",
+      "desc": "Complete a full-time 12-month engineering and application graduate program covering hydraulics, industrial automation and cross-functional assignments.",
+      "resp": [
+        "Complete engineering and application assignments across functions",
+        "Learn hydraulics and industrial automation through classroom and on-the-job work",
+        "Develop analytical, decision-making and customer-facing capabilities"
+      ],
+      "skills": [
+        "Mechanical engineering",
+        "Mechatronics",
+        "Industry 4.0",
+        "Presentation",
+        "MS Office",
+        "Customer orientation"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Bosch Rexroth India",
+        "role": "Graduate Management Trainee – Engineering & Application",
+        "loc": "Sanand, Gujarat, India",
+        "apply": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Graduate trainee; no professional-experience minimum stated",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Bosch Group SmartRecruiters",
+        "desc": "Complete a full-time 12-month engineering and application graduate program covering hydraulics, industrial automation and cross-functional assignments.",
+        "elig": "BTech in Mechanical, Mechatronics or a relevant mechanical stream with the stated academic thresholds; mobility across India is required.",
+        "resp": [
+          "Complete engineering and application assignments across functions",
+          "Learn hydraulics and industrial automation through classroom and on-the-job work",
+          "Develop analytical, decision-making and customer-facing capabilities"
+        ],
+        "skills": [
+          "Mechanical engineering",
+          "Mechatronics",
+          "Industry 4.0",
+          "Presentation",
+          "MS Office",
+          "Customer orientation"
+        ],
+        "workMode": "On-site",
+        "jobId": "744000135640579",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Bosch Group SmartRecruiters requisition 744000135640579 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "2637738",
+      "company": "KLA",
+      "role": "Software Engineer – System Integration",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Master's degree: 0 years; bachelor's route requires 2 years",
+      "postedDate": "2026-12-15",
+      "sourceName": "KLA Careers (Workday)",
+      "elig": "Master's-level degree with 0 years of related experience. The bachelor's route requires 2 years and is not treated as fresher-eligible for this batch.",
+      "desc": "Develop and integrate object-oriented semiconductor software with automated builds, testing and system-level engineering practices.",
+      "resp": [
+        "Develop and integrate object-oriented software components",
+        "Contribute to automated build, test and release pipelines",
+        "Apply algorithms, data structures and system-integration practices"
+      ],
+      "skills": [
+        "Java",
+        "C++",
+        "C#",
+        "Python",
+        "Object-oriented design",
+        "Continuous integration"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "KLA",
+        "role": "Software Engineer – System Integration",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Master's degree: 0 years; bachelor's route requires 2 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "KLA Careers (Workday)",
+        "desc": "Develop and integrate object-oriented semiconductor software with automated builds, testing and system-level engineering practices.",
+        "elig": "Master's-level degree with 0 years of related experience. The bachelor's route requires 2 years and is not treated as fresher-eligible for this batch.",
+        "resp": [
+          "Develop and integrate object-oriented software components",
+          "Contribute to automated build, test and release pipelines",
+          "Apply algorithms, data structures and system-integration practices"
+        ],
+        "skills": [
+          "Java",
+          "C++",
+          "C#",
+          "Python",
+          "Object-oriented design",
+          "Continuous integration"
+        ],
+        "workMode": "On-site",
+        "jobId": "2637738",
+        "postedDate": "2026-12-15"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official KLA Careers (Workday) requisition 2637738 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "20000396066",
+      "company": "Cognizant",
+      "role": "SPE-CX – Multi Channel Helpdesk",
+      "loc": "Gurugram, Haryana, India",
+      "apply": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
+      "slotType": "nonit",
+      "cat": "nonit",
+      "expYears": "Entry-level support role; no minimum professional experience stated",
+      "postedDate": "2026-12-17",
+      "sourceName": "Cognizant Careers",
+      "elig": "Strong spoken English, foundational interest in software or high-technology products, customer-service orientation and readiness for rotational shifts; no degree or graduation-year restriction is stated.",
+      "desc": "Support customers of software and high-technology organizations across phone, email, chat and other channels.",
+      "resp": [
+        "Handle customer interactions across voice and digital channels",
+        "Resolve basic to moderately complex product and account questions",
+        "Document cases, meet service levels and escalate when needed"
+      ],
+      "skills": [
+        "Spoken English",
+        "Customer service",
+        "Helpdesk tools",
+        "Documentation",
+        "Problem solving",
+        "Data privacy"
       ],
       "workMode": "Hybrid",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Academian",
-        "role": "Trainee Software Engineer",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://academian.keka.com/careers/jobdetails/174397",
-        "cat": "it",
-        "field": "it",
+        "company": "Cognizant",
+        "role": "SPE-CX – Multi Channel Helpdesk",
+        "loc": "Gurugram, Haryana, India",
+        "apply": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
+        "cat": "nonit",
+        "field": "nonit",
         "expType": "fresher",
-        "expYears": "Freshers; 0–1 year",
+        "expYears": "Entry-level support role; no minimum professional experience stated",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Academian Careers (Keka)",
-        "desc": "Assist with frontend and backend application development, REST APIs, databases, debugging and testing in Academian's education-technology team.",
-        "elig": "BE, BTech, BCA, MCA or equivalent in Computer Science, IT or a related discipline; academic, internship, personal-project or self-learning exposure is accepted.",
+        "sourceName": "Cognizant Careers",
+        "desc": "Support customers of software and high-technology organizations across phone, email, chat and other channels.",
+        "elig": "Strong spoken English, foundational interest in software or high-technology products, customer-service orientation and readiness for rotational shifts; no degree or graduation-year restriction is stated.",
         "resp": [
-          "Develop and maintain application features",
-          "Integrate REST APIs and perform database CRUD work",
-          "Debug, test and troubleshoot software"
+          "Handle customer interactions across voice and digital channels",
+          "Resolve basic to moderately complex product and account questions",
+          "Document cases, meet service levels and escalate when needed"
         ],
         "skills": [
-          "Java or JavaScript or Python",
-          "HTML/CSS",
-          "REST APIs",
-          "MySQL or PostgreSQL",
-          "Git",
-          "OOP",
-          "SDLC"
+          "Spoken English",
+          "Customer service",
+          "Helpdesk tools",
+          "Documentation",
+          "Problem solving",
+          "Data privacy"
         ],
         "workMode": "Hybrid",
-        "jobId": "174397",
+        "jobId": "20000396066",
         "postedDate": "2026-12-17"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Academian Careers (Keka) requisition 174397 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
+        "officialEvidence": "Exact official Cognizant Careers requisition 20000396066 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
     },
     {
-      "id": "2640853",
-      "company": "KLA",
-      "role": "Software Engineer",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/software-engineer_2640853",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Master's degree with 0 years related experience; bachelor's route requires 2 years",
-      "postedDate": "2026-12-17",
-      "sourceName": "KLA Careers (Workday)",
-      "elig": "Master's-level degree with 0 years of related work experience. Bachelor's-level applicants require 2 years and are not treated as freshers for this batch.",
-      "desc": "Develop, test and improve software features for KLA semiconductor inspection and analytics platforms with support from technical mentors.",
-      "resp": [
-        "Analyze requirements and design small software features",
-        "Develop and unit-test robust code",
-        "Identify technical risks and troubleshoot complex problems"
-      ],
-      "skills": [
-        "Software design",
-        "Unit testing",
-        "Algorithms",
-        "Data structures",
-        "Problem solving"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "KLA",
-        "role": "Software Engineer",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/software-engineer_2640853",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Master's degree with 0 years related experience; bachelor's route requires 2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "KLA Careers (Workday)",
-        "desc": "Develop, test and improve software features for KLA semiconductor inspection and analytics platforms with support from technical mentors.",
-        "elig": "Master's-level degree with 0 years of related work experience. Bachelor's-level applicants require 2 years and are not treated as freshers for this batch.",
-        "resp": [
-          "Analyze requirements and design small software features",
-          "Develop and unit-test robust code",
-          "Identify technical risks and troubleshoot complex problems"
-        ],
-        "skills": [
-          "Software design",
-          "Unit testing",
-          "Algorithms",
-          "Data structures",
-          "Problem solving"
-        ],
-        "workMode": "On-site",
-        "jobId": "2640853",
-        "postedDate": "2026-12-17"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official KLA Careers (Workday) requisition 2640853 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 429; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
-    },
-    {
-      "id": "1769679",
-      "company": "EY",
-      "role": "Associate Analyst – Tax Policy and Controversy",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://careers.ey.com/ey/job/Gurugram-Associate-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1466003933/",
+      "id": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
+      "company": "Weekday",
+      "role": "Talent Operations Associate",
+      "loc": "Remote, India",
+      "apply": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a",
       "slotType": "nonit",
       "cat": "nonit",
-      "expYears": "0–1 year",
-      "postedDate": "2026-12-14",
-      "sourceName": "EY Careers",
-      "elig": "Postgraduate qualification in Economics with 0–1 year of experience; research, analysis, writing and Microsoft Office skills expected.",
-      "desc": "Support EY India's tax policy and controversy work through economic research, policy analysis, data review and preparation of client-ready material.",
-      "resp": [
-        "Research tax and economic policy developments",
-        "Analyze data and prepare structured summaries",
-        "Support reports, presentations and client deliverables"
-      ],
-      "skills": [
-        "Economic research",
-        "Policy analysis",
-        "Excel",
-        "PowerPoint",
-        "Writing",
-        "Attention to detail"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "EY",
-        "role": "Associate Analyst – Tax Policy and Controversy",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://careers.ey.com/ey/job/Gurugram-Associate-Analyst-TAX-National-TAX-ITTS-Tax-Policy-and-Controversy-Gurgaon-HR-122003/1466003933/",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Support EY India's tax policy and controversy work through economic research, policy analysis, data review and preparation of client-ready material.",
-        "elig": "Postgraduate qualification in Economics with 0–1 year of experience; research, analysis, writing and Microsoft Office skills expected.",
-        "resp": [
-          "Research tax and economic policy developments",
-          "Analyze data and prepare structured summaries",
-          "Support reports, presentations and client deliverables"
-        ],
-        "skills": [
-          "Economic research",
-          "Policy analysis",
-          "Excel",
-          "PowerPoint",
-          "Writing",
-          "Attention to detail"
-        ],
-        "workMode": "On-site",
-        "jobId": "1769679",
-        "postedDate": "2026-12-14"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official EY Careers requisition 1769679 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
-    },
-    {
-      "id": "261009060",
-      "company": "Citi",
-      "role": "Services – Full Time Analyst, India, 2027",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Final-year graduate program; no professional-experience minimum",
-      "postedDate": "2026-12-16",
-      "sourceName": "Citi Careers",
-      "elig": "Final-year college students graduating between December 2026 and June 2027; all disciplines considered. Strong analytical, communication and Excel skills expected; preferred GPA 3.5 or above.",
-      "desc": "Join Citi's 2.5-year Services Analyst rotational program supporting market research, product commercialization, process improvement and client analytics.",
-      "resp": [
-        "Conduct market and industry research",
-        "Analyze client data and support business cases",
-        "Prepare reports and presentations for stakeholders"
-      ],
-      "skills": [
-        "Excel",
-        "PowerPoint",
-        "Analytics",
-        "Research",
-        "Communication",
-        "Financial services interest"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Citi",
-        "role": "Services – Full Time Analyst, India, 2027",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Final-year graduate program; no professional-experience minimum",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Citi Careers",
-        "desc": "Join Citi's 2.5-year Services Analyst rotational program supporting market research, product commercialization, process improvement and client analytics.",
-        "elig": "Final-year college students graduating between December 2026 and June 2027; all disciplines considered. Strong analytical, communication and Excel skills expected; preferred GPA 3.5 or above.",
-        "resp": [
-          "Conduct market and industry research",
-          "Analyze client data and support business cases",
-          "Prepare reports and presentations for stakeholders"
-        ],
-        "skills": [
-          "Excel",
-          "PowerPoint",
-          "Analytics",
-          "Research",
-          "Communication",
-          "Financial services interest"
-        ],
-        "workMode": "On-site",
-        "jobId": "261009060",
-        "postedDate": "2026-12-16"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Citi Careers requisition 261009060 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
-    },
-    {
-      "id": "8392302",
-      "company": "Cloudflare",
-      "role": "People Operations Intern (2026/2027 Batch Only)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship; prior full-time experience makes applicants ineligible under NAPS",
+      "expYears": "Fresh graduates or 0–1 year",
       "postedDate": "Not Specified",
-      "sourceName": "Cloudflare Greenhouse",
-      "elig": "Currently pursuing a full-time MBA fourth semester in HR or General Management, 2026/2027 batch. NAPS rules exclude applicants with prior full-time experience or an active PF/UAN account.",
-      "desc": "Six-month People Operations internship starting January 2027, covering employee experience, HR operations, payroll support, compliance and HR technology.",
+      "sourceName": "Weekday Careers (Lever)",
+      "elig": "Completed graduation with 0–1 year of experience; current college students are not eligible. Strong English, screening judgment and documentation skills required.",
+      "desc": "Support Weekday's internal recruiting operations by screening candidates, understanding role criteria and maintaining accurate hiring records.",
       "resp": [
-        "Support employee lifecycle and engagement programs",
-        "Assist payroll, benefits, onboarding and offboarding workflows",
-        "Contribute to compliance audits and people-data analysis"
+        "Understand hiring criteria before screening candidates",
+        "Conduct structured candidate conversations and follow-ups",
+        "Maintain clear screening notes and recruiting documentation"
       ],
       "skills": [
-        "People operations",
-        "Excel or Google Sheets",
-        "HR technology",
-        "Data analysis",
-        "Communication",
-        "AI tools"
+        "Recruiting operations",
+        "Candidate screening",
+        "English communication",
+        "Documentation",
+        "Attention to detail",
+        "Judgment"
       ],
-      "workMode": "Hybrid; 3 days in office",
-      "salary": "Not Disclosed",
+      "workMode": "Remote",
+      "salary": "₹10,000–₹25,000/month fixed; performance bonus ₹5,000–₹10,000/month, role-dependent",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 19 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Cloudflare",
-        "role": "People Operations Intern (2026/2027 Batch Only)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/cloudflare/jobs/8392302?gh_jid=8392302",
-        "cat": "internship",
-        "field": "internship",
+        "company": "Weekday",
+        "role": "Talent Operations Associate",
+        "loc": "Remote, India",
+        "apply": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a",
+        "cat": "nonit",
+        "field": "nonit",
         "expType": "fresher",
-        "expYears": "Internship; prior full-time experience makes applicants ineligible under NAPS",
-        "salary": "Not Disclosed",
+        "expYears": "Fresh graduates or 0–1 year",
+        "salary": "₹10,000–₹25,000/month fixed; performance bonus ₹5,000–₹10,000/month, role-dependent",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Cloudflare Greenhouse",
-        "desc": "Six-month People Operations internship starting January 2027, covering employee experience, HR operations, payroll support, compliance and HR technology.",
-        "elig": "Currently pursuing a full-time MBA fourth semester in HR or General Management, 2026/2027 batch. NAPS rules exclude applicants with prior full-time experience or an active PF/UAN account.",
+        "sourceName": "Weekday Careers (Lever)",
+        "desc": "Support Weekday's internal recruiting operations by screening candidates, understanding role criteria and maintaining accurate hiring records.",
+        "elig": "Completed graduation with 0–1 year of experience; current college students are not eligible. Strong English, screening judgment and documentation skills required.",
         "resp": [
-          "Support employee lifecycle and engagement programs",
-          "Assist payroll, benefits, onboarding and offboarding workflows",
-          "Contribute to compliance audits and people-data analysis"
+          "Understand hiring criteria before screening candidates",
+          "Conduct structured candidate conversations and follow-ups",
+          "Maintain clear screening notes and recruiting documentation"
         ],
         "skills": [
-          "People operations",
-          "Excel or Google Sheets",
-          "HR technology",
-          "Data analysis",
-          "Communication",
-          "AI tools"
+          "Recruiting operations",
+          "Candidate screening",
+          "English communication",
+          "Documentation",
+          "Attention to detail",
+          "Judgment"
         ],
-        "workMode": "Hybrid; 3 days in office",
-        "jobId": "8392302",
+        "workMode": "Remote",
+        "jobId": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-19T03:36:24.227Z",
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Cloudflare Greenhouse requisition 8392302 was reachable in discovery on 19 Dec 2026; no source-active flag is asserted by staging."
+        "officialEvidence": "Exact official Weekday Careers (Lever) requisition 69bc9e94-a6c5-4166-a50b-95dba61d763a was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "10627794",
+      "company": "Amazon",
+      "role": "SDE I Intern – University Talent Acquisition",
+      "loc": "Bengaluru / Chennai / Hyderabad / Delhi / Mumbai / Pune, India",
+      "apply": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Internship; no professional-experience minimum",
+      "postedDate": "2026-12-14",
+      "sourceName": "Amazon Jobs",
+      "elig": "Currently enrolled in a bachelor's or master's degree in Computer Science, Computer Engineering or a related field, graduating in 2028; must be available full-time for the six-month internship.",
+      "desc": "Join a 24–26 week in-person software-development internship between July and December 2027, building production software with Amazon engineering teams.",
+      "resp": [
+        "Design and code software for large-scale systems",
+        "Collaborate with engineers, managers and mentors",
+        "Test and deliver features in areas such as distributed systems, automation and security"
+      ],
+      "skills": [
+        "Programming",
+        "Data structures",
+        "Algorithms",
+        "Object-oriented design",
+        "Distributed systems",
+        "Problem solving"
+      ],
+      "workMode": "In-person",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Amazon",
+        "role": "SDE I Intern – University Talent Acquisition",
+        "loc": "Bengaluru / Chennai / Hyderabad / Delhi / Mumbai / Pune, India",
+        "apply": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "fresher",
+        "expYears": "Internship; no professional-experience minimum",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Amazon Jobs",
+        "desc": "Join a 24–26 week in-person software-development internship between July and December 2027, building production software with Amazon engineering teams.",
+        "elig": "Currently enrolled in a bachelor's or master's degree in Computer Science, Computer Engineering or a related field, graduating in 2028; must be available full-time for the six-month internship.",
+        "resp": [
+          "Design and code software for large-scale systems",
+          "Collaborate with engineers, managers and mentors",
+          "Test and deliver features in areas such as distributed systems, automation and security"
+        ],
+        "skills": [
+          "Programming",
+          "Data structures",
+          "Algorithms",
+          "Object-oriented design",
+          "Distributed systems",
+          "Problem solving"
+        ],
+        "workMode": "In-person",
+        "jobId": "10627794",
+        "postedDate": "2026-12-14"
       },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-19T03:36:41.415263+00:00"
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Amazon Jobs requisition 10627794 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
+    },
+    {
+      "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "company": "Paytm",
+      "role": "Talent Acquisition Intern – South Indian Languages",
+      "loc": "Remote, India",
+      "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "0–1 year; students and recent graduates",
+      "postedDate": "Not Specified",
+      "sourceName": "Paytm Careers (Lever)",
+      "elig": "Pursuing or recently completed a bachelor's or master's degree in HR, Business Administration or a related field; English plus fluent Malayalam, Tamil, Kannada or Telugu; immediate full-time availability for three months.",
+      "desc": "Support high-volume talent acquisition for Paytm through sourcing, localized outreach, candidate calls and screening documentation.",
+      "resp": [
+        "Source and contact candidates for frontline hiring needs",
+        "Conduct telephonic screening and maintain follow-up records",
+        "Use recruiting tools and AI-assisted workflows for outreach and notes"
+      ],
+      "skills": [
+        "Talent acquisition",
+        "South Indian language fluency",
+        "Candidate sourcing",
+        "Excel or Google Sheets",
+        "ATS tools",
+        "Communication"
+      ],
+      "workMode": "Remote",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Paytm",
+        "role": "Talent Acquisition Intern – South Indian Languages",
+        "loc": "Remote, India",
+        "apply": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+        "cat": "internship",
+        "field": "internship",
+        "expType": "fresher",
+        "expYears": "0–1 year; students and recent graduates",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Paytm Careers (Lever)",
+        "desc": "Support high-volume talent acquisition for Paytm through sourcing, localized outreach, candidate calls and screening documentation.",
+        "elig": "Pursuing or recently completed a bachelor's or master's degree in HR, Business Administration or a related field; English plus fluent Malayalam, Tamil, Kannada or Telugu; immediate full-time availability for three months.",
+        "resp": [
+          "Source and contact candidates for frontline hiring needs",
+          "Conduct telephonic screening and maintain follow-up records",
+          "Use recruiting tools and AI-assisted workflows for outreach and notes"
+        ],
+        "skills": [
+          "Talent acquisition",
+          "South Indian language fluency",
+          "Candidate sourcing",
+          "Excel or Google Sheets",
+          "ATS tools",
+          "Communication"
+        ],
+        "workMode": "Remote",
+        "jobId": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Paytm Careers (Lever) requisition 572e7bf8-6a5b-4393-b550-f66fa409fb02 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
+      }
     }
   ],
   "backup": [],
@@ -697,128 +742,72 @@
     },
     "watchlistCoverage": {
       "total": 87,
-      "visited": 26,
-      "notVisited": 61,
-      "blocked": 0
+      "visited": 27,
+      "notVisited": 60,
+      "blocked": 0,
+      "visitedEmployers": [
+        "Deloitte",
+        "KPMG",
+        "EY",
+        "PwC",
+        "Accenture",
+        "Cognizant",
+        "Capgemini",
+        "Amazon",
+        "Google",
+        "Oracle",
+        "SAP",
+        "Microsoft",
+        "Intel",
+        "NVIDIA",
+        "Qualcomm",
+        "Micron",
+        "HPE",
+        "Cisco",
+        "ServiceNow",
+        "IBM",
+        "NTT DATA",
+        "Dell",
+        "HP",
+        "Bosch",
+        "Siemens",
+        "Honeywell",
+        "Ericsson"
+      ]
     },
-    "watchlistEmployersStaged": 6,
-    "fallbackEmployersVisited": 13,
-    "fallbackEmployersStaged": 4,
+    "watchlistEmployersStaged": 7,
+    "fallbackEmployersVisited": 29,
+    "fallbackEmployersStaged": 3,
     "distinctEmployersStaged": 10,
-    "uniqueExactOfficialCandidateIdsFound": 26,
-    "duplicatePostingsExcluded": 6,
-    "sourceUnconfirmedOrExperiencedHeld": 8,
+    "uniqueExactOfficialCandidateIdsFound": 24,
+    "duplicatePostingsExcluded": 5,
+    "sourceUnconfirmedOrExperiencedHeld": 7,
     "expiredOrClosedExcluded": 2,
-    "ineligibleLocationExcluded": 2,
+    "ineligibleLocationExcluded": 1,
     "duplicateExclusions": [
-      "Qualcomm 3094023 — already published",
-      "Enterpret 7847134003 — already published",
-      "Merkle Science e663b69b-264a-4bd7-b04d-fb3c0a824a28 — already published",
-      "QAD 744000161996879 — already published",
-      "QAD 744000161284809 — already published",
-      "Hevo Data 993a3ed3-3014-432f-b0f4-28d300d58d9a — already published or previously reviewed"
+      "Capgemini 559285 — already published",
+      "Amazon 10454438 — already published",
+      "Fretron 743999812282138 — already published",
+      "Cisco 2031618 — already published",
+      "QAD 744000161284809 — already published"
     ],
     "heldCandidates": [
-      "Oracle 353825 — minimum 1–2+ years required",
-      "Google 127602843300307654 — minimum 1 year required",
-      "SuperApp 8859685002 — minimum 1–2 years professional experience",
-      "NVIDIA JR2030549 — zero-experience eligibility not established",
-      "DXC exact role checked — minimum 2+ years required",
-      "Capgemini exact role checked — minimum 5+ years required",
-      "PwC 197771WD — technical full-time classification could not be established safely",
-      "Amazon 10580008 — minimum 1+ years required"
+      "Deloitte — no fresh exact requisition with sufficient zero-experience eligibility evidence",
+      "KPMG — official portal results were generic or lacked a safe exact fresher route",
+      "Paytm Payments a253e209-4e22-40e0-bd3b-19a40c8c6e6e — exact role no longer confirmed in the current Lever inventory",
+      "Konecranes 744000167858339 — exact official inventory confirmation was not independently obtained",
+      "Arcesium 5232195007 — India eligibility/location not established",
+      "Bot Auto 5448119008 — India eligibility/location not established",
+      "Other surfaced experienced roles — minimum one or more years made them ineligible"
     ],
     "expiredOrClosedExclusions": [
-      "CommerceIQ 8217480003 — exact requisition redirected to an error/current-openings page",
-      "Fiserv apprenticeship checked — application window ended 18 Dec 2026"
+      "Rotork 744000167274689 — exact page states the job has expired",
+      "Medtronic R-802737 — application end date was 18 Dec 2026"
     ],
     "ineligibleExclusions": [
-      "Adobe R172083 — United States locations only",
-      "SingleStore 8205389 — United States location only"
+      "Micron 44532321 — exact requisition is in Singapore, not India"
     ],
-    "deloitteOutcome": "Deloitte: one fresh exact official internship route staged in Priority; public qualification details are sparse and remain subject to automated source/editorial preflight.",
+    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Priority is quota-complete at 6/2/2. Backup is empty because no additional evidence-safe, distinct-employer, deduplicated candidates were verified before staging; its 6/2/2 shortage is explicit and must not be padded."
-  },
-  "discoveryAudit": {
-    "priority": {
-      "size": 9,
-      "counts": {
-        "fresherIT": 4,
-        "nonIT": 2,
-        "training": 2,
-        "unclassified": 1
-      },
-      "shortfalls": {
-        "fresherIT": 2,
-        "nonIT": 0,
-        "training": 0
-      }
-    },
-    "backup": {
-      "size": 0,
-      "counts": {
-        "fresherIT": 0,
-        "nonIT": 0,
-        "training": 0,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 6,
-        "nonIT": 2,
-        "training": 2
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 9,
-    "duplicateExclusions": [
-      {
-        "id": "3094023",
-        "company": "Qualcomm",
-        "reason": "already_published",
-        "officialUrl": "https://qualcomm.wd12.myworkdayjobs.com/en-US/External/job/XMLNAME-2027-Campus-Hire-Associate-Engineer-SW_3094023"
-      },
-      {
-        "id": "7847134003",
-        "company": "Enterpret",
-        "reason": "already_published",
-        "officialUrl": "https://job-boards.greenhouse.io/enterpret/jobs/7847134003"
-      },
-      {
-        "id": "e663b69b-264a-4bd7-b04d-fb3c0a824a28",
-        "company": "Merkle Science",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28"
-      },
-      {
-        "id": "744000161996879",
-        "company": "QAD",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/QADInc/744000161996879"
-      },
-      {
-        "id": "744000161284809",
-        "company": "QAD",
-        "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/qadinc/744000161284809"
-      },
-      {
-        "id": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
-        "company": "Hevo Data",
-        "reason": "already_published_or_reviewed",
-        "officialUrl": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
-      },
-      {
-        "id": "2031618",
-        "company": "Cisco",
-        "reason": "already_published",
-        "officialUrl": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2"
-      }
-    ],
-    "excludedCount": 7,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
