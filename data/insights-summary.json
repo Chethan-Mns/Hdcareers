@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "19 December 2026",
-  "active": 330,
+  "verifiedThrough": "20 December 2026",
+  "active": 331,
   "employers": 203,
-  "freshers": 313,
+  "freshers": 314,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 110
+      "count": 111
     },
     {
       "label": "Mumbai",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 110
+      "count": 111
     },
     {
       "city": "Mumbai",
@@ -225,7 +225,7 @@
     },
     {
       "label": "Problem solving",
-      "count": 26
+      "count": 27
     },
     {
       "label": "Git",
@@ -259,7 +259,7 @@
   "categories": [
     {
       "label": "it",
-      "count": 162
+      "count": 163
     },
     {
       "label": "nonit",
@@ -542,6 +542,10 @@
     {
       "date": "2026-12-19",
       "count": 2
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1
     }
   ]
 }
