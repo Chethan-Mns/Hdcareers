@@ -1301,13 +1301,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/oracle-software-developer-engineer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "50577114699",
       "at": "2026-12-20T03:45:24.241430+00:00",
       "telegramMessageId": 836,
       "telegramDeliveredAt": "2026-12-20T03:45:22.314469+00:00",
       "telegramDateIst": "2026-12-20",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqDY7fAyFuiOG8-14MBq53kiM_y2g-Aqs",
+      "acceptedAt": "2026-12-20T03:45:32.135967+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
