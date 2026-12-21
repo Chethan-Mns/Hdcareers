@@ -1,36 +1,241 @@
 {
-  "batchId": "2026-12-20-daily-fresher-auto-20261220034100",
-  "generatedAt": "2026-12-20T03:41:00.287Z",
-  "updatedAt": "2026-12-20T03:43:23.583Z",
+  "batchId": "2026-12-21-daily-fresher-auto-20261221090040",
+  "generatedAt": "2026-12-21T03:30:40.000Z",
+  "updatedAt": "2026-12-21T03:30:40.000Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
-  "policyVersion": "2026-11-28-owner-verified-auto-publish",
-  "sourcePolicy": "Fresh exact official employer or recognized ATS requisitions only; staged evidence is not a source-active assertion. Existing rank and verified-auto-publish workflows must independently verify availability, eligibility, content, duplicates and idempotency before selection.",
+  "policyVersion": "owner-verified-auto-publish-2026-11-28",
+  "sourcePolicy": "Fresh exact official requisitions only; staged as pending automated source availability, duplicate, editorial and idempotency preflight. No manual source-active assertion.",
   "priority": [
     {
-      "id": "352946",
-      "company": "Oracle",
-      "role": "Software Developer Engineer",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
+      "id": "10453457",
+      "company": "Amazon",
+      "role": "Software Development Engineer I – University Talent",
+      "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
+      "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–2 years (official experience band)",
-      "postedDate": "2026-12-05",
-      "sourceName": "Oracle Careers",
-      "elig": "Entry-level regular role open to applicants in the 0–2+ years band; English required. Visa or work-permit sponsorship is not available.",
-      "desc": "Implement and optimize components in distributed systems, including scalability, resilience, telemetry, testing and operational automation.",
+      "expYears": "New graduate; 2025 or 2026 graduation",
+      "postedDate": "Not Specified",
+      "sourceName": "Amazon Jobs",
+      "elig": "Bachelor's degree in Computer Science or a related field, graduating in 2025 or 2026; programming and data-structure fundamentals required.",
+      "desc": "Design, build and test scalable software services and features for Amazon products with an engineering team.",
       "resp": [
-        "Implement scoped distributed-system components under guidance",
-        "Build tests, telemetry, alerts and operational runbooks",
-        "Troubleshoot services and maintain automation or infrastructure-as-code scripts"
+        "Develop and test production software",
+        "Design scalable components and services",
+        "Collaborate on technical solutions and reviews"
       ],
       "skills": [
+        "Programming",
+        "Data structures",
+        "Algorithms",
+        "Object-oriented design",
+        "Problem solving"
+      ],
+      "workMode": "On-site / hybrid as assigned",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Amazon",
+        "role": "Software Development Engineer I – University Talent",
+        "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
+        "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "New graduate; 2025 or 2026 graduation",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Amazon Jobs",
+        "desc": "Design, build and test scalable software services and features for Amazon products with an engineering team.",
+        "elig": "Bachelor's degree in Computer Science or a related field, graduating in 2025 or 2026; programming and data-structure fundamentals required.",
+        "resp": [
+          "Develop and test production software",
+          "Design scalable components and services",
+          "Collaborate on technical solutions and reviews"
+        ],
+        "skills": [
+          "Programming",
+          "Data structures",
+          "Algorithms",
+          "Object-oriented design",
+          "Problem solving"
+        ],
+        "workMode": "On-site / hybrid as assigned",
+        "jobId": "10453457",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Amazon Jobs requisition 10453457 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "57912",
+      "company": "Cisco",
+      "role": "Software Engineer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://talentbridge.cisco.com/en/job/software-engineer-57912",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Entry level; no minimum professional experience stated",
+      "postedDate": "Not Specified",
+      "sourceName": "Cisco TalentBridge",
+      "elig": "Early-career applicant with a technical degree or equivalent foundation and software-development skills; exact posting is full-time and entry level.",
+      "desc": "Build and improve distributed-system software while collaborating with Cisco engineering teams.",
+      "resp": [
+        "Implement software components",
+        "Test and troubleshoot distributed services",
+        "Collaborate with engineers on design and delivery"
+      ],
+      "skills": [
+        "Software engineering",
         "Distributed systems",
-        "Performance testing",
-        "Reliability engineering",
-        "Telemetry",
+        "Programming",
+        "Testing",
+        "Problem solving"
+      ],
+      "workMode": "Hybrid",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Cisco",
+        "role": "Software Engineer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://talentbridge.cisco.com/en/job/software-engineer-57912",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Entry level; no minimum professional experience stated",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Cisco TalentBridge",
+        "desc": "Build and improve distributed-system software while collaborating with Cisco engineering teams.",
+        "elig": "Early-career applicant with a technical degree or equivalent foundation and software-development skills; exact posting is full-time and entry level.",
+        "resp": [
+          "Implement software components",
+          "Test and troubleshoot distributed services",
+          "Collaborate with engineers on design and delivery"
+        ],
+        "skills": [
+          "Software engineering",
+          "Distributed systems",
+          "Programming",
+          "Testing",
+          "Problem solving"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "57912",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Cisco TalentBridge requisition 57912 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "R000163861",
+      "company": "Procter & Gamble",
+      "role": "Data Engineer",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Fresh graduate or early-career professional",
+      "postedDate": "2026-12-03",
+      "sourceName": "P&G Careers (Workday)",
+      "elig": "Bachelor's degree in Computer Science, Engineering, IT or a related technical field, or equivalent practical experience; fresh graduates are explicitly eligible.",
+      "desc": "Support development, testing and operation of Python, SQL and Azure data applications and pipelines.",
+      "resp": [
+        "Write and test Python and SQL",
+        "Assist with Spark, Databricks and Azure data pipelines",
+        "Investigate data-quality and application issues"
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Data pipelines",
+        "Git",
+        "Testing"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Procter & Gamble",
+        "role": "Data Engineer",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Fresh graduate or early-career professional",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "P&G Careers (Workday)",
+        "desc": "Support development, testing and operation of Python, SQL and Azure data applications and pipelines.",
+        "elig": "Bachelor's degree in Computer Science, Engineering, IT or a related technical field, or equivalent practical experience; fresh graduates are explicitly eligible.",
+        "resp": [
+          "Write and test Python and SQL",
+          "Assist with Spark, Databricks and Azure data pipelines",
+          "Investigate data-quality and application issues"
+        ],
+        "skills": [
+          "Python",
+          "SQL",
+          "Azure",
+          "Data pipelines",
+          "Git",
+          "Testing"
+        ],
+        "workMode": "On-site",
+        "jobId": "R000163861",
+        "postedDate": "2026-12-03"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official P&G Careers (Workday) requisition R000163861 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "JR116010",
+      "company": "Micron Technology",
+      "role": "India Campus Engineering Opportunities",
+      "loc": "Hyderabad, Telangana, India",
+      "apply": "https://careers.micron.com/careers/apply?domain=micron.com&pid=45150962",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Campus / new graduate opportunity",
+      "postedDate": "Not Specified",
+      "sourceName": "Micron Careers",
+      "elig": "India campus engineering applicants in relevant engineering disciplines; the exact campus requisition covers firmware, core design and process-control engineering teams.",
+      "desc": "Join an India campus engineering team working on firmware, memory design, process controls, automation or semiconductor technology.",
+      "resp": [
+        "Contribute to engineering design or firmware work",
+        "Support validation, automation and process improvement",
+        "Collaborate with cross-functional engineering teams"
+      ],
+      "skills": [
+        "Engineering fundamentals",
+        "Firmware or digital design",
         "Automation",
+        "Data analysis",
         "Problem solving"
       ],
       "workMode": "On-site",
@@ -38,231 +243,148 @@
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Oracle",
-        "role": "Software Developer Engineer",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.oracle.com/en/sites/jobsearch/job/352946",
+        "company": "Micron Technology",
+        "role": "India Campus Engineering Opportunities",
+        "loc": "Hyderabad, Telangana, India",
+        "apply": "https://careers.micron.com/careers/apply?domain=micron.com&pid=45150962",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "0–2 years (official experience band)",
+        "expYears": "Campus / new graduate opportunity",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Oracle Careers",
-        "desc": "Implement and optimize components in distributed systems, including scalability, resilience, telemetry, testing and operational automation.",
-        "elig": "Entry-level regular role open to applicants in the 0–2+ years band; English required. Visa or work-permit sponsorship is not available.",
+        "sourceName": "Micron Careers",
+        "desc": "Join an India campus engineering team working on firmware, memory design, process controls, automation or semiconductor technology.",
+        "elig": "India campus engineering applicants in relevant engineering disciplines; the exact campus requisition covers firmware, core design and process-control engineering teams.",
         "resp": [
-          "Implement scoped distributed-system components under guidance",
-          "Build tests, telemetry, alerts and operational runbooks",
-          "Troubleshoot services and maintain automation or infrastructure-as-code scripts"
+          "Contribute to engineering design or firmware work",
+          "Support validation, automation and process improvement",
+          "Collaborate with cross-functional engineering teams"
         ],
         "skills": [
-          "Distributed systems",
-          "Performance testing",
-          "Reliability engineering",
-          "Telemetry",
+          "Engineering fundamentals",
+          "Firmware or digital design",
           "Automation",
+          "Data analysis",
           "Problem solving"
         ],
         "workMode": "On-site",
-        "jobId": "352946",
-        "postedDate": "2026-12-05"
+        "jobId": "JR116010",
+        "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Oracle Careers requisition 352946 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
+        "officialEvidence": "Exact official Micron Careers requisition JR116010 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
     },
     {
-      "id": "JR2020484",
-      "company": "NVIDIA",
-      "role": "ASIC Verification Engineer",
-      "loc": "Hyderabad / Bengaluru, India",
-      "apply": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/ASIC-Verification-Engineer_JR2020484",
+      "id": "42983",
+      "company": "Nokia",
+      "role": "Fiber Growth – Embedded C/C++ Software Developer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42983",
       "slotType": "it",
       "cat": "it",
-      "expYears": "0–2 years",
-      "postedDate": "Not Specified",
-      "sourceName": "NVIDIA Careers (Workday)",
-      "elig": "BS or MS in Computer Science, Electronics Engineering or equivalent experience, with 0–2 years of experience; C, C++ and Python skills expected.",
-      "desc": "Build verification infrastructure, bare-metal boot tools and CPU, GPU and SoC test frameworks across simulation, emulation, FPGA and silicon.",
+      "expYears": "Graduate / entry level",
+      "postedDate": "2026-12-18",
+      "sourceName": "Nokia Careers",
+      "elig": "Bachelor's degree; the official requisition is classified Graduate/Entry Level and regular full-time.",
+      "desc": "Develop embedded C/C++ software for fiber access products in Nokia's applied R&D organization.",
       "resp": [
-        "Develop SoC verification tools and reusable test frameworks",
-        "Support pre-silicon simulation and silicon bring-up tooling",
-        "Work with boot, security, DMA, interrupts and device-level architecture"
+        "Develop and maintain embedded software",
+        "Test and debug product functionality",
+        "Collaborate with applied R&D teams"
       ],
       "skills": [
         "C",
         "C++",
-        "Python",
-        "SoC architecture",
-        "Device drivers",
-        "Verification"
+        "Embedded systems",
+        "Debugging",
+        "Telecommunications"
+      ],
+      "workMode": "Hybrid",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Nokia",
+        "role": "Fiber Growth – Embedded C/C++ Software Developer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42983",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Graduate / entry level",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Nokia Careers",
+        "desc": "Develop embedded C/C++ software for fiber access products in Nokia's applied R&D organization.",
+        "elig": "Bachelor's degree; the official requisition is classified Graduate/Entry Level and regular full-time.",
+        "resp": [
+          "Develop and maintain embedded software",
+          "Test and debug product functionality",
+          "Collaborate with applied R&D teams"
+        ],
+        "skills": [
+          "C",
+          "C++",
+          "Embedded systems",
+          "Debugging",
+          "Telecommunications"
+        ],
+        "workMode": "Hybrid",
+        "jobId": "42983",
+        "postedDate": "2026-12-18"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Nokia Careers requisition 42983 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "grapecity-trainee-associate-software-engineer",
+      "company": "GrapeCity India",
+      "role": "Trainee / Associate Software Engineer",
+      "loc": "Noida, Uttar Pradesh, India",
+      "apply": "https://www.grapecity.global/careers/trainee-associate-software-engineer/",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Fresher",
+      "postedDate": "Not Specified",
+      "sourceName": "GrapeCity Careers",
+      "elig": "Degree in Computer Science or IT; working knowledge of C# or JavaScript and hands-on exposure through an internship or personal project.",
+      "desc": "Learn GrapeCity's product stack, implement maintainable features, debug issues and contribute to application testing.",
+      "resp": [
+        "Implement and test application code",
+        "Debug technical problems",
+        "Fix bugs and develop features"
+      ],
+      "skills": [
+        "C# or JavaScript",
+        "Algorithms",
+        "Debugging",
+        "Software testing",
+        "Communication"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "NVIDIA",
-        "role": "ASIC Verification Engineer",
-        "loc": "Hyderabad / Bengaluru, India",
-        "apply": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/ASIC-Verification-Engineer_JR2020484",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "NVIDIA Careers (Workday)",
-        "desc": "Build verification infrastructure, bare-metal boot tools and CPU, GPU and SoC test frameworks across simulation, emulation, FPGA and silicon.",
-        "elig": "BS or MS in Computer Science, Electronics Engineering or equivalent experience, with 0–2 years of experience; C, C++ and Python skills expected.",
-        "resp": [
-          "Develop SoC verification tools and reusable test frameworks",
-          "Support pre-silicon simulation and silicon bring-up tooling",
-          "Work with boot, security, DMA, interrupts and device-level architecture"
-        ],
-        "skills": [
-          "C",
-          "C++",
-          "Python",
-          "SoC architecture",
-          "Device drivers",
-          "Verification"
-        ],
-        "workMode": "On-site",
-        "jobId": "JR2020484",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official NVIDIA Careers (Workday) requisition JR2020484 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "HTTP 429; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
-    },
-    {
-      "id": "3166324",
-      "company": "HP",
-      "role": "Field Technical Support Associate",
-      "loc": "Mumbai / Pune, Maharashtra, India",
-      "apply": "https://apply.hp.com/careers/job/43225206?domain=hp.com",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Typically 0–2 years",
-      "postedDate": "2026-09-01",
-      "sourceName": "HP Careers",
-      "elig": "Higher Secondary education, GED, commensurate work experience or demonstrated competence; typically 0–2 years in customer or technical support-related work.",
-      "desc": "Install, maintain and repair customer equipment while diagnosing IT infrastructure issues and documenting service work.",
-      "resp": [
-        "Install, maintain and repair customer equipment",
-        "Troubleshoot enterprise systems, servers, storage and networking",
-        "Maintain work orders, inventory and technical documentation"
-      ],
-      "skills": [
-        "Technical support",
-        "Operating systems",
-        "Networking",
-        "Customer support",
-        "Field service",
-        "Documentation"
-      ],
-      "workMode": "Flex / field-based",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "HP",
-        "role": "Field Technical Support Associate",
-        "loc": "Mumbai / Pune, Maharashtra, India",
-        "apply": "https://apply.hp.com/careers/job/43225206?domain=hp.com",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Typically 0–2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "HP Careers",
-        "desc": "Install, maintain and repair customer equipment while diagnosing IT infrastructure issues and documenting service work.",
-        "elig": "Higher Secondary education, GED, commensurate work experience or demonstrated competence; typically 0–2 years in customer or technical support-related work.",
-        "resp": [
-          "Install, maintain and repair customer equipment",
-          "Troubleshoot enterprise systems, servers, storage and networking",
-          "Maintain work orders, inventory and technical documentation"
-        ],
-        "skills": [
-          "Technical support",
-          "Operating systems",
-          "Networking",
-          "Customer support",
-          "Field service",
-          "Documentation"
-        ],
-        "workMode": "Flex / field-based",
-        "jobId": "3166324",
-        "postedDate": "2026-09-01"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official HP Careers requisition 3166324 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
-    },
-    {
-      "id": "45709",
-      "company": "Guidehouse",
-      "role": "Junior Service Desk Engineer",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://guidehouse.wd1.myworkdayjobs.com/external/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Fresher",
-      "postedDate": "2026-12-17",
-      "sourceName": "Guidehouse Careers (Workday)",
-      "elig": "Engineering or Science graduate, or equivalent qualification; explicitly marked Fresher. Must be ready for rotational 24/7 shifts.",
-      "desc": "Provide first-level IT support to global users through calls, chats and tickets, resolving common desktop and application issues.",
-      "resp": [
-        "Log and manage incidents and service requests against SLAs",
-        "Troubleshoot Windows, Office, email, connectivity and peripherals",
-        "Document solutions and escalate complex incidents"
-      ],
-      "skills": [
-        "Service desk",
-        "Windows",
-        "Microsoft Office",
-        "Ticketing systems",
-        "Troubleshooting",
-        "Communication"
-      ],
-      "workMode": "On-site / rotational shifts",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Guidehouse",
-        "role": "Junior Service Desk Engineer",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://guidehouse.wd1.myworkdayjobs.com/external/job/IN---Chennai/Junior-Service-Desk-Engineer_45709",
+        "company": "GrapeCity India",
+        "role": "Trainee / Associate Software Engineer",
+        "loc": "Noida, Uttar Pradesh, India",
+        "apply": "https://www.grapecity.global/careers/trainee-associate-software-engineer/",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
@@ -270,253 +392,302 @@
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Guidehouse Careers (Workday)",
-        "desc": "Provide first-level IT support to global users through calls, chats and tickets, resolving common desktop and application issues.",
-        "elig": "Engineering or Science graduate, or equivalent qualification; explicitly marked Fresher. Must be ready for rotational 24/7 shifts.",
+        "sourceName": "GrapeCity Careers",
+        "desc": "Learn GrapeCity's product stack, implement maintainable features, debug issues and contribute to application testing.",
+        "elig": "Degree in Computer Science or IT; working knowledge of C# or JavaScript and hands-on exposure through an internship or personal project.",
         "resp": [
-          "Log and manage incidents and service requests against SLAs",
-          "Troubleshoot Windows, Office, email, connectivity and peripherals",
-          "Document solutions and escalate complex incidents"
+          "Implement and test application code",
+          "Debug technical problems",
+          "Fix bugs and develop features"
         ],
         "skills": [
-          "Service desk",
-          "Windows",
-          "Microsoft Office",
-          "Ticketing systems",
-          "Troubleshooting",
+          "C# or JavaScript",
+          "Algorithms",
+          "Debugging",
+          "Software testing",
           "Communication"
         ],
-        "workMode": "On-site / rotational shifts",
-        "jobId": "45709",
-        "postedDate": "2026-12-17"
+        "workMode": "On-site",
+        "jobId": "grapecity-trainee-associate-software-engineer",
+        "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Guidehouse Careers (Workday) requisition 45709 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
+        "officialEvidence": "Exact official GrapeCity Careers requisition grapecity-trainee-associate-software-engineer was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
     },
     {
-      "id": "2637738",
-      "company": "KLA",
-      "role": "Software Engineer – System Integration",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Master's degree: 0 years; bachelor's route requires 2 years",
-      "postedDate": "2026-12-15",
-      "sourceName": "KLA Careers (Workday)",
-      "elig": "Master's-level degree with 0 years of related experience. The bachelor's route requires 2 years and is not treated as fresher-eligible for this batch.",
-      "desc": "Develop and integrate object-oriented semiconductor software with automated builds, testing and system-level engineering practices.",
+      "id": "AIOC-S01675414",
+      "company": "Accenture",
+      "role": "Procure to Pay Operations New Associate",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675414_en",
+      "slotType": "nonit",
+      "cat": "nonit",
+      "expYears": "0–1 year",
+      "postedDate": "Not Specified",
+      "sourceName": "Accenture Careers",
+      "elig": "BCom or MCom graduate with 0–1 year of experience; entry-level Procure-to-Pay operations role.",
+      "desc": "Process and support procure-to-pay transactions, reconciliations, documentation and issue resolution in an operations team.",
       "resp": [
-        "Develop and integrate object-oriented software components",
-        "Contribute to automated build, test and release pipelines",
-        "Apply algorithms, data structures and system-integration practices"
+        "Process accounts-payable transactions",
+        "Perform reconciliations and documentation",
+        "Resolve routine vendor or payment queries"
       ],
       "skills": [
-        "Java",
-        "C++",
-        "C#",
-        "Python",
-        "Object-oriented design",
-        "Continuous integration"
+        "Accounts payable",
+        "Procure to pay",
+        "Reconciliation",
+        "Excel",
+        "Communication"
+      ],
+      "workMode": "On-site / hybrid as assigned",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Accenture",
+        "role": "Procure to Pay Operations New Associate",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675414_en",
+        "cat": "nonit",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "0–1 year",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Accenture Careers",
+        "desc": "Process and support procure-to-pay transactions, reconciliations, documentation and issue resolution in an operations team.",
+        "elig": "BCom or MCom graduate with 0–1 year of experience; entry-level Procure-to-Pay operations role.",
+        "resp": [
+          "Process accounts-payable transactions",
+          "Perform reconciliations and documentation",
+          "Resolve routine vendor or payment queries"
+        ],
+        "skills": [
+          "Accounts payable",
+          "Procure to pay",
+          "Reconciliation",
+          "Excel",
+          "Communication"
+        ],
+        "workMode": "On-site / hybrid as assigned",
+        "jobId": "AIOC-S01675414",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Accenture Careers requisition AIOC-S01675414 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "504565",
+      "company": "Capgemini",
+      "role": "Associate Business Advisor – Insurance Customer Support",
+      "loc": "Noida / Bengaluru, India",
+      "apply": "https://careers.capgemini.com/job/Noida-Associate-Business-Advisor-Noida-Bangalore-0-3-Years/1462092433/",
+      "slotType": "nonit",
+      "cat": "nonit",
+      "expYears": "Freshers considered; 0–3 years",
+      "postedDate": "2026-12-01",
+      "sourceName": "Capgemini Careers",
+      "elig": "Freshers with excellent English communication are explicitly considered; customer-service, contact-centre or insurance exposure is helpful but not mandatory.",
+      "desc": "Support insurance customers across phone, email or chat and coordinate accurate policy, payment and claim-status responses.",
+      "resp": [
+        "Handle customer interactions",
+        "Provide policy and claim information",
+        "Maintain CRM records and coordinate issue resolution"
+      ],
+      "skills": [
+        "Customer service",
+        "English communication",
+        "CRM",
+        "Problem solving",
+        "Documentation"
+      ],
+      "workMode": "On-site / hybrid as assigned",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Capgemini",
+        "role": "Associate Business Advisor – Insurance Customer Support",
+        "loc": "Noida / Bengaluru, India",
+        "apply": "https://careers.capgemini.com/job/Noida-Associate-Business-Advisor-Noida-Bangalore-0-3-Years/1462092433/",
+        "cat": "nonit",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "Freshers considered; 0–3 years",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Capgemini Careers",
+        "desc": "Support insurance customers across phone, email or chat and coordinate accurate policy, payment and claim-status responses.",
+        "elig": "Freshers with excellent English communication are explicitly considered; customer-service, contact-centre or insurance exposure is helpful but not mandatory.",
+        "resp": [
+          "Handle customer interactions",
+          "Provide policy and claim information",
+          "Maintain CRM records and coordinate issue resolution"
+        ],
+        "skills": [
+          "Customer service",
+          "English communication",
+          "CRM",
+          "Problem solving",
+          "Documentation"
+        ],
+        "workMode": "On-site / hybrid as assigned",
+        "jobId": "504565",
+        "postedDate": "2026-12-01"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Capgemini Careers requisition 504565 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "62503544",
+      "company": "Deloitte",
+      "role": "Intern – Income Tax Laws, Business Tax",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Internship; graduate fresher with no prior experience accepted",
+      "postedDate": "2026-12-19",
+      "sourceName": "Deloitte South Asia Careers",
+      "elig": "Graduate fresher; BCom or BBM background and basic knowledge of US individual income-tax Form 1040 are relevant. Role works US shifts.",
+      "desc": "Support Deloitte Business Tax work involving US individual income-tax law, return preparation and related documentation.",
+      "resp": [
+        "Assist with individual tax return work",
+        "Apply basic US income-tax concepts",
+        "Prepare accurate supporting documentation"
+      ],
+      "skills": [
+        "Income tax",
+        "Form 1040 basics",
+        "Accounting",
+        "Attention to detail",
+        "Communication"
+      ],
+      "workMode": "On-site / US shifts",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Deloitte",
+        "role": "Intern – Income Tax Laws, Business Tax",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/",
+        "cat": "internship",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "Internship; graduate fresher with no prior experience accepted",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Deloitte South Asia Careers",
+        "desc": "Support Deloitte Business Tax work involving US individual income-tax law, return preparation and related documentation.",
+        "elig": "Graduate fresher; BCom or BBM background and basic knowledge of US individual income-tax Form 1040 are relevant. Role works US shifts.",
+        "resp": [
+          "Assist with individual tax return work",
+          "Apply basic US income-tax concepts",
+          "Prepare accurate supporting documentation"
+        ],
+        "skills": [
+          "Income tax",
+          "Form 1040 basics",
+          "Accounting",
+          "Attention to detail",
+          "Communication"
+        ],
+        "workMode": "On-site / US shifts",
+        "jobId": "62503544",
+        "postedDate": "2026-12-19"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Deloitte South Asia Careers requisition 62503544 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "R4050957",
+      "company": "GE HealthCare",
+      "role": "Graduate Engineer Trainee – Supplier Delivery",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://careers.gehealthcare.com/global/en/job/R4050957/Graduate-Engineer-Trainee",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Recent graduate or up to 1 year of internship/industrial experience",
+      "postedDate": "Not Specified",
+      "sourceName": "GE HealthCare Careers",
+      "elig": "Bachelor's degree in Mechanical, Electrical, Electronics, Medical Electronics or Biomedical Engineering; recent graduates and applicants with up to one year of relevant internship or industrial experience.",
+      "desc": "Support supplier delivery performance, risk mitigation and continuous improvement across manufacturing and supply-chain teams.",
+      "resp": [
+        "Track supplier delivery performance",
+        "Support root-cause and corrective-action work",
+        "Analyze risks and report improvement metrics"
+      ],
+      "skills": [
+        "Supply chain",
+        "Data analysis",
+        "Problem solving",
+        "Supplier coordination",
+        "Microsoft Office"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "KLA",
-        "role": "Software Engineer – System Integration",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Master's degree: 0 years; bachelor's route requires 2 years",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "KLA Careers (Workday)",
-        "desc": "Develop and integrate object-oriented semiconductor software with automated builds, testing and system-level engineering practices.",
-        "elig": "Master's-level degree with 0 years of related experience. The bachelor's route requires 2 years and is not treated as fresher-eligible for this batch.",
-        "resp": [
-          "Develop and integrate object-oriented software components",
-          "Contribute to automated build, test and release pipelines",
-          "Apply algorithms, data structures and system-integration practices"
-        ],
-        "skills": [
-          "Java",
-          "C++",
-          "C#",
-          "Python",
-          "Object-oriented design",
-          "Continuous integration"
-        ],
-        "workMode": "On-site",
-        "jobId": "2637738",
-        "postedDate": "2026-12-15"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official KLA Careers (Workday) requisition 2637738 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
-    },
-    {
-      "id": "20000396066",
-      "company": "Cognizant",
-      "role": "SPE-CX – Multi Channel Helpdesk",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Entry-level support role; no minimum professional experience stated",
-      "postedDate": "2026-12-17",
-      "sourceName": "Cognizant Careers",
-      "elig": "Strong spoken English, foundational interest in software or high-technology products, customer-service orientation and readiness for rotational shifts; no degree or graduation-year restriction is stated.",
-      "desc": "Support customers of software and high-technology organizations across phone, email, chat and other channels.",
-      "resp": [
-        "Handle customer interactions across voice and digital channels",
-        "Resolve basic to moderately complex product and account questions",
-        "Document cases, meet service levels and escalate when needed"
-      ],
-      "skills": [
-        "Spoken English",
-        "Customer service",
-        "Helpdesk tools",
-        "Documentation",
-        "Problem solving",
-        "Data privacy"
-      ],
-      "workMode": "Hybrid",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Cognizant",
-        "role": "SPE-CX – Multi Channel Helpdesk",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://careers.cognizant.com/global-en/jobs/20000396066/spe-cx-multi-channel-helpdesk/",
-        "cat": "nonit",
+        "company": "GE HealthCare",
+        "role": "Graduate Engineer Trainee – Supplier Delivery",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://careers.gehealthcare.com/global/en/job/R4050957/Graduate-Engineer-Trainee",
+        "cat": "internship",
         "field": "nonit",
         "expType": "fresher",
-        "expYears": "Entry-level support role; no minimum professional experience stated",
+        "expYears": "Recent graduate or up to 1 year of internship/industrial experience",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Cognizant Careers",
-        "desc": "Support customers of software and high-technology organizations across phone, email, chat and other channels.",
-        "elig": "Strong spoken English, foundational interest in software or high-technology products, customer-service orientation and readiness for rotational shifts; no degree or graduation-year restriction is stated.",
+        "sourceName": "GE HealthCare Careers",
+        "desc": "Support supplier delivery performance, risk mitigation and continuous improvement across manufacturing and supply-chain teams.",
+        "elig": "Bachelor's degree in Mechanical, Electrical, Electronics, Medical Electronics or Biomedical Engineering; recent graduates and applicants with up to one year of relevant internship or industrial experience.",
         "resp": [
-          "Handle customer interactions across voice and digital channels",
-          "Resolve basic to moderately complex product and account questions",
-          "Document cases, meet service levels and escalate when needed"
+          "Track supplier delivery performance",
+          "Support root-cause and corrective-action work",
+          "Analyze risks and report improvement metrics"
         ],
         "skills": [
-          "Spoken English",
-          "Customer service",
-          "Helpdesk tools",
-          "Documentation",
+          "Supply chain",
+          "Data analysis",
           "Problem solving",
-          "Data privacy"
+          "Supplier coordination",
+          "Microsoft Office"
         ],
-        "workMode": "Hybrid",
-        "jobId": "20000396066",
-        "postedDate": "2026-12-17"
+        "workMode": "On-site",
+        "jobId": "R4050957",
+        "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
+        "currentCheckAt": "2026-12-21T03:30:40.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Cognizant Careers requisition 20000396066 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
-    },
-    {
-      "id": "10627794",
-      "company": "Amazon",
-      "role": "SDE I Intern – University Talent Acquisition",
-      "loc": "Bengaluru / Chennai / Hyderabad / Delhi / Mumbai / Pune, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship; no professional-experience minimum",
-      "postedDate": "2026-12-14",
-      "sourceName": "Amazon Jobs",
-      "elig": "Currently enrolled in a bachelor's or master's degree in Computer Science, Computer Engineering or a related field, graduating in 2028; must be available full-time for the six-month internship.",
-      "desc": "Join a 24–26 week in-person software-development internship between July and December 2027, building production software with Amazon engineering teams.",
-      "resp": [
-        "Design and code software for large-scale systems",
-        "Collaborate with engineers, managers and mentors",
-        "Test and deliver features in areas such as distributed systems, automation and security"
-      ],
-      "skills": [
-        "Programming",
-        "Data structures",
-        "Algorithms",
-        "Object-oriented design",
-        "Distributed systems",
-        "Problem solving"
-      ],
-      "workMode": "In-person",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 20 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Amazon",
-        "role": "SDE I Intern – University Talent Acquisition",
-        "loc": "Bengaluru / Chennai / Hyderabad / Delhi / Mumbai / Pune, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
-        "cat": "internship",
-        "field": "internship",
-        "expType": "fresher",
-        "expYears": "Internship; no professional-experience minimum",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "Join a 24–26 week in-person software-development internship between July and December 2027, building production software with Amazon engineering teams.",
-        "elig": "Currently enrolled in a bachelor's or master's degree in Computer Science, Computer Engineering or a related field, graduating in 2028; must be available full-time for the six-month internship.",
-        "resp": [
-          "Design and code software for large-scale systems",
-          "Collaborate with engineers, managers and mentors",
-          "Test and deliver features in areas such as distributed systems, automation and security"
-        ],
-        "skills": [
-          "Programming",
-          "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "Distributed systems",
-          "Problem solving"
-        ],
-        "workMode": "In-person",
-        "jobId": "10627794",
-        "postedDate": "2026-12-14"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-20T03:41:00.287Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Amazon Jobs requisition 10627794 was present with role-specific eligibility/application evidence in discovery on 20 Dec 2026; no source-active flag is asserted by staging."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-20T03:43:43.608254+00:00"
+        "officialEvidence": "Exact official GE HealthCare Careers requisition R4050957 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
+      }
     }
   ],
   "backup": [],
@@ -553,8 +724,8 @@
     },
     "watchlistCoverage": {
       "total": 87,
-      "visited": 27,
-      "notVisited": 60,
+      "visited": 28,
+      "notVisited": 59,
       "blocked": 0,
       "visitedEmployers": [
         "Deloitte",
@@ -565,75 +736,75 @@
         "Cognizant",
         "Capgemini",
         "Amazon",
-        "Google",
         "Oracle",
         "SAP",
         "Microsoft",
-        "Intel",
-        "NVIDIA",
-        "Qualcomm",
-        "Micron",
-        "HPE",
-        "Cisco",
-        "ServiceNow",
         "IBM",
-        "NTT DATA",
-        "Dell",
-        "HP",
-        "Bosch",
+        "Cisco",
+        "Intel",
+        "Qualcomm",
+        "HPE",
+        "Micron",
+        "Nokia",
+        "Ericsson",
+        "Philips",
         "Siemens",
         "Honeywell",
-        "Ericsson"
+        "GEHC",
+        "Bosch",
+        "Walmart",
+        "Dell",
+        "PayPal",
+        "Mastercard"
       ]
     },
-    "watchlistEmployersStaged": 7,
-    "fallbackEmployersVisited": 29,
-    "fallbackEmployersStaged": 3,
+    "watchlistEmployersStaged": 8,
+    "fallbackEmployersVisited": 6,
+    "fallbackEmployersStaged": 2,
     "distinctEmployersStaged": 10,
-    "uniqueExactOfficialCandidateIdsFound": 24,
-    "duplicatePostingsExcluded": 5,
-    "sourceUnconfirmedOrExperiencedHeld": 7,
-    "expiredOrClosedExcluded": 2,
+    "uniqueExactOfficialCandidateIdsFound": 28,
+    "duplicatePostingsExcluded": 6,
+    "sourceUnconfirmedOrExperiencedHeld": 9,
+    "expiredOrClosedExcluded": 1,
     "ineligibleLocationExcluded": 1,
     "duplicateExclusions": [
-      "Capgemini 559285 — already published",
-      "Amazon 10454438 — already published",
-      "Fretron 743999812282138 — already published",
-      "Cisco 2031618 — already published",
-      "QAD 744000161284809 — already published"
+      "Cisco 2031618 — already published; replaced by distinct Cisco requisition 57912",
+      "Wayground bceb284f-56bd-48a1-9c46-dec05d28dc18 — previously auto-published",
+      "Micron JR112672 — already present in published jobs",
+      "Amazon 10623018 — previously reviewed/staged",
+      "Bosch 744000135640579 — already published",
+      "Cognizant 20000396066 — previously reviewed/staged"
     ],
     "heldCandidates": [
-      "Deloitte — no fresh exact requisition with sufficient zero-experience eligibility evidence",
-      "KPMG — official portal results were generic or lacked a safe exact fresher route",
-      "Paytm Payments a253e209-4e22-40e0-bd3b-19a40c8c6e6e — exact role no longer confirmed in the current Lever inventory",
-      "Konecranes 744000167858339 — exact official inventory confirmation was not independently obtained",
-      "Arcesium 5232195007 — India eligibility/location not established",
-      "Bot Auto 5448119008 — India eligibility/location not established",
-      "Other surfaced experienced roles — minimum one or more years made them ineligible"
+      "EY 1738729 and 1763018 — current official pages did not provide sufficiently explicit zero-experience evidence",
+      "Oracle 354715 — role text requires at least one year",
+      "Amazon 10624106 — minimum one year required",
+      "SAP 458688 — two to three years required",
+      "Nokia 42764 — up to three years but not explicit enough for zero-experience selection",
+      "Other surfaced roles with ambiguous or experienced-only requirements were held"
     ],
     "expiredOrClosedExclusions": [
-      "Rotork 744000167274689 — exact page states the job has expired",
-      "Medtronic R-802737 — application end date was 18 Dec 2026"
+      "Orange ICM-588462 — official page states the position has been filled"
     ],
     "ineligibleExclusions": [
-      "Micron 44532321 — exact requisition is in Singapore, not India"
+      "PwC 780224WD — location and degree requirements were not an attainable India match"
     ],
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
-    "note": "Priority is quota-complete at 6/2/2. Backup is empty because no additional evidence-safe, distinct-employer, deduplicated candidates were verified before staging; its 6/2/2 shortage is explicit and must not be padded."
+    "deloitteOutcome": "Deloitte: one new verified fresher-eligible role staged — 62503544, Intern – Income Tax Laws, Bengaluru",
+    "note": "Priority is quota-complete at 6/2/2. Backup is intentionally empty because another evidence-safe set of ten distinct employers was not verified before staging; no duplicate, ambiguous or experienced role was used to pad it."
   },
   "discoveryAudit": {
     "priority": {
-      "size": 7,
+      "size": 10,
       "counts": {
-        "fresherIT": 3,
-        "nonIT": 1,
-        "training": 1,
-        "unclassified": 2
+        "fresherIT": 6,
+        "nonIT": 2,
+        "training": 2,
+        "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 3,
-        "nonIT": 1,
-        "training": 1
+        "fresherIT": 0,
+        "nonIT": 0,
+        "training": 0
       }
     },
     "backup": {
@@ -654,29 +825,29 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 7,
+    "remaining": 10,
     "duplicateExclusions": [
       {
-        "id": "744000135640579",
-        "company": "Bosch Rexroth India",
+        "id": "2031618",
+        "company": "Cisco",
         "reason": "already_published",
-        "officialUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000135640579-in-bosch-rexroth-india-graduate-management-traninee-engineering-application"
+        "officialUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/Software-Engineer_2031618-2"
       },
       {
-        "id": "69bc9e94-a6c5-4166-a50b-95dba61d763a",
-        "company": "Weekday",
+        "id": "bceb284f-56bd-48a1-9c46-dec05d28dc18",
+        "company": "Wayground",
         "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/weekdayworks/69bc9e94-a6c5-4166-a50b-95dba61d763a"
+        "officialUrl": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18"
       },
       {
-        "id": "572e7bf8-6a5b-4393-b550-f66fa409fb02",
-        "company": "Paytm",
+        "id": "JR112672",
+        "company": "Micron Technology",
         "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02"
+        "officialUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Associate-Engineer--IT-Eng-System-Mgr_JR112672"
       }
     ],
-    "excludedCount": 3,
+    "excludedCount": 6,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "note": "Incomplete Backup is reported, never padded with duplicate or unverified jobs."
   }
 }
