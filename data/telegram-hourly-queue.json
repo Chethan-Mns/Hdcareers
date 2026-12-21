@@ -3181,8 +3181,11 @@
     {
       "page": "jobs/grapecity-india-trainee-associate-software-engineer.html",
       "batchId": "admin-50722027559",
-      "status": "pending",
-      "queuedAt": "2026-12-21T03:34:12.563135+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-21T03:34:12.563135+00:00",
+      "dueAt": "2026-12-21T03:34:12.563135+00:00",
+      "claimId": "50722027559",
+      "claimedAt": "2026-12-21T03:34:51.349420+00:00"
     }
   ]
 }
