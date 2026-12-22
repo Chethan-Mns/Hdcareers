@@ -1337,13 +1337,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/cloudsek-customer-threat-advisor-intern-offensive.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51024580232",
       "at": "2026-12-22T09:52:11.228416+00:00",
       "telegramMessageId": 839,
       "telegramDeliveredAt": "2026-12-22T09:52:09.605358+00:00",
       "telegramDateIst": "2026-12-22",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psrvk47swZSdFR8-1.sBq53kiM_y2g-Aq4",
+      "acceptedAt": "2026-12-22T09:52:18.730550+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
