@@ -1,586 +1,705 @@
 {
-  "batchId": "2026-12-21-daily-fresher-auto-20261221090040",
-  "generatedAt": "2026-12-21T03:30:40.000Z",
-  "updatedAt": "2026-12-21T03:30:40.000Z",
+  "batchId": "2026-12-22-daily-fresher-auto-20261222090601",
+  "generatedAt": "2026-12-22T03:36:01.000Z",
+  "updatedAt": "2026-12-22T03:36:01.000Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
-  "policyVersion": "owner-verified-auto-publish-2026-11-28",
-  "sourcePolicy": "Fresh exact official requisitions only; staged as pending automated source availability, duplicate, editorial and idempotency preflight. No manual source-active assertion.",
+  "policyVersion": "2026-11-28-owner-auto-publish-6-2-2",
+  "sourcePolicy": "Fresh exact official routes only; downstream rank and verified-auto-publish workflows independently recheck source availability, duplicates, editorial validity and idempotency.",
   "priority": [
     {
-      "id": "10453457",
-      "company": "Amazon",
-      "role": "Software Development Engineer I – University Talent",
-      "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-      "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
+      "id": "21fbe701-e71b-4f45-b865-a497a62a6482",
+      "company": "Hevo Data",
+      "role": "Associate SDE – Pune",
+      "loc": "Pune, Maharashtra, India",
+      "apply": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
       "slotType": "it",
       "cat": "it",
-      "expYears": "New graduate; 2025 or 2026 graduation",
+      "expYears": "Freshers; software-development exposure through internships or projects accepted",
       "postedDate": "Not Specified",
-      "sourceName": "Amazon Jobs",
-      "elig": "Bachelor's degree in Computer Science or a related field, graduating in 2025 or 2026; programming and data-structure fundamentals required.",
-      "desc": "Design, build and test scalable software services and features for Amazon products with an engineering team.",
+      "sourceName": "Hevo Data Lever",
+      "elig": "B.Tech in Computer Science or equivalent; object-oriented programming, data structures, algorithms, REST APIs and Java, TypeScript or Python.",
+      "desc": "Build SaaS data connectors, REST components and internal tools for Hevo's autonomous data-integration platform.",
       "resp": [
-        "Develop and test production software",
-        "Design scalable components and services",
-        "Collaborate on technical solutions and reviews"
+        "Implement and test SaaS connectors",
+        "Build REST API components and internal tools",
+        "Debug data-pipeline issues under mentorship"
       ],
       "skills": [
-        "Programming",
+        "Java, TypeScript or Python",
         "Data structures",
-        "Algorithms",
-        "Object-oriented design",
-        "Problem solving"
+        "REST APIs",
+        "Object-oriented programming",
+        "Debugging"
       ],
-      "workMode": "On-site / hybrid as assigned",
+      "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Amazon",
-        "role": "Software Development Engineer I – University Talent",
-        "loc": "Bengaluru / Hyderabad / Chennai / Delhi, India",
-        "apply": "https://www.amazon.jobs/en/jobs/10453457/software-dev-engineer-i-amazon-university-talent-acquisition",
+        "company": "Hevo Data",
+        "role": "Associate SDE – Pune",
+        "loc": "Pune, Maharashtra, India",
+        "apply": "https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "New graduate; 2025 or 2026 graduation",
+        "expYears": "Freshers; software-development exposure through internships or projects accepted",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Amazon Jobs",
-        "desc": "Design, build and test scalable software services and features for Amazon products with an engineering team.",
-        "elig": "Bachelor's degree in Computer Science or a related field, graduating in 2025 or 2026; programming and data-structure fundamentals required.",
+        "sourceName": "Hevo Data Lever",
+        "desc": "Build SaaS data connectors, REST components and internal tools for Hevo's autonomous data-integration platform.",
+        "elig": "B.Tech in Computer Science or equivalent; object-oriented programming, data structures, algorithms, REST APIs and Java, TypeScript or Python.",
         "resp": [
-          "Develop and test production software",
-          "Design scalable components and services",
-          "Collaborate on technical solutions and reviews"
+          "Implement and test SaaS connectors",
+          "Build REST API components and internal tools",
+          "Debug data-pipeline issues under mentorship"
         ],
         "skills": [
-          "Programming",
+          "Java, TypeScript or Python",
           "Data structures",
-          "Algorithms",
-          "Object-oriented design",
-          "Problem solving"
+          "REST APIs",
+          "Object-oriented programming",
+          "Debugging"
         ],
-        "workMode": "On-site / hybrid as assigned",
-        "jobId": "10453457",
+        "workMode": "On-site",
+        "jobId": "21fbe701-e71b-4f45-b865-a497a62a6482",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Amazon Jobs requisition 10453457 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Redirected source requires browser/ATS verification",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact Lever posting is live and explicitly invites freshers for the Pune full-time Associate SDE role. Staging does not assert source-active status."
+      }
     },
     {
-      "id": "R000163861",
-      "company": "Procter & Gamble",
-      "role": "Data Engineer",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
+      "id": "20224",
+      "company": "ACI Worldwide",
+      "role": "Associate Software Engineer",
+      "loc": "Bengaluru / Pune, India",
+      "apply": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224",
       "slotType": "it",
       "cat": "it",
-      "expYears": "Fresh graduate or early-career professional",
-      "postedDate": "2026-12-03",
-      "sourceName": "P&G Careers (Workday)",
-      "elig": "Bachelor's degree in Computer Science, Engineering, IT or a related technical field, or equivalent practical experience; fresh graduates are explicitly eligible.",
-      "desc": "Support development, testing and operation of Python, SQL and Azure data applications and pipelines.",
+      "expYears": "0–2 years; fresh graduates encouraged",
+      "postedDate": "2026-12-07",
+      "sourceName": "ACI Worldwide Careers",
+      "elig": "Bachelor's in Engineering, Computer Science or related field; fresh graduates and candidates with internships, academic or personal projects are encouraged.",
+      "desc": "Contribute to entry-level product development, testing, defect fixes and deployments in ACI's Core Engineering team.",
       "resp": [
-        "Write and test Python and SQL",
-        "Assist with Spark, Databricks and Azure data pipelines",
-        "Investigate data-quality and application issues"
+        "Develop assigned stories under senior guidance",
+        "Write unit tests and support code reviews",
+        "Investigate defects and assist deployments"
       ],
       "skills": [
-        "Python",
+        "Java",
         "SQL",
-        "Azure",
-        "Data pipelines",
+        "Data structures and algorithms",
         "Git",
-        "Testing"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Procter & Gamble",
-        "role": "Data Engineer",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Fresh graduate or early-career professional",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "P&G Careers (Workday)",
-        "desc": "Support development, testing and operation of Python, SQL and Azure data applications and pipelines.",
-        "elig": "Bachelor's degree in Computer Science, Engineering, IT or a related technical field, or equivalent practical experience; fresh graduates are explicitly eligible.",
-        "resp": [
-          "Write and test Python and SQL",
-          "Assist with Spark, Databricks and Azure data pipelines",
-          "Investigate data-quality and application issues"
-        ],
-        "skills": [
-          "Python",
-          "SQL",
-          "Azure",
-          "Data pipelines",
-          "Git",
-          "Testing"
-        ],
-        "workMode": "On-site",
-        "jobId": "R000163861",
-        "postedDate": "2026-12-03"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official P&G Careers (Workday) requisition R000163861 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
-    },
-    {
-      "id": "JR116010",
-      "company": "Micron Technology",
-      "role": "India Campus Engineering Opportunities",
-      "loc": "Hyderabad, Telangana, India",
-      "apply": "https://careers.micron.com/careers/apply?domain=micron.com&pid=45150962",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Campus / new graduate opportunity",
-      "postedDate": "Not Specified",
-      "sourceName": "Micron Careers",
-      "elig": "India campus engineering applicants in relevant engineering disciplines; the exact campus requisition covers firmware, core design and process-control engineering teams.",
-      "desc": "Join an India campus engineering team working on firmware, memory design, process controls, automation or semiconductor technology.",
-      "resp": [
-        "Contribute to engineering design or firmware work",
-        "Support validation, automation and process improvement",
-        "Collaborate with cross-functional engineering teams"
-      ],
-      "skills": [
-        "Engineering fundamentals",
-        "Firmware or digital design",
-        "Automation",
-        "Data analysis",
-        "Problem solving"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Micron Technology",
-        "role": "India Campus Engineering Opportunities",
-        "loc": "Hyderabad, Telangana, India",
-        "apply": "https://careers.micron.com/careers/apply?domain=micron.com&pid=45150962",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Campus / new graduate opportunity",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Micron Careers",
-        "desc": "Join an India campus engineering team working on firmware, memory design, process controls, automation or semiconductor technology.",
-        "elig": "India campus engineering applicants in relevant engineering disciplines; the exact campus requisition covers firmware, core design and process-control engineering teams.",
-        "resp": [
-          "Contribute to engineering design or firmware work",
-          "Support validation, automation and process improvement",
-          "Collaborate with cross-functional engineering teams"
-        ],
-        "skills": [
-          "Engineering fundamentals",
-          "Firmware or digital design",
-          "Automation",
-          "Data analysis",
-          "Problem solving"
-        ],
-        "workMode": "On-site",
-        "jobId": "JR116010",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Micron Careers requisition JR116010 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
-    },
-    {
-      "id": "42983",
-      "company": "Nokia",
-      "role": "Fiber Growth – Embedded C/C++ Software Developer",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42983",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Graduate / entry level",
-      "postedDate": "2026-12-18",
-      "sourceName": "Nokia Careers",
-      "elig": "Bachelor's degree; the official requisition is classified Graduate/Entry Level and regular full-time.",
-      "desc": "Develop embedded C/C++ software for fiber access products in Nokia's applied R&D organization.",
-      "resp": [
-        "Develop and maintain embedded software",
-        "Test and debug product functionality",
-        "Collaborate with applied R&D teams"
-      ],
-      "skills": [
-        "C",
-        "C++",
-        "Embedded systems",
-        "Debugging",
-        "Telecommunications"
+        "JUnit",
+        "REST APIs"
       ],
       "workMode": "Hybrid",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Nokia",
-        "role": "Fiber Growth – Embedded C/C++ Software Developer",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42983",
+        "company": "ACI Worldwide",
+        "role": "Associate Software Engineer",
+        "loc": "Bengaluru / Pune, India",
+        "apply": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "Graduate / entry level",
+        "expYears": "0–2 years; fresh graduates encouraged",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Nokia Careers",
-        "desc": "Develop embedded C/C++ software for fiber access products in Nokia's applied R&D organization.",
-        "elig": "Bachelor's degree; the official requisition is classified Graduate/Entry Level and regular full-time.",
+        "sourceName": "ACI Worldwide Careers",
+        "desc": "Contribute to entry-level product development, testing, defect fixes and deployments in ACI's Core Engineering team.",
+        "elig": "Bachelor's in Engineering, Computer Science or related field; fresh graduates and candidates with internships, academic or personal projects are encouraged.",
         "resp": [
-          "Develop and maintain embedded software",
-          "Test and debug product functionality",
-          "Collaborate with applied R&D teams"
+          "Develop assigned stories under senior guidance",
+          "Write unit tests and support code reviews",
+          "Investigate defects and assist deployments"
         ],
         "skills": [
-          "C",
-          "C++",
-          "Embedded systems",
-          "Debugging",
-          "Telecommunications"
+          "Java",
+          "SQL",
+          "Data structures and algorithms",
+          "Git",
+          "JUnit",
+          "REST APIs"
         ],
         "workMode": "Hybrid",
-        "jobId": "42983",
-        "postedDate": "2026-12-18"
+        "jobId": "20224",
+        "postedDate": "2026-12-07"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Nokia Careers requisition 42983 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact official ACI requisition 20224 is live, full-time and explicitly states 0–2 years with fresh graduates encouraged. Staging does not assert source-active status."
+      }
     },
     {
-      "id": "grapecity-trainee-associate-software-engineer",
-      "company": "GrapeCity India",
-      "role": "Trainee / Associate Software Engineer",
-      "loc": "Noida, Uttar Pradesh, India",
-      "apply": "https://www.grapecity.global/careers/trainee-associate-software-engineer/",
+      "id": "3CC1BC19CF",
+      "company": "Apna",
+      "role": "Full Stack Software Developer",
+      "loc": "Bengaluru, Karnataka, India",
+      "apply": "https://careers.apna.co/_/j/3CC1BC19CF",
       "slotType": "it",
       "cat": "it",
-      "expYears": "Fresher",
+      "expYears": "0–2 years",
       "postedDate": "Not Specified",
-      "sourceName": "GrapeCity Careers",
-      "elig": "Degree in Computer Science or IT; working knowledge of C# or JavaScript and hands-on exposure through an internship or personal project.",
-      "desc": "Learn GrapeCity's product stack, implement maintainable features, debug issues and contribute to application testing.",
+      "sourceName": "Apna Careers",
+      "elig": "Early-career developer with ReactJS, JavaScript, CSS, backend REST APIs, MongoDB or SQL, Git and problem-solving fundamentals.",
+      "desc": "Develop scalable React and Golang web applications, REST APIs and backend integrations for Apna products.",
       "resp": [
-        "Implement and test application code",
-        "Debug technical problems",
-        "Fix bugs and develop features"
+        "Build responsive React interfaces",
+        "Develop backend services and REST APIs",
+        "Test, debug and improve application performance"
       ],
       "skills": [
-        "C# or JavaScript",
-        "Algorithms",
-        "Debugging",
-        "Software testing",
-        "Communication"
+        "ReactJS",
+        "JavaScript",
+        "Golang",
+        "REST APIs",
+        "MongoDB or SQL",
+        "Git"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "GrapeCity India",
-        "role": "Trainee / Associate Software Engineer",
-        "loc": "Noida, Uttar Pradesh, India",
-        "apply": "https://www.grapecity.global/careers/trainee-associate-software-engineer/",
+        "company": "Apna",
+        "role": "Full Stack Software Developer",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://careers.apna.co/_/j/3CC1BC19CF",
         "cat": "it",
         "field": "it",
         "expType": "fresher",
-        "expYears": "Fresher",
+        "expYears": "0–2 years",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "GrapeCity Careers",
-        "desc": "Learn GrapeCity's product stack, implement maintainable features, debug issues and contribute to application testing.",
-        "elig": "Degree in Computer Science or IT; working knowledge of C# or JavaScript and hands-on exposure through an internship or personal project.",
+        "sourceName": "Apna Careers",
+        "desc": "Develop scalable React and Golang web applications, REST APIs and backend integrations for Apna products.",
+        "elig": "Early-career developer with ReactJS, JavaScript, CSS, backend REST APIs, MongoDB or SQL, Git and problem-solving fundamentals.",
         "resp": [
-          "Implement and test application code",
-          "Debug technical problems",
-          "Fix bugs and develop features"
+          "Build responsive React interfaces",
+          "Develop backend services and REST APIs",
+          "Test, debug and improve application performance"
         ],
         "skills": [
-          "C# or JavaScript",
-          "Algorithms",
-          "Debugging",
-          "Software testing",
-          "Communication"
+          "ReactJS",
+          "JavaScript",
+          "Golang",
+          "REST APIs",
+          "MongoDB or SQL",
+          "Git"
         ],
         "workMode": "On-site",
-        "jobId": "grapecity-trainee-associate-software-engineer",
+        "jobId": "3CC1BC19CF",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official GrapeCity Careers requisition grapecity-trainee-associate-software-engineer was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact official Apna careers route is live for a Bengaluru full-time role with an explicit 0–2 year requirement. Staging does not assert source-active status."
+      }
     },
     {
-      "id": "504565",
-      "company": "Capgemini",
-      "role": "Associate Business Advisor – Insurance Customer Support",
-      "loc": "Noida / Bengaluru, India",
-      "apply": "https://careers.capgemini.com/job/Noida-Associate-Business-Advisor-Noida-Bangalore-0-3-Years/1462092433/",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Freshers considered; 0–3 years",
-      "postedDate": "2026-12-01",
-      "sourceName": "Capgemini Careers",
-      "elig": "Freshers with excellent English communication are explicitly considered; customer-service, contact-centre or insurance exposure is helpful but not mandatory.",
-      "desc": "Support insurance customers across phone, email or chat and coordinate accurate policy, payment and claim-status responses.",
+      "id": "2026-4000",
+      "company": "Seismic",
+      "role": "Software Engineer I – AI",
+      "loc": "Hyderabad, Telangana, India",
+      "apply": "https://www.seismic.com/careers/job-detail/?jid=4000&pid=206",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "0–2 years; internships, projects, research and open-source work count",
+      "postedDate": "Not Specified",
+      "sourceName": "Seismic Careers",
+      "elig": "Bachelor's or master's in Computer Science, Engineering or related field; Python, SQL, REST APIs, CS fundamentals and AI/ML evaluation foundations.",
+      "desc": "Build evaluation systems, datasets, metrics and APIs that test the accuracy, reliability and safety of Seismic AI features.",
       "resp": [
-        "Handle customer interactions",
-        "Provide policy and claim information",
-        "Maintain CRM records and coordinate issue resolution"
+        "Build and version AI evaluation datasets",
+        "Implement evaluation metrics and harnesses",
+        "Develop tooling, APIs and tests for reproducible results"
       ],
       "skills": [
-        "Customer service",
-        "English communication",
-        "CRM",
-        "Problem solving",
-        "Documentation"
+        "Python",
+        "SQL",
+        "REST APIs",
+        "Machine learning evaluation",
+        "Data structures",
+        "LLM and RAG fundamentals"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Seismic",
+        "role": "Software Engineer I – AI",
+        "loc": "Hyderabad, Telangana, India",
+        "apply": "https://www.seismic.com/careers/job-detail/?jid=4000&pid=206",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years; internships, projects, research and open-source work count",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Seismic Careers",
+        "desc": "Build evaluation systems, datasets, metrics and APIs that test the accuracy, reliability and safety of Seismic AI features.",
+        "elig": "Bachelor's or master's in Computer Science, Engineering or related field; Python, SQL, REST APIs, CS fundamentals and AI/ML evaluation foundations.",
+        "resp": [
+          "Build and version AI evaluation datasets",
+          "Implement evaluation metrics and harnesses",
+          "Develop tooling, APIs and tests for reproducible results"
+        ],
+        "skills": [
+          "Python",
+          "SQL",
+          "REST APIs",
+          "Machine learning evaluation",
+          "Data structures",
+          "LLM and RAG fundamentals"
+        ],
+        "workMode": "On-site",
+        "jobId": "2026-4000",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Seismic job detail 4000 and employer-hosted iCIMS route are live for a Hyderabad full-time role stating 0–2 years. Staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "744000163388442",
+      "company": "CRUX",
+      "role": "Full Stack Developer",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "0–2 years; freshers welcome",
+      "postedDate": "Not Specified",
+      "sourceName": "CRUX SmartRecruiters",
+      "elig": "Bachelor's or master's in CS, IT, Engineering or related field; final-year students and candidates from other streams with strong coding skills are also encouraged.",
+      "desc": "Build and maintain full-stack web applications using a modern frontend framework, Python or Node.js backends and REST APIs.",
+      "resp": [
+        "Develop responsive frontend interfaces",
+        "Build backend services and REST APIs",
+        "Test, debug and deploy web applications"
+      ],
+      "skills": [
+        "HTML/CSS/JavaScript",
+        "React, Angular, Vue or Next.js",
+        "Python or Node.js",
+        "SQL or NoSQL",
+        "Git"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "CRUX",
+        "role": "Full Stack Developer",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "0–2 years; freshers welcome",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "CRUX SmartRecruiters",
+        "desc": "Build and maintain full-stack web applications using a modern frontend framework, Python or Node.js backends and REST APIs.",
+        "elig": "Bachelor's or master's in CS, IT, Engineering or related field; final-year students and candidates from other streams with strong coding skills are also encouraged.",
+        "resp": [
+          "Develop responsive frontend interfaces",
+          "Build backend services and REST APIs",
+          "Test, debug and deploy web applications"
+        ],
+        "skills": [
+          "HTML/CSS/JavaScript",
+          "React, Angular, Vue or Next.js",
+          "Python or Node.js",
+          "SQL or NoSQL",
+          "Git"
+        ],
+        "workMode": "On-site",
+        "jobId": "744000163388442",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact SmartRecruiters requisition 744000163388442 is live and explicitly says full-time, 0–2 years and freshers welcome. Staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "743999832787600",
+      "company": "RigelSoft Technologies",
+      "role": "Flutter Developer",
+      "loc": "Coimbatore, Tamil Nadu, India",
+      "apply": "https://jobs.smartrecruiters.com/RigelSoftTechnologies/743999832787600-flutter-developer",
+      "slotType": "it",
+      "cat": "it",
+      "expYears": "Freshers",
+      "postedDate": "Not Specified",
+      "sourceName": "RigelSoft SmartRecruiters",
+      "elig": "Fresh graduates with basic knowledge of mobile applications, preferably native apps, and readiness to work with Flutter.",
+      "desc": "Contribute to Flutter mobile applications, participate in architecture and sprint planning, and deliver secure, performant code.",
+      "resp": [
+        "Develop Flutter application features",
+        "Participate in architecture and sprint planning",
+        "Collaborate with design, product and QA teams"
+      ],
+      "skills": [
+        "Flutter",
+        "Mobile application fundamentals",
+        "Secure coding",
+        "Performance",
+        "Agile collaboration"
+      ],
+      "workMode": "On-site",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "RigelSoft Technologies",
+        "role": "Flutter Developer",
+        "loc": "Coimbatore, Tamil Nadu, India",
+        "apply": "https://jobs.smartrecruiters.com/RigelSoftTechnologies/743999832787600-flutter-developer",
+        "cat": "it",
+        "field": "it",
+        "expType": "fresher",
+        "expYears": "Freshers",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "RigelSoft SmartRecruiters",
+        "desc": "Contribute to Flutter mobile applications, participate in architecture and sprint planning, and deliver secure, performant code.",
+        "elig": "Fresh graduates with basic knowledge of mobile applications, preferably native apps, and readiness to work with Flutter.",
+        "resp": [
+          "Develop Flutter application features",
+          "Participate in architecture and sprint planning",
+          "Collaborate with design, product and QA teams"
+        ],
+        "skills": [
+          "Flutter",
+          "Mobile application fundamentals",
+          "Secure coding",
+          "Performance",
+          "Agile collaboration"
+        ],
+        "workMode": "On-site",
+        "jobId": "743999832787600",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact SmartRecruiters posting 743999832787600 is live, full-time in Coimbatore and explicitly states the employer is looking for freshers. Staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "1730499",
+      "company": "EY",
+      "role": "Analyst – Global Compliance & Reporting",
+      "loc": "New Delhi, India",
+      "apply": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26amp%3B-Reporting-New-Delhi-Nati-110037/1420059233/",
+      "slotType": "nonit",
+      "cat": "nonit",
+      "expYears": "Fresher or 1–2 years in direct taxation",
+      "postedDate": "2026-12-21",
+      "sourceName": "EY Careers",
+      "elig": "MBA, B.Com, BBA or M.Com; freshers or candidates with 1–2 years in direct taxation.",
+      "desc": "Support global tax compliance, statutory reporting, documentation and analysis for EY client engagements.",
+      "resp": [
+        "Support tax-compliance and reporting work",
+        "Review financial and tax data for inconsistencies",
+        "Prepare accurate compliance documentation"
+      ],
+      "skills": [
+        "Tax compliance",
+        "Financial analysis",
+        "Documentation",
+        "Attention to detail",
+        "Client service"
       ],
       "workMode": "On-site / hybrid as assigned",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "Capgemini",
-        "role": "Associate Business Advisor – Insurance Customer Support",
-        "loc": "Noida / Bengaluru, India",
-        "apply": "https://careers.capgemini.com/job/Noida-Associate-Business-Advisor-Noida-Bangalore-0-3-Years/1462092433/",
+        "company": "EY",
+        "role": "Analyst – Global Compliance & Reporting",
+        "loc": "New Delhi, India",
+        "apply": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26amp%3B-Reporting-New-Delhi-Nati-110037/1420059233/",
         "cat": "nonit",
         "field": "nonit",
         "expType": "fresher",
-        "expYears": "Freshers considered; 0–3 years",
+        "expYears": "Fresher or 1–2 years in direct taxation",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "Capgemini Careers",
-        "desc": "Support insurance customers across phone, email or chat and coordinate accurate policy, payment and claim-status responses.",
-        "elig": "Freshers with excellent English communication are explicitly considered; customer-service, contact-centre or insurance exposure is helpful but not mandatory.",
+        "sourceName": "EY Careers",
+        "desc": "Support global tax compliance, statutory reporting, documentation and analysis for EY client engagements.",
+        "elig": "MBA, B.Com, BBA or M.Com; freshers or candidates with 1–2 years in direct taxation.",
         "resp": [
-          "Handle customer interactions",
-          "Provide policy and claim information",
-          "Maintain CRM records and coordinate issue resolution"
+          "Support tax-compliance and reporting work",
+          "Review financial and tax data for inconsistencies",
+          "Prepare accurate compliance documentation"
         ],
         "skills": [
-          "Customer service",
-          "English communication",
-          "CRM",
-          "Problem solving",
-          "Documentation"
+          "Tax compliance",
+          "Financial analysis",
+          "Documentation",
+          "Attention to detail",
+          "Client service"
         ],
         "workMode": "On-site / hybrid as assigned",
-        "jobId": "504565",
-        "postedDate": "2026-12-01"
+        "jobId": "1730499",
+        "postedDate": "2026-12-21"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Capgemini Careers requisition 504565 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "URLError; availability unconfirmed",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact official EY requisition 1730499 is live, posted 21 Dec 2026 and explicitly accepts freshers. Staging does not assert source-active status."
+      }
     },
     {
-      "id": "62503544",
-      "company": "Deloitte",
-      "role": "Intern – Income Tax Laws, Business Tax",
+      "id": "AIOC-S01678448",
+      "company": "Accenture",
+      "role": "HR Service Delivery New Associate",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/",
-      "slotType": "internship",
-      "cat": "internship",
-      "expYears": "Internship; graduate fresher with no prior experience accepted",
-      "postedDate": "2026-12-19",
-      "sourceName": "Deloitte South Asia Careers",
-      "elig": "Graduate fresher; BCom or BBM background and basic knowledge of US individual income-tax Form 1040 are relevant. Role works US shifts.",
-      "desc": "Support Deloitte Business Tax work involving US individual income-tax law, return preparation and related documentation.",
+      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678448_en",
+      "slotType": "nonit",
+      "cat": "nonit",
+      "expYears": "0–1 year; no prior role-specific experience required",
+      "postedDate": "Not Specified",
+      "sourceName": "Accenture Careers",
+      "elig": "Any graduate with 0–1 year of total experience; no prior recruitment-role experience required.",
+      "desc": "Support recruitment administration, interview scheduling, ATS records, background checks and onboarding documentation.",
       "resp": [
-        "Assist with individual tax return work",
-        "Apply basic US income-tax concepts",
-        "Prepare accurate supporting documentation"
+        "Schedule interviews across time zones",
+        "Maintain applicant tracking records",
+        "Coordinate checks, onboarding documents and candidate communication"
       ],
       "skills": [
-        "Income tax",
-        "Form 1040 basics",
-        "Accounting",
-        "Attention to detail",
-        "Communication"
+        "Recruitment coordination",
+        "ATS administration",
+        "MS Office",
+        "Written communication",
+        "Customer service"
       ],
-      "workMode": "On-site / US shifts",
+      "workMode": "On-site / hybrid as assigned",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "job": {
+        "company": "Accenture",
+        "role": "HR Service Delivery New Associate",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678448_en",
+        "cat": "nonit",
+        "field": "nonit",
+        "expType": "fresher",
+        "expYears": "0–1 year; no prior role-specific experience required",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "status": "unreviewed",
+        "sourceName": "Accenture Careers",
+        "desc": "Support recruitment administration, interview scheduling, ATS records, background checks and onboarding documentation.",
+        "elig": "Any graduate with 0–1 year of total experience; no prior recruitment-role experience required.",
+        "resp": [
+          "Schedule interviews across time zones",
+          "Maintain applicant tracking records",
+          "Coordinate checks, onboarding documents and candidate communication"
+        ],
+        "skills": [
+          "Recruitment coordination",
+          "ATS administration",
+          "MS Office",
+          "Written communication",
+          "Customer service"
+        ],
+        "workMode": "On-site / hybrid as assigned",
+        "jobId": "AIOC-S01678448",
+        "postedDate": "Not Specified"
+      },
+      "sourceEvidence": {
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "officialEvidence": "Exact official Accenture job AIOC-S01678448 is live and explicitly says 0–1 year with no prior role-specific experience required. Staging does not assert source-active status."
+      }
+    },
+    {
+      "id": "62547244",
+      "company": "Deloitte",
+      "role": "Intern – Fund Accounting and Reporting",
+      "loc": "Mumbai, Maharashtra, India",
+      "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Fund-Accounting-and-Reporting-Mumbai-Accounting-%26-Reporting-Assurance/62547244/",
+      "slotType": "internship",
+      "cat": "internship",
+      "expYears": "Internship; pursuing or recently completed degree",
+      "postedDate": "2026-12-21",
+      "sourceName": "Deloitte South Asia Careers",
+      "elig": "Pursuing or recently completed a degree in Accounting, Finance or a related field; familiarity with accounting principles, financial statements and Excel.",
+      "desc": "Assist Deloitte's accounting team with fund financial statements, account reconciliation, financial-data review and research.",
+      "resp": [
+        "Review financial data for accuracy",
+        "Assist preparation of financial statements",
+        "Reconcile accounts and conduct research"
+      ],
+      "skills": [
+        "Accounting principles",
+        "Financial statements",
+        "Microsoft Excel",
+        "Data review",
+        "Organization"
+      ],
+      "workMode": "On-site / hybrid as assigned",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
         "company": "Deloitte",
-        "role": "Intern – Income Tax Laws, Business Tax",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://southasiacareers.deloitte.com/job/Bengaluru-Intern-Income-Tax-Laws-Bengaluru-Business-Tax/62503544/",
+        "role": "Intern – Fund Accounting and Reporting",
+        "loc": "Mumbai, Maharashtra, India",
+        "apply": "https://southasiacareers.deloitte.com/job/Mumbai-Intern-Fund-Accounting-and-Reporting-Mumbai-Accounting-%26-Reporting-Assurance/62547244/",
         "cat": "internship",
         "field": "nonit",
         "expType": "fresher",
-        "expYears": "Internship; graduate fresher with no prior experience accepted",
+        "expYears": "Internship; pursuing or recently completed degree",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
         "sourceName": "Deloitte South Asia Careers",
-        "desc": "Support Deloitte Business Tax work involving US individual income-tax law, return preparation and related documentation.",
-        "elig": "Graduate fresher; BCom or BBM background and basic knowledge of US individual income-tax Form 1040 are relevant. Role works US shifts.",
+        "desc": "Assist Deloitte's accounting team with fund financial statements, account reconciliation, financial-data review and research.",
+        "elig": "Pursuing or recently completed a degree in Accounting, Finance or a related field; familiarity with accounting principles, financial statements and Excel.",
         "resp": [
-          "Assist with individual tax return work",
-          "Apply basic US income-tax concepts",
-          "Prepare accurate supporting documentation"
+          "Review financial data for accuracy",
+          "Assist preparation of financial statements",
+          "Reconcile accounts and conduct research"
         ],
         "skills": [
-          "Income tax",
-          "Form 1040 basics",
-          "Accounting",
-          "Attention to detail",
-          "Communication"
+          "Accounting principles",
+          "Financial statements",
+          "Microsoft Excel",
+          "Data review",
+          "Organization"
         ],
-        "workMode": "On-site / US shifts",
-        "jobId": "62503544",
-        "postedDate": "2026-12-19"
+        "workMode": "On-site / hybrid as assigned",
+        "jobId": "62547244",
+        "postedDate": "2026-12-21"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Deloitte South Asia Careers requisition 62503544 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact official Deloitte South Asia requisition 62547244 is live with an Apply route and explicitly targets students or recent graduates. Staging does not assert source-active status."
+      }
     },
     {
-      "id": "R4050957",
-      "company": "GE HealthCare",
-      "role": "Graduate Engineer Trainee – Supplier Delivery",
+      "id": "6272366004",
+      "company": "CloudSEK",
+      "role": "Customer Threat Advisor Intern – Offensive",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://careers.gehealthcare.com/global/en/job/R4050957/Graduate-Engineer-Trainee",
+      "apply": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
       "slotType": "internship",
       "cat": "internship",
-      "expYears": "Recent graduate or up to 1 year of internship/industrial experience",
+      "expYears": "Internship; 0–1 year in offensive security",
       "postedDate": "Not Specified",
-      "sourceName": "GE HealthCare Careers",
-      "elig": "Bachelor's degree in Mechanical, Electrical, Electronics, Medical Electronics or Biomedical Engineering; recent graduates and applicants with up to one year of relevant internship or industrial experience.",
-      "desc": "Support supplier delivery performance, risk mitigation and continuous improvement across manufacturing and supply-chain teams.",
+      "sourceName": "CloudSEK Greenhouse",
+      "elig": "Early-career offensive-security applicant with 0–1 year; internships, personal projects, CTFs, bug-bounty work and independent research are valued.",
+      "desc": "Support offensive-security assessments, exploit validation, security automation and customer-facing threat advisory.",
       "resp": [
-        "Track supplier delivery performance",
-        "Support root-cause and corrective-action work",
-        "Analyze risks and report improvement metrics"
+        "Assist penetration testing and Red Team engagements",
+        "Validate vulnerabilities and build security automation",
+        "Prepare technical findings and mitigation guidance"
       ],
       "skills": [
-        "Supply chain",
-        "Data analysis",
-        "Problem solving",
-        "Supplier coordination",
-        "Microsoft Office"
+        "Penetration testing",
+        "Python or Go",
+        "Burp Suite",
+        "Metasploit",
+        "Cloud and API security"
       ],
       "workMode": "On-site",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 21 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
+      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
       "job": {
-        "company": "GE HealthCare",
-        "role": "Graduate Engineer Trainee – Supplier Delivery",
+        "company": "CloudSEK",
+        "role": "Customer Threat Advisor Intern – Offensive",
         "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://careers.gehealthcare.com/global/en/job/R4050957/Graduate-Engineer-Trainee",
+        "apply": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
         "cat": "internship",
-        "field": "nonit",
+        "field": "it",
         "expType": "fresher",
-        "expYears": "Recent graduate or up to 1 year of internship/industrial experience",
+        "expYears": "Internship; 0–1 year in offensive security",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "status": "unreviewed",
-        "sourceName": "GE HealthCare Careers",
-        "desc": "Support supplier delivery performance, risk mitigation and continuous improvement across manufacturing and supply-chain teams.",
-        "elig": "Bachelor's degree in Mechanical, Electrical, Electronics, Medical Electronics or Biomedical Engineering; recent graduates and applicants with up to one year of relevant internship or industrial experience.",
+        "sourceName": "CloudSEK Greenhouse",
+        "desc": "Support offensive-security assessments, exploit validation, security automation and customer-facing threat advisory.",
+        "elig": "Early-career offensive-security applicant with 0–1 year; internships, personal projects, CTFs, bug-bounty work and independent research are valued.",
         "resp": [
-          "Track supplier delivery performance",
-          "Support root-cause and corrective-action work",
-          "Analyze risks and report improvement metrics"
+          "Assist penetration testing and Red Team engagements",
+          "Validate vulnerabilities and build security automation",
+          "Prepare technical findings and mitigation guidance"
         ],
         "skills": [
-          "Supply chain",
-          "Data analysis",
-          "Problem solving",
-          "Supplier coordination",
-          "Microsoft Office"
+          "Penetration testing",
+          "Python or Go",
+          "Burp Suite",
+          "Metasploit",
+          "Cloud and API security"
         ],
         "workMode": "On-site",
-        "jobId": "R4050957",
+        "jobId": "6272366004",
         "postedDate": "Not Specified"
       },
       "sourceEvidence": {
-        "currentCheckAt": "2026-12-21T03:30:40.000Z",
+        "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official GE HealthCare Careers requisition R4050957 was present with role-specific application evidence in discovery on 21 Dec 2026; staging does not assert source-active status."
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-21T03:33:30.855461+00:00"
+        "officialEvidence": "Exact Greenhouse job 6272366004 is live with an application form and explicitly accepts 0–1 year plus project, CTF and internship experience. Staging does not assert source-active status."
+      }
     }
   ],
   "backup": [],
   "audit": {
-    "countsAndShortfalls": {
+    "totalCandidates": 10,
+    "priorityCount": 10,
+    "backupCount": 0,
+    "categoryCounts": {
       "priority": {
         "total": 10,
         "fresherIT": 6,
@@ -612,8 +731,8 @@
     },
     "watchlistCoverage": {
       "total": 87,
-      "visited": 28,
-      "notVisited": 59,
+      "visited": 20,
+      "notVisited": 67,
       "blocked": 0,
       "visitedEmployers": [
         "Deloitte",
@@ -624,74 +743,64 @@
         "Cognizant",
         "Capgemini",
         "Amazon",
-        "Oracle",
-        "SAP",
         "Microsoft",
-        "IBM",
         "Cisco",
-        "Intel",
         "Qualcomm",
-        "HPE",
-        "Micron",
-        "Nokia",
-        "Ericsson",
-        "Philips",
-        "Siemens",
+        "Hewlett Packard Enterprise (HPE)",
+        "ServiceNow",
+        "Zoho",
+        "Freshworks",
+        "Bank of America",
         "Honeywell",
-        "GEHC",
-        "Bosch",
-        "Walmart",
-        "Dell",
-        "PayPal",
-        "Mastercard"
+        "Caterpillar",
+        "GE HealthCare",
+        "Nokia"
       ]
     },
-    "watchlistEmployersStaged": 8,
-    "fallbackEmployersVisited": 6,
-    "fallbackEmployersStaged": 2,
+    "watchlistEmployersStaged": 3,
+    "fallbackEmployersVisited": 14,
+    "fallbackEmployersStaged": 7,
     "distinctEmployersStaged": 10,
-    "uniqueExactOfficialCandidateIdsFound": 28,
-    "duplicatePostingsExcluded": 6,
-    "sourceUnconfirmedOrExperiencedHeld": 9,
+    "uniqueExactOfficialCandidateIdsFound": 22,
+    "duplicatePostingsExcluded": 3,
+    "sourceUnconfirmedOrExperiencedHeld": 6,
     "expiredOrClosedExcluded": 1,
-    "ineligibleLocationExcluded": 1,
+    "ineligibleLocationExcluded": 2,
     "duplicateExclusions": [
-      "Cisco 2031618 — already published; replaced by distinct Cisco requisition 57912",
-      "Wayground bceb284f-56bd-48a1-9c46-dec05d28dc18 — previously auto-published",
-      "Micron JR112672 — already present in published jobs",
-      "Amazon 10623018 — previously reviewed/staged",
-      "Bosch 744000135640579 — already published",
-      "Cognizant 20000396066 — previously reviewed/staged"
+      "Greenland Investment Management 5498797008 — already auto-published",
+      "AMG 84257438 — already auto-published",
+      "Fretron 743999812282138 — already published"
     ],
     "heldCandidates": [
-      "EY 1738729 and 1763018 — current official pages did not provide sufficiently explicit zero-experience evidence",
-      "Oracle 354715 — role text requires at least one year",
-      "Amazon 10624106 — minimum one year required",
-      "SAP 458688 — two to three years required",
-      "Nokia 42764 — up to three years but not explicit enough for zero-experience selection",
-      "Other surfaced roles with ambiguous or experienced-only requirements were held"
+      "Iron Mountain J0110439 — exact route live but zero-experience eligibility not explicit",
+      "Vertiv 20285017 — exact route surfaced without sufficient qualification evidence",
+      "Honeywell 160453 — exact role live but zero-experience eligibility not explicit",
+      "Honeywell 163549 — requires 3–5 years",
+      "Caterpillar R0000401545 — exact route lacked explicit zero-experience evidence",
+      "Nokia 42764 — up to three years, not explicit enough for zero-experience selection"
     ],
     "expiredOrClosedExclusions": [
-      "Orange ICM-588462 — official page states the position has been filled"
+      "Bank of America 26039583 — exact official apprenticeship URL redirected to the employer 404 page on 22 Dec 2026"
     ],
     "ineligibleExclusions": [
-      "PwC 780224WD — location and degree requirements were not an attainable India match"
+      "Stripe 8128744 — United States office locations without India/remote eligibility",
+      "Dun & Bradstreet R-20349 — Dublin, Ireland fixed-term role without supported India eligibility"
     ],
-    "deloitteOutcome": "Deloitte: one new verified fresher-eligible role staged — 62503544, Intern – Income Tax Laws, Bengaluru",
-    "note": "Priority is quota-complete at 6/2/2. Backup is intentionally empty because another evidence-safe set of ten distinct employers was not verified before staging; no duplicate, ambiguous or experienced role was used to pad it."
+    "deloitteOutcome": "Deloitte: one new verified fresher-eligible role staged — 62547244, Intern – Fund Accounting and Reporting, Mumbai",
+    "note": "Priority is category-complete at 6/2/2. Backup is intentionally empty because a second evidence-safe set of ten distinct employers was not verified; no ambiguous, duplicate, experienced or ineligible role was used to pad it."
   },
   "discoveryAudit": {
     "priority": {
-      "size": 8,
+      "size": 10,
       "counts": {
-        "fresherIT": 5,
-        "nonIT": 1,
+        "fresherIT": 6,
+        "nonIT": 2,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 1,
-        "nonIT": 1,
+        "fresherIT": 0,
+        "nonIT": 0,
         "training": 0
       }
     },
@@ -713,41 +822,29 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 8,
+    "remaining": 10,
     "duplicateExclusions": [
       {
-        "id": "2031618",
-        "company": "Cisco",
+        "id": "5498797008",
+        "company": "Greenland Investment Management",
         "reason": "already_published",
-        "officialUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/Software-Engineer_2031618-2"
+        "officialUrl": "https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008"
       },
       {
-        "id": "bceb284f-56bd-48a1-9c46-dec05d28dc18",
-        "company": "Wayground",
+        "id": "84257438",
+        "company": "AMG",
         "reason": "already_published",
-        "officialUrl": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18"
+        "officialUrl": "https://jobs.smartrecruiters.com/AMG1/84257438"
       },
       {
-        "id": "JR112672",
-        "company": "Micron Technology",
+        "id": "743999812282138",
+        "company": "Fretron",
         "reason": "already_published",
-        "officialUrl": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Associate-Engineer--IT-Eng-System-Mgr_JR112672"
-      },
-      {
-        "id": "57912",
-        "company": "Cisco",
-        "reason": "already_published",
-        "officialUrl": "https://talentbridge.cisco.com/en/job/software-engineer-57912"
-      },
-      {
-        "id": "AIOC-S01675414",
-        "company": "Accenture",
-        "reason": "already_published",
-        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675414_en"
+        "officialUrl": "https://jobs.smartrecruiters.com/Fretron/743999812282138"
       }
     ],
-    "excludedCount": 5,
+    "excludedCount": 12,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "note": "Priority is complete; Backup remains 6 technical, 2 nontechnical and 2 training roles short and is not padded."
   }
 }
