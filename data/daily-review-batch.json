@@ -73,7 +73,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact Lever posting is live and explicitly invites freshers for the Pune full-time Associate SDE role. Staging does not assert source-active status."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 404; availability unconfirmed",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "20224",
@@ -143,7 +146,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official ACI requisition 20224 is live, full-time and explicitly states 0–2 years with fresh graduates encouraged. Staging does not assert source-active status."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "3CC1BC19CF",
@@ -213,7 +219,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Apna careers route is live for a Bengaluru full-time role with an explicit 0–2 year requirement. Staging does not assert source-active status."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "2026-4000",
@@ -283,75 +292,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Seismic job detail 4000 and employer-hosted iCIMS route are live for a Hyderabad full-time role stating 0–2 years. Staging does not assert source-active status."
-      }
-    },
-    {
-      "id": "744000163388442",
-      "company": "CRUX",
-      "role": "Full Stack Developer",
-      "loc": "Chennai, Tamil Nadu, India",
-      "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "0–2 years; freshers welcome",
-      "postedDate": "Not Specified",
-      "sourceName": "CRUX SmartRecruiters",
-      "elig": "Bachelor's or master's in CS, IT, Engineering or related field; final-year students and candidates from other streams with strong coding skills are also encouraged.",
-      "desc": "Build and maintain full-stack web applications using a modern frontend framework, Python or Node.js backends and REST APIs.",
-      "resp": [
-        "Develop responsive frontend interfaces",
-        "Build backend services and REST APIs",
-        "Test, debug and deploy web applications"
-      ],
-      "skills": [
-        "HTML/CSS/JavaScript",
-        "React, Angular, Vue or Next.js",
-        "Python or Node.js",
-        "SQL or NoSQL",
-        "Git"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "CRUX",
-        "role": "Full Stack Developer",
-        "loc": "Chennai, Tamil Nadu, India",
-        "apply": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "0–2 years; freshers welcome",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "CRUX SmartRecruiters",
-        "desc": "Build and maintain full-stack web applications using a modern frontend framework, Python or Node.js backends and REST APIs.",
-        "elig": "Bachelor's or master's in CS, IT, Engineering or related field; final-year students and candidates from other streams with strong coding skills are also encouraged.",
-        "resp": [
-          "Develop responsive frontend interfaces",
-          "Build backend services and REST APIs",
-          "Test, debug and deploy web applications"
-        ],
-        "skills": [
-          "HTML/CSS/JavaScript",
-          "React, Angular, Vue or Next.js",
-          "Python or Node.js",
-          "SQL or NoSQL",
-          "Git"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000163388442",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-22T03:36:01.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact SmartRecruiters requisition 744000163388442 is live and explicitly says full-time, 0–2 years and freshers welcome. Staging does not assert source-active status."
-      }
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "743999832787600",
@@ -419,143 +363,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters posting 743999832787600 is live, full-time in Coimbatore and explicitly states the employer is looking for freshers. Staging does not assert source-active status."
-      }
-    },
-    {
-      "id": "1730499",
-      "company": "EY",
-      "role": "Analyst – Global Compliance & Reporting",
-      "loc": "New Delhi, India",
-      "apply": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26amp%3B-Reporting-New-Delhi-Nati-110037/1420059233/",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Fresher or 1–2 years in direct taxation",
-      "postedDate": "2026-12-21",
-      "sourceName": "EY Careers",
-      "elig": "MBA, B.Com, BBA or M.Com; freshers or candidates with 1–2 years in direct taxation.",
-      "desc": "Support global tax compliance, statutory reporting, documentation and analysis for EY client engagements.",
-      "resp": [
-        "Support tax-compliance and reporting work",
-        "Review financial and tax data for inconsistencies",
-        "Prepare accurate compliance documentation"
-      ],
-      "skills": [
-        "Tax compliance",
-        "Financial analysis",
-        "Documentation",
-        "Attention to detail",
-        "Client service"
-      ],
-      "workMode": "On-site / hybrid as assigned",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "EY",
-        "role": "Analyst – Global Compliance & Reporting",
-        "loc": "New Delhi, India",
-        "apply": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26amp%3B-Reporting-New-Delhi-Nati-110037/1420059233/",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresher or 1–2 years in direct taxation",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "EY Careers",
-        "desc": "Support global tax compliance, statutory reporting, documentation and analysis for EY client engagements.",
-        "elig": "MBA, B.Com, BBA or M.Com; freshers or candidates with 1–2 years in direct taxation.",
-        "resp": [
-          "Support tax-compliance and reporting work",
-          "Review financial and tax data for inconsistencies",
-          "Prepare accurate compliance documentation"
-        ],
-        "skills": [
-          "Tax compliance",
-          "Financial analysis",
-          "Documentation",
-          "Attention to detail",
-          "Client service"
-        ],
-        "workMode": "On-site / hybrid as assigned",
-        "jobId": "1730499",
-        "postedDate": "2026-12-21"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-22T03:36:01.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official EY requisition 1730499 is live, posted 21 Dec 2026 and explicitly accepts freshers. Staging does not assert source-active status."
-      }
-    },
-    {
-      "id": "AIOC-S01678448",
-      "company": "Accenture",
-      "role": "HR Service Delivery New Associate",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678448_en",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "0–1 year; no prior role-specific experience required",
-      "postedDate": "Not Specified",
-      "sourceName": "Accenture Careers",
-      "elig": "Any graduate with 0–1 year of total experience; no prior recruitment-role experience required.",
-      "desc": "Support recruitment administration, interview scheduling, ATS records, background checks and onboarding documentation.",
-      "resp": [
-        "Schedule interviews across time zones",
-        "Maintain applicant tracking records",
-        "Coordinate checks, onboarding documents and candidate communication"
-      ],
-      "skills": [
-        "Recruitment coordination",
-        "ATS administration",
-        "MS Office",
-        "Written communication",
-        "Customer service"
-      ],
-      "workMode": "On-site / hybrid as assigned",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route found on 22 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Accenture",
-        "role": "HR Service Delivery New Associate",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678448_en",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "0–1 year; no prior role-specific experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Accenture Careers",
-        "desc": "Support recruitment administration, interview scheduling, ATS records, background checks and onboarding documentation.",
-        "elig": "Any graduate with 0–1 year of total experience; no prior recruitment-role experience required.",
-        "resp": [
-          "Schedule interviews across time zones",
-          "Maintain applicant tracking records",
-          "Coordinate checks, onboarding documents and candidate communication"
-        ],
-        "skills": [
-          "Recruitment coordination",
-          "ATS administration",
-          "MS Office",
-          "Written communication",
-          "Customer service"
-        ],
-        "workMode": "On-site / hybrid as assigned",
-        "jobId": "AIOC-S01678448",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-22T03:36:01.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact official Accenture job AIOC-S01678448 is live and explicitly says 0–1 year with no prior role-specific experience required. Staging does not assert source-active status."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "62547244",
@@ -623,7 +434,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact official Deloitte South Asia requisition 62547244 is live with an Apply route and explicitly targets students or recent graduates. Staging does not assert source-active status."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Closure text appeared in both automated HTTP renders but requires ATS/rendered-browser confirmation before expiry (this position has been filled)",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     },
     {
       "id": "6272366004",
@@ -691,7 +505,10 @@
         "currentCheckAt": "2026-12-22T03:36:01.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact Greenhouse job 6272366004 is live with an application form and explicitly accepts 0–1 year plus project, CTF and internship experience. Staging does not assert source-active status."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-22T03:38:02.217710+00:00"
     }
   ],
   "backup": [],
@@ -791,16 +608,16 @@
   },
   "discoveryAudit": {
     "priority": {
-      "size": 10,
+      "size": 7,
       "counts": {
-        "fresherIT": 6,
-        "nonIT": 2,
+        "fresherIT": 5,
+        "nonIT": 0,
         "training": 2,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 0,
-        "nonIT": 0,
+        "fresherIT": 1,
+        "nonIT": 2,
         "training": 0
       }
     },
@@ -822,7 +639,7 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 10,
+    "remaining": 7,
     "duplicateExclusions": [
       {
         "id": "5498797008",
@@ -841,10 +658,28 @@
         "company": "Fretron",
         "reason": "already_published",
         "officialUrl": "https://jobs.smartrecruiters.com/Fretron/743999812282138"
+      },
+      {
+        "id": "744000163388442",
+        "company": "CRUX",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/CRUX1/744000163388442-full-stack-developer"
+      },
+      {
+        "id": "1730499",
+        "company": "EY",
+        "reason": "already_published",
+        "officialUrl": "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-National-TAX-GCR-Global-Compliance-%26amp%3B-Reporting-New-Delhi-Nati-110037/1420059233/"
+      },
+      {
+        "id": "AIOC-S01678448",
+        "company": "Accenture",
+        "reason": "already_published",
+        "officialUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678448_en"
       }
     ],
-    "excludedCount": 12,
+    "excludedCount": 6,
     "needsFreshDiscovery": true,
-    "note": "Priority is complete; Backup remains 6 technical, 2 nontechnical and 2 training roles short and is not padded."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
