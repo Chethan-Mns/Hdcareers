@@ -3192,14 +3192,18 @@
     {
       "page": "jobs/rigelsoft-technologies-flutter-developer.html",
       "batchId": "admin-50964877662",
-      "status": "pending",
-      "queuedAt": "2026-12-22T03:38:39.314431+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-22T03:38:39.314431+00:00",
+      "dueAt": "2026-12-22T03:38:39.314431+00:00",
+      "claimId": "50964877662",
+      "claimedAt": "2026-12-22T03:39:19.158964+00:00"
     },
     {
       "page": "jobs/cloudsek-customer-threat-advisor-intern-offensive.html",
       "batchId": "admin-50964877662",
       "status": "pending",
-      "queuedAt": "2026-12-22T03:38:39.314431+00:00"
+      "queuedAt": "2026-12-22T03:38:39.314431+00:00",
+      "dueAt": "2026-12-22T04:38:39.314431+00:00"
     }
   ]
 }
