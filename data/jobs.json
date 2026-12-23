@@ -4943,14 +4943,22 @@
     ],
     "sourceName": "PhonePe Careers (SmartRecruiters)",
     "sourceVerificationMethod": "Exact official employer or ATS requisition route was checked on 24 Nov 2026; the current page exposed the role/application route and zero-experience, fresher, student or recent-graduate eligibility.",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "24 Nov 2026",
     "who": "Applicants meeting the employer's stated eligibility: Any graduation; 0–2 years or relevant internship/project exposure in IT infrastructure.",
     "workMode": "On-site",
     "publishedAt": "2026-11-24T03:36:21Z",
     "id": 407,
     "logoPath": "assets/company-icons/phonepe-1590c80-28a3879cec.svg",
-    "logoSourceDomain": "phonepe.com"
+    "logoSourceDomain": "phonepe.com",
+    "availabilityCheck": {
+      "id": 407,
+      "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623-platform-engineer-1",
+      "checkedAt": "2026-12-23T09:05:33.377153+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-23T09:05:33.765428+00:00"
   },
   {
     "apply": "https://jobs.smartrecruiters.com/Ignatiuzcom/743999657461569-junior-web-developer",
@@ -13616,13 +13624,21 @@
       "Gaming-platform knowledge"
     ],
     "sourceName": "GameCloud / SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "27 Oct 2026",
     "who": "Review the official requirements and apply if your education, experience and skills match the role.",
     "workMode": "Not Specified",
     "publishedAt": "2026-10-27T04:17:28Z",
     "id": 255,
-    "field": "it"
+    "field": "it",
+    "availabilityCheck": {
+      "id": 255,
+      "url": "https://jobs.smartrecruiters.com/GameCloudTechnologiesPvtLtd/106961508-hiring-graduates-for-the-position-of-game-testing-quality-assurance-engineer-",
+      "checkedAt": "2026-12-23T09:09:45.469497+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-23T09:09:45.765906+00:00"
   },
   {
     "apply": "https://jobs.smartrecruiters.com/Lokal/744000096104605-hr-operations-intern",
