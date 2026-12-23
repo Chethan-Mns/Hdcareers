@@ -3213,26 +3213,32 @@
     {
       "page": "jobs/infasta-soft-solutions-php-developer-fresher.html",
       "batchId": "admin-51239408187",
-      "status": "pending",
-      "queuedAt": "2026-12-23T03:38:01.866026+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-23T03:38:01.866026+00:00",
+      "dueAt": "2026-12-23T03:38:01.866026+00:00",
+      "claimId": "51239408187",
+      "claimedAt": "2026-12-23T03:38:40.805896+00:00"
     },
     {
       "page": "jobs/weblee-technologies-html-developer-software-and-web-developer.html",
       "batchId": "admin-51239408187",
       "status": "pending",
-      "queuedAt": "2026-12-23T03:38:01.866026+00:00"
+      "queuedAt": "2026-12-23T03:38:01.866026+00:00",
+      "dueAt": "2026-12-23T04:38:01.866026+00:00"
     },
     {
       "page": "jobs/connectionphase-business-analyst-intern.html",
       "batchId": "admin-51239408187",
       "status": "pending",
-      "queuedAt": "2026-12-23T03:38:01.866026+00:00"
+      "queuedAt": "2026-12-23T03:38:01.866026+00:00",
+      "dueAt": "2026-12-23T05:38:01.866026+00:00"
     },
     {
       "page": "jobs/allegis-global-solutions-recruiter-gtac-teksystems.html",
       "batchId": "admin-51239408187",
       "status": "pending",
-      "queuedAt": "2026-12-23T03:38:01.866026+00:00"
+      "queuedAt": "2026-12-23T03:38:01.866026+00:00",
+      "dueAt": "2026-12-23T06:38:01.866026+00:00"
     }
   ]
 }
