@@ -73,7 +73,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact EY requisition 1772214 is open and states Experience: Fresher with eligible degrees."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "744000161242645",
@@ -141,7 +144,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters route is live, full-time and explicitly lists Fresher / 0–1 Year in Bengaluru."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "743999741052032",
@@ -211,7 +217,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters posting is live, full-time in Hyderabad and explicitly says it is looking for PHP freshers."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "743999657585222",
@@ -281,143 +290,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters route is live, full-time in Kolkata and explicitly accepts freshers."
-      }
-    },
-    {
-      "id": "90558878",
-      "company": "Endeavor IT Solution",
-      "role": "Java Developer Fresher",
-      "loc": "Indore, Madhya Pradesh, India",
-      "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/90558878-opening-java-developer-fresher",
-      "slotType": "it",
-      "cat": "it",
-      "expYears": "Fresher",
-      "postedDate": "Not Specified",
-      "sourceName": "Endeavor IT Solution SmartRecruiters",
-      "elig": "Graduate or bachelor's degree in Computer Science, Computer Engineering or equivalent; entry-level Java fundamentals required.",
-      "desc": "Develop, test and maintain Java-based web applications, components and interfaces.",
-      "resp": [
-        "Implement Java application components",
-        "Write testable code and conduct tests",
-        "Debug issues and maintain technical documentation"
-      ],
-      "skills": [
-        "Java",
-        "JEE fundamentals",
-        "APIs",
-        "Object-oriented design",
-        "Debugging"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route checked on 23 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Endeavor IT Solution",
-        "role": "Java Developer Fresher",
-        "loc": "Indore, Madhya Pradesh, India",
-        "apply": "https://jobs.smartrecruiters.com/EndeavorITSolution/90558878-opening-java-developer-fresher",
-        "cat": "it",
-        "field": "it",
-        "expType": "fresher",
-        "expYears": "Fresher",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Endeavor IT Solution SmartRecruiters",
-        "desc": "Develop, test and maintain Java-based web applications, components and interfaces.",
-        "elig": "Graduate or bachelor's degree in Computer Science, Computer Engineering or equivalent; entry-level Java fundamentals required.",
-        "resp": [
-          "Implement Java application components",
-          "Write testable code and conduct tests",
-          "Debug issues and maintain technical documentation"
-        ],
-        "skills": [
-          "Java",
-          "JEE fundamentals",
-          "APIs",
-          "Object-oriented design",
-          "Debugging"
-        ],
-        "workMode": "On-site",
-        "jobId": "90558878",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-23T03:35:14.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact SmartRecruiters route is live, full-time in Indore and the official title explicitly identifies a fresher opening."
-      }
-    },
-    {
-      "id": "744000157725570",
-      "company": "Playto Labs",
-      "role": "Business Development Associate (Freshers)",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/playtolabs/744000157725570",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Freshers only; no prior work experience required",
-      "postedDate": "Not Specified",
-      "sourceName": "Playto Labs SmartRecruiters",
-      "elig": "Bachelor's degree in Business, Marketing, Commerce or related field; 2024, 2025 and 2026 graduates only.",
-      "desc": "Support pre-sales by qualifying prospects, coordinating demos and maintaining sales-pipeline records.",
-      "resp": [
-        "Qualify leads through outreach",
-        "Schedule demos and follow-ups",
-        "Track opportunities in CRM systems"
-      ],
-      "skills": [
-        "English communication",
-        "Lead qualification",
-        "CRM",
-        "Time management",
-        "Client engagement"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route checked on 23 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Playto Labs",
-        "role": "Business Development Associate (Freshers)",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/playtolabs/744000157725570",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Freshers only; no prior work experience required",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Playto Labs SmartRecruiters",
-        "desc": "Support pre-sales by qualifying prospects, coordinating demos and maintaining sales-pipeline records.",
-        "elig": "Bachelor's degree in Business, Marketing, Commerce or related field; 2024, 2025 and 2026 graduates only.",
-        "resp": [
-          "Qualify leads through outreach",
-          "Schedule demos and follow-ups",
-          "Track opportunities in CRM systems"
-        ],
-        "skills": [
-          "English communication",
-          "Lead qualification",
-          "CRM",
-          "Time management",
-          "Client engagement"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000157725570",
-        "postedDate": "Not Specified"
-      },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-23T03:35:14.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact SmartRecruiters route is live, full-time and explicitly restricted to freshers with no prior experience required."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "744000102788825",
@@ -485,7 +361,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters route is live, full-time in Bengaluru and explicitly says freshers can apply."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "120282",
@@ -553,7 +432,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact Deloitte South Asia requisition 120282 / route 62568044 is open, posted 22 Dec 2026 and explicitly titled Intern."
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     },
     {
       "id": "109366787",
@@ -621,7 +503,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters route is live, explicitly titled Business Analyst Interns and says it is a golden opportunity for freshers."
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     }
   ],
   "backup": [
@@ -691,75 +576,10 @@
         "currentCheckAt": "2026-12-23T03:35:14.000Z",
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
         "officialEvidence": "Exact SmartRecruiters route is live, full-time in Bengaluru and explicitly permits recent undergraduates with 0–1 years preferred."
-      }
-    },
-    {
-      "id": "744000150141154",
-      "company": "Turner & Townsend",
-      "role": "Graduate Trainee – Procurement",
-      "loc": "Gurugram, Haryana, India",
-      "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000150141154-graduate-trainee-procurement",
-      "slotType": "nonit",
-      "cat": "nonit",
-      "expYears": "Fresh graduate / 0–1 year",
-      "postedDate": "Not Specified",
-      "sourceName": "Turner & Townsend SmartRecruiters",
-      "elig": "Bachelor's degree in Business Administration, Supply Chain, Commerce, Engineering or related field; fresh graduates with internships encouraged.",
-      "desc": "Support procurement, sourcing, vendor coordination, purchasing documentation and inventory follow-up.",
-      "resp": [
-        "Prepare purchase requisitions and orders",
-        "Support supplier evaluation and onboarding",
-        "Maintain procurement records and reports"
-      ],
-      "skills": [
-        "Procurement",
-        "Vendor management",
-        "Sourcing",
-        "Documentation",
-        "MS Office"
-      ],
-      "workMode": "On-site",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Fresh exact official requisition route checked on 23 Dec 2026; awaiting repository automated source-availability, duplicate and editorial preflight.",
-      "job": {
-        "company": "Turner & Townsend",
-        "role": "Graduate Trainee – Procurement",
-        "loc": "Gurugram, Haryana, India",
-        "apply": "https://jobs.smartrecruiters.com/TurnerTownsend/744000150141154-graduate-trainee-procurement",
-        "cat": "nonit",
-        "field": "nonit",
-        "expType": "fresher",
-        "expYears": "Fresh graduate / 0–1 year",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "status": "unreviewed",
-        "sourceName": "Turner & Townsend SmartRecruiters",
-        "desc": "Support procurement, sourcing, vendor coordination, purchasing documentation and inventory follow-up.",
-        "elig": "Bachelor's degree in Business Administration, Supply Chain, Commerce, Engineering or related field; fresh graduates with internships encouraged.",
-        "resp": [
-          "Prepare purchase requisitions and orders",
-          "Support supplier evaluation and onboarding",
-          "Maintain procurement records and reports"
-        ],
-        "skills": [
-          "Procurement",
-          "Vendor management",
-          "Sourcing",
-          "Documentation",
-          "MS Office"
-        ],
-        "workMode": "On-site",
-        "jobId": "744000150141154",
-        "postedDate": "Not Specified"
       },
-      "sourceEvidence": {
-        "currentCheckAt": "2026-12-23T03:35:14.000Z",
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "officialEvidence": "Exact SmartRecruiters route is live, full-time in Gurugram and explicitly targets recent graduates or candidates with up to one year."
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-23T03:37:24.060156+00:00"
     }
   ],
   "audit": {
@@ -855,30 +675,30 @@
   },
   "discoveryAudit": {
     "priority": {
-      "size": 9,
+      "size": 7,
       "counts": {
-        "fresherIT": 5,
-        "nonIT": 2,
+        "fresherIT": 2,
+        "nonIT": 1,
         "training": 2,
-        "unclassified": 0
+        "unclassified": 2
       },
       "shortfalls": {
-        "fresherIT": 1,
-        "nonIT": 0,
+        "fresherIT": 4,
+        "nonIT": 1,
         "training": 0
       }
     },
     "backup": {
-      "size": 2,
+      "size": 1,
       "counts": {
         "fresherIT": 0,
-        "nonIT": 2,
+        "nonIT": 1,
         "training": 0,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
-        "nonIT": 0,
+        "nonIT": 1,
         "training": 2
       }
     },
@@ -886,10 +706,29 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 9,
-    "duplicateExclusions": [],
-    "excludedCount": 24,
+    "remaining": 8,
+    "duplicateExclusions": [
+      {
+        "id": "90558878",
+        "company": "Endeavor IT Solution",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/EndeavorITSolution/90558878-opening-java-developer-fresher"
+      },
+      {
+        "id": "744000157725570",
+        "company": "Playto Labs",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/playtolabs/744000157725570"
+      },
+      {
+        "id": "744000150141154",
+        "company": "Turner & Townsend",
+        "reason": "already_published",
+        "officialUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000150141154-graduate-trainee-procurement"
+      }
+    ],
+    "excludedCount": 3,
     "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported and are not padded with duplicates, experienced roles, uncertain locations or excess category candidates."
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
