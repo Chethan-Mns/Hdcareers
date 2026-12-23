@@ -1385,13 +1385,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/allegis-global-solutions-recruiter-gtac-teksystems.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51444407994",
       "at": "2026-12-23T21:40:08.687819+00:00",
       "telegramMessageId": 843,
       "telegramDeliveredAt": "2026-12-23T21:40:06.926676+00:00",
       "telegramDateIst": "2026-12-24",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsriIBGqx54lX8g-1z0Bq53kiM_y2g-ArI",
+      "acceptedAt": "2026-12-23T21:40:16.488418+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
