@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "22 December 2026",
-  "active": 334,
-  "employers": 205,
-  "freshers": 317,
+  "verifiedThrough": "23 December 2026",
+  "active": 338,
+  "employers": 208,
+  "freshers": 321,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 112
+      "count": 113
     },
     {
       "label": "Mumbai",
@@ -15,7 +15,7 @@
     },
     {
       "label": "Hyderabad",
-      "count": 22
+      "count": 23
     },
     {
       "label": "Indore",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 112
+      "count": 113
     },
     {
       "city": "Mumbai",
@@ -55,7 +55,7 @@
       "city": "Hyderabad",
       "lat": 17.385,
       "lng": 78.4867,
-      "count": 22
+      "count": 23
     },
     {
       "city": "Indore",
@@ -88,6 +88,12 @@
       "count": 9
     },
     {
+      "city": "Kolkata",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "count": 6
+    },
+    {
       "city": "Navi Mumbai",
       "lat": 19.033,
       "lng": 73.0297,
@@ -103,12 +109,6 @@
       "city": "Ahmedabad",
       "lat": 23.0225,
       "lng": 72.5714,
-      "count": 5
-    },
-    {
-      "city": "Kolkata",
-      "lat": 22.5726,
-      "lng": 88.3639,
       "count": 5
     },
     {
@@ -205,11 +205,11 @@
     },
     {
       "label": "SQL",
-      "count": 54
+      "count": 55
     },
     {
       "label": "Communication",
-      "count": 46
+      "count": 47
     },
     {
       "label": "Java",
@@ -217,7 +217,7 @@
     },
     {
       "label": "JavaScript",
-      "count": 33
+      "count": 35
     },
     {
       "label": "REST APIs",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Documentation",
-      "count": 19
+      "count": 20
     },
     {
       "label": "Excel",
@@ -244,30 +244,30 @@
       "count": 18
     },
     {
+      "label": "HTML",
+      "count": 15
+    },
+    {
       "label": "C++",
       "count": 15
     },
     {
-      "label": "HTML",
+      "label": "CSS",
       "count": 14
-    },
-    {
-      "label": "Algorithms",
-      "count": 13
     }
   ],
   "categories": [
     {
       "label": "it",
-      "count": 165
+      "count": 167
     },
     {
       "label": "nonit",
-      "count": 82
+      "count": 83
     },
     {
       "label": "internship",
-      "count": 69
+      "count": 70
     },
     {
       "label": "apprenticeship",
@@ -554,6 +554,10 @@
     {
       "date": "2026-12-22",
       "count": 2
+    },
+    {
+      "date": "2026-12-23",
+      "count": 4
     }
   ]
 }
