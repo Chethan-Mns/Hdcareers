@@ -1373,13 +1373,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/connectionphase-business-analyst-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51371393210",
       "at": "2026-12-23T15:39:48.905024+00:00",
       "telegramMessageId": 842,
       "telegramDeliveredAt": "2026-12-23T15:39:47.096541+00:00",
       "telegramDateIst": "2026-12-23",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psq33aGl_dkmBis-16EBq53kiM_y2g-ArE",
+      "acceptedAt": "2026-12-23T15:39:56.642645+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
