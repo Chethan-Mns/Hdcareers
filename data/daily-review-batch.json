@@ -73,7 +73,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "744000167155999"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     },
     {
       "id": "744000164986547",
@@ -141,7 +144,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "744000164986547"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     },
     {
       "id": "261009060",
@@ -209,7 +215,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "261009060"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     },
     {
       "id": "R0000483032",
@@ -277,7 +286,10 @@
         "expType": "internship",
         "status": "unreviewed",
         "jobId": "R0000483032"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     },
     {
       "id": "1377334357",
@@ -343,7 +355,10 @@
         "expType": "internship",
         "status": "unreviewed",
         "jobId": "1377334357"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     }
   ],
   "backup": [
@@ -411,75 +426,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "744000168163019"
-      }
-    },
-    {
-      "id": "5469564008",
-      "slotType": "internship",
-      "company": "Karya",
-      "role": "Research Engineering Intern, AI Evaluations",
-      "loc": "Bengaluru, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-      "cat": "internship",
-      "expYears": "Internship; current students or recent graduates",
-      "elig": "Pursuing or recently completed a bachelor’s or master’s degree in computer science, ML, NLP or a related field. Demonstrable programming and analytical ability expected.",
-      "desc": "Support AI evaluation studies by building tools to run evaluations, coordinate annotation and measure results across languages.",
-      "resp": [
-        "Build and maintain evaluation and annotation tooling",
-        "Run model inference and organize evaluation outputs",
-        "Analyze scoring patterns and contribute to research write-ups"
-      ],
-      "skills": [
-        "Python",
-        "Data analysis",
-        "Model evaluation",
-        "Experimental design",
-        "Documentation"
-      ],
-      "workMode": "Not Specified",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "postedDate": "Not Specified",
-      "sourceName": "Karya Greenhouse",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Exact Greenhouse posting displays the role-specific application form and current-student/recent-graduate eligibility."
       },
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern, AI Evaluations",
-        "loc": "Bengaluru, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-        "cat": "internship",
-        "expYears": "Internship; current students or recent graduates",
-        "elig": "Pursuing or recently completed a bachelor’s or master’s degree in computer science, ML, NLP or a related field. Demonstrable programming and analytical ability expected.",
-        "desc": "Support AI evaluation studies by building tools to run evaluations, coordinate annotation and measure results across languages.",
-        "resp": [
-          "Build and maintain evaluation and annotation tooling",
-          "Run model inference and organize evaluation outputs",
-          "Analyze scoring patterns and contribute to research write-ups"
-        ],
-        "skills": [
-          "Python",
-          "Data analysis",
-          "Model evaluation",
-          "Experimental design",
-          "Documentation"
-        ],
-        "workMode": "Not Specified",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "postedDate": "Not Specified",
-        "sourceName": "Karya Greenhouse",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed",
-        "jobId": "5469564008"
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
     }
   ],
   "audit": {
@@ -665,5 +615,51 @@
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
     "note": "Searches were issued for the full watchlist; only direct source attempts counted as visits. This records the explicitly audited shortlist and exclusions, not every raw search hit."
+  },
+  "discoveryAudit": {
+    "priority": {
+      "size": 5,
+      "counts": {
+        "fresherIT": 1,
+        "nonIT": 1,
+        "training": 2,
+        "unclassified": 1
+      },
+      "shortfalls": {
+        "fresherIT": 5,
+        "nonIT": 1,
+        "training": 0
+      }
+    },
+    "backup": {
+      "size": 1,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 1,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 1,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 6,
+    "duplicateExclusions": [
+      {
+        "id": "5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
+      }
+    ],
+    "excludedCount": 1,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
