@@ -1,5 +1,5 @@
 {
-  "verifiedThrough": "23 December 2026",
+  "verifiedThrough": "24 December 2026",
   "active": 338,
   "employers": 208,
   "freshers": 321,
@@ -7,7 +7,7 @@
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 113
+      "count": 114
     },
     {
       "label": "Mumbai",
@@ -26,11 +26,11 @@
       "count": 14
     },
     {
-      "label": "Pune",
-      "count": 12
+      "label": "Noida",
+      "count": 11
     },
     {
-      "label": "Noida",
+      "label": "Pune",
       "count": 11
     },
     {
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 113
+      "count": 114
     },
     {
       "city": "Mumbai",
@@ -70,15 +70,15 @@
       "count": 14
     },
     {
-      "city": "Pune",
-      "lat": 18.5204,
-      "lng": 73.8567,
-      "count": 12
-    },
-    {
       "city": "Noida",
       "lat": 28.5355,
       "lng": 77.391,
+      "count": 11
+    },
+    {
+      "city": "Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
       "count": 11
     },
     {
@@ -252,7 +252,7 @@
       "count": 15
     },
     {
-      "label": "CSS",
+      "label": "English communication",
       "count": 14
     }
   ],
@@ -263,11 +263,11 @@
     },
     {
       "label": "nonit",
-      "count": 83
+      "count": 84
     },
     {
       "label": "internship",
-      "count": 70
+      "count": 69
     },
     {
       "label": "apprenticeship",
@@ -381,7 +381,7 @@
     },
     {
       "date": "2026-10-27",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-10-28",
@@ -453,7 +453,7 @@
     },
     {
       "date": "2026-11-24",
-      "count": 9
+      "count": 8
     },
     {
       "date": "2026-11-28",
@@ -558,6 +558,10 @@
     {
       "date": "2026-12-23",
       "count": 4
+    },
+    {
+      "date": "2026-12-24",
+      "count": 2
     }
   ]
 }
