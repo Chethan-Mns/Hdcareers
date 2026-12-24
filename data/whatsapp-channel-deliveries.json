@@ -1409,13 +1409,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/betsol-customer-support-executive.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51557654349",
       "at": "2026-12-24T09:40:29.522610+00:00",
       "telegramMessageId": 845,
       "telegramDeliveredAt": "2026-12-24T09:40:27.908413+00:00",
       "telegramDateIst": "2026-12-24",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoizvV4dYMhz34-1_8Bq53kiM_y2g-ArQ",
+      "acceptedAt": "2026-12-24T09:40:36.574244+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
