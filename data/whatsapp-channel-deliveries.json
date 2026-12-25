@@ -1457,13 +1457,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/applus-idiada-homologation-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51851666530",
       "at": "2026-12-25T21:37:48.417802+00:00",
       "telegramMessageId": 849,
       "telegramDeliveredAt": "2026-12-25T21:37:46.954460+00:00",
       "telegramDateIst": "2026-12-26",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspvYvzpNtNt5p0-16kBq53kiM_y2g-Arg",
+      "acceptedAt": "2026-12-25T21:37:55.414798+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
