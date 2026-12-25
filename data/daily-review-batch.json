@@ -1,105 +1,104 @@
 {
-  "batchId": "2026-12-24-daily-fresher-auto-20261224033750",
-  "generatedAt": "2026-12-24T03:37:50Z",
-  "updatedAt": "2026-12-24T03:37:50Z",
+  "batchId": "2026-12-25-daily-fresher-auto-20261225033308",
+  "generatedAt": "2026-12-25T03:33:08Z",
+  "updatedAt": "2026-12-25T03:33:08Z",
   "status": "reviewing",
   "timezone": "Asia/Kolkata",
   "policyVersion": "2026-11-28-owner-verified-auto-publish",
-  "sourcePolicy": "Fresh exact official requisitions only. No manual verdicts set; repository verifies source-active eligibility before publication.",
+  "sourcePolicy": "Exact official requisitions only; repository preflight supplies definitive current source-active evidence and no manual verdict is set.",
   "priority": [
     {
-      "id": "744000167155999",
+      "id": "113817553",
       "slotType": "it",
-      "company": "Eurofins",
-      "role": "Associate Information Security Analyst",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/Eurofins/744000167155999-associate-information-security-analyst",
+      "company": "Narmadatech",
+      "role": "PHP Developer – Fresher",
+      "loc": "Indore, Madhya Pradesh, India",
+      "apply": "https://jobs.smartrecruiters.com/Narmadatech/113817553",
       "cat": "it",
-      "expYears": "0–2 years; academic, internship or certification exposure is helpful",
-      "elig": "A degree in computer science, IT, cybersecurity or a related field is preferred. The listing accepts 0–2 years of experience or education in a relevant area.",
-      "desc": "Help regional security teams maintain policies, support audits and coordinate defensive incident response.",
+      "expYears": "Fresher; no prior employment required",
+      "elig": "Graduate or postgraduate in any discipline with foundational web development and MySQL knowledge; must be willing to join immediately.",
+      "desc": "Contribute to the web development lifecycle, using basic PHP and front-end skills with a MySQL database.",
       "resp": [
-        "Support security audits and document findings",
-        "Assist with incident coordination and follow-up",
-        "Review vendor and user technology requests"
+        "Contribute to development tasks across the software lifecycle",
+        "Use PHP and web fundamentals on application work",
+        "Work with MySQL data as part of development"
       ],
       "skills": [
-        "Security governance",
-        "Incident response",
-        "Network security",
-        "Microsoft 365",
-        "Stakeholder communication"
+        "PHP",
+        "MySQL",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Team communication"
       ],
-      "workMode": "Hybrid",
+      "workMode": "Not Specified",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "postedDate": "Not Specified",
-      "sourceName": "Eurofins SmartRecruiters",
+      "sourceName": "Narmadatech SmartRecruiters",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
+      "verificationReason": "Exact official listing and application evidence checked; repository availability and editorial preflight required.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Exact live SmartRecruiters posting with a requisition-bound application link and Bengaluru location."
+        "currentCheckAt": "2026-12-25T03:33:08Z",
+        "officialEvidence": "Exact SmartRecruiters posting and requisition-specific application link visible; explicitly full-time and for freshers in Indore."
       },
       "job": {
-        "company": "Eurofins",
-        "role": "Associate Information Security Analyst",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/Eurofins/744000167155999-associate-information-security-analyst",
+        "company": "Narmadatech",
+        "role": "PHP Developer – Fresher",
+        "loc": "Indore, Madhya Pradesh, India",
+        "apply": "https://jobs.smartrecruiters.com/Narmadatech/113817553",
         "cat": "it",
-        "expYears": "0–2 years; academic, internship or certification exposure is helpful",
-        "elig": "A degree in computer science, IT, cybersecurity or a related field is preferred. The listing accepts 0–2 years of experience or education in a relevant area.",
-        "desc": "Help regional security teams maintain policies, support audits and coordinate defensive incident response.",
+        "expYears": "Fresher; no prior employment required",
+        "elig": "Graduate or postgraduate in any discipline with foundational web development and MySQL knowledge; must be willing to join immediately.",
+        "desc": "Contribute to the web development lifecycle, using basic PHP and front-end skills with a MySQL database.",
         "resp": [
-          "Support security audits and document findings",
-          "Assist with incident coordination and follow-up",
-          "Review vendor and user technology requests"
+          "Contribute to development tasks across the software lifecycle",
+          "Use PHP and web fundamentals on application work",
+          "Work with MySQL data as part of development"
         ],
         "skills": [
-          "Security governance",
-          "Incident response",
-          "Network security",
-          "Microsoft 365",
-          "Stakeholder communication"
+          "PHP",
+          "MySQL",
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Team communication"
         ],
-        "workMode": "Hybrid",
+        "workMode": "Not Specified",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "postedDate": "Not Specified",
-        "sourceName": "Eurofins SmartRecruiters",
+        "sourceName": "Narmadatech SmartRecruiters",
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed",
-        "jobId": "744000167155999"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
+        "jobId": "113817553"
+      }
     },
     {
-      "id": "744000164986547",
-      "slotType": "it",
+      "id": "744000168682229",
+      "slotType": "nonit",
       "company": "NielsenIQ",
-      "role": "Technical Support Specialist",
-      "loc": "Pune, Maharashtra, India",
-      "apply": "https://jobs.smartrecruiters.com/NielsenIQ/744000164986547-technical-support-specialist",
-      "cat": "it",
-      "expYears": "0–1 year preferred, not required",
-      "elig": "Bachelor’s degree or equivalent. The role lists experience as preferred and accepts zero years.",
-      "desc": "Provide first-line technical support for NIQ applications, with a focus on troubleshooting and client access.",
+      "role": "Analyst, Employee Experience",
+      "loc": "Vadodara (Baroda), Gujarat, India",
+      "apply": "https://jobs.smartrecruiters.com/NielsenIQ/744000168682229-analyst-employee-experience",
+      "cat": "nonit",
+      "expYears": "0–3 years preferred; freshers with relevant projects or internships are welcome",
+      "elig": "Eligible degrees include BE/B.Tech in CS, IT or a related field, BCA, B.Sc. IT or CS, BBA, B.Com or relevant BA. A relevant MBA or PGDM is preferred, not required.",
+      "desc": "Support employee lifecycle operations at the Baroda site and improve HR reporting and workflows using Microsoft 365 tools.",
       "resp": [
-        "Set up application access and validate permissions",
-        "Diagnose common user and application issues",
-        "Record fixes and escalate unresolved cases"
+        "Coordinate onboarding and other employee lifecycle activities",
+        "Respond to employee queries and liaise with HR, payroll and facilities teams",
+        "Simplify recurring HR reports and workflows"
       ],
       "skills": [
-        "Application troubleshooting",
-        "Access provisioning",
-        "Excel",
-        "Ticket handling",
-        "Written communication"
+        "HR operations",
+        "Employee communication",
+        "Microsoft 365",
+        "Reporting",
+        "Process improvement"
       ],
       "workMode": "Not Specified",
       "salary": "Not Disclosed",
@@ -108,355 +107,274 @@
       "sourceName": "NielsenIQ SmartRecruiters",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
+      "verificationReason": "Exact official listing and application evidence checked; repository availability and editorial preflight required.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Employer ATS showed full-time Pune and a requisition-bound application link; current canonical link 744000164986547, also checked under alias 744000162504729."
+        "currentCheckAt": "2026-12-25T03:33:08Z",
+        "officialEvidence": "Exact full-time SmartRecruiters posting gives Baroda, explicitly welcomes freshers and shows an active application control."
       },
       "job": {
         "company": "NielsenIQ",
-        "role": "Technical Support Specialist",
-        "loc": "Pune, Maharashtra, India",
-        "apply": "https://jobs.smartrecruiters.com/NielsenIQ/744000164986547-technical-support-specialist",
-        "cat": "it",
-        "expYears": "0–1 year preferred, not required",
-        "elig": "Bachelor’s degree or equivalent. The role lists experience as preferred and accepts zero years.",
-        "desc": "Provide first-line technical support for NIQ applications, with a focus on troubleshooting and client access.",
+        "role": "Analyst, Employee Experience",
+        "loc": "Vadodara (Baroda), Gujarat, India",
+        "apply": "https://jobs.smartrecruiters.com/NielsenIQ/744000168682229-analyst-employee-experience",
+        "cat": "nonit",
+        "expYears": "0–3 years preferred; freshers with relevant projects or internships are welcome",
+        "elig": "Eligible degrees include BE/B.Tech in CS, IT or a related field, BCA, B.Sc. IT or CS, BBA, B.Com or relevant BA. A relevant MBA or PGDM is preferred, not required.",
+        "desc": "Support employee lifecycle operations at the Baroda site and improve HR reporting and workflows using Microsoft 365 tools.",
         "resp": [
-          "Set up application access and validate permissions",
-          "Diagnose common user and application issues",
-          "Record fixes and escalate unresolved cases"
+          "Coordinate onboarding and other employee lifecycle activities",
+          "Respond to employee queries and liaise with HR, payroll and facilities teams",
+          "Simplify recurring HR reports and workflows"
         ],
         "skills": [
-          "Application troubleshooting",
-          "Access provisioning",
-          "Excel",
-          "Ticket handling",
-          "Written communication"
+          "HR operations",
+          "Employee communication",
+          "Microsoft 365",
+          "Reporting",
+          "Process improvement"
         ],
         "workMode": "Not Specified",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "postedDate": "Not Specified",
         "sourceName": "NielsenIQ SmartRecruiters",
-        "field": "it",
-        "expType": "fresher",
-        "status": "unreviewed",
-        "jobId": "744000164986547"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
-    },
-    {
-      "id": "261009060",
-      "slotType": "nonit",
-      "company": "Citi",
-      "role": "Services – Full Time Analyst, India, 2027",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
-      "cat": "nonit",
-      "expYears": "Final-year students; no prior work experience stated",
-      "elig": "Final-year college students graduating from December 2026 through June 2027. GPA of 3.5 or above is preferred, not mandatory.",
-      "desc": "Rotate across two Services teams while supporting business analysis and work on client and product initiatives.",
-      "resp": [
-        "Support service improvement and business development work",
-        "Analyze client information and prepare presentations",
-        "Contribute to projects in both rotation assignments"
-      ],
-      "skills": [
-        "Excel",
-        "PowerPoint",
-        "Analytical reasoning",
-        "Communication",
-        "Financial services interest"
-      ],
-      "workMode": "Not Specified",
-      "salary": "Not Disclosed",
-      "batch": "December 2026–June 2027",
-      "postedDate": "2026-12-16",
-      "sourceName": "Citi Careers",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Citi official role 261009060 has a matching requisition-bound Workday Apply link and is marked full time."
-      },
-      "job": {
-        "company": "Citi",
-        "role": "Services – Full Time Analyst, India, 2027",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.citi.com/job/mumbai/services-full-time-analyst-india-2027/287/104674273664",
-        "cat": "nonit",
-        "expYears": "Final-year students; no prior work experience stated",
-        "elig": "Final-year college students graduating from December 2026 through June 2027. GPA of 3.5 or above is preferred, not mandatory.",
-        "desc": "Rotate across two Services teams while supporting business analysis and work on client and product initiatives.",
-        "resp": [
-          "Support service improvement and business development work",
-          "Analyze client information and prepare presentations",
-          "Contribute to projects in both rotation assignments"
-        ],
-        "skills": [
-          "Excel",
-          "PowerPoint",
-          "Analytical reasoning",
-          "Communication",
-          "Financial services interest"
-        ],
-        "workMode": "Not Specified",
-        "salary": "Not Disclosed",
-        "batch": "December 2026–June 2027",
-        "postedDate": "2026-12-16",
-        "sourceName": "Citi Careers",
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed",
-        "jobId": "261009060"
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
+        "jobId": "744000168682229"
+      }
     },
     {
-      "id": "R0000483032",
-      "slotType": "internship",
-      "company": "Target",
-      "role": "Apprentice – Technology",
+      "id": "743999735707075",
+      "slotType": "nonit",
+      "company": "Bambinos.live",
+      "role": "Inside Sales Specialist",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://corporate.target.com/jobs/w30/32/apprentice-technology",
-      "cat": "internship",
-      "expYears": "Apprenticeship for engineering students",
-      "elig": "Pursuing engineering in Computer Science, Information Technology or a circuit branch; meet the employer’s academic threshold with no active backlogs.",
-      "desc": "Work alongside Target Technology Services engineers on automation, debugging and support for retail systems.",
+      "apply": "https://jobs.smartrecruiters.com/Bambinoslive/743999735707075-inside-sales-specialist",
+      "cat": "nonit",
+      "expYears": "0–1 year; freshers interested in sales are welcome",
+      "elig": "Bachelor’s degree or equivalent experience; the employer explicitly invites freshers interested in sales.",
+      "desc": "Speak with parents about extracurricular courses, understand their needs and follow up with interested prospects.",
       "resp": [
-        "Assist with design and evaluation of technical solutions",
-        "Support automation, testing and debugging",
-        "Help resolve routine issues and monitor systems"
+        "Contact parents to understand learning needs",
+        "Explain relevant courses and answer questions",
+        "Follow up with leads and prospect for new customers"
       ],
       "skills": [
-        "Engineering fundamentals",
-        "Troubleshooting",
-        "Automation",
-        "Problem-solving",
-        "Teamwork"
+        "Sales communication",
+        "Lead follow-up",
+        "Customer engagement",
+        "Listening"
+      ],
+      "workMode": "Remote work allowed",
+      "salary": "Not Disclosed",
+      "batch": "Not Specified",
+      "postedDate": "Not Specified",
+      "sourceName": "Bambinos.live SmartRecruiters",
+      "reviewedStatus": "unreviewed",
+      "verificationVerdict": "pending_source_preflight",
+      "verificationReason": "Exact official listing and application evidence checked; repository availability and editorial preflight required.",
+      "sourceEvidence": {
+        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
+        "currentCheckAt": "2026-12-25T03:33:08Z",
+        "officialEvidence": "Exact SmartRecruiters page and requisition-specific application link visible; full-time Bengaluru role explicitly open to freshers."
+      },
+      "job": {
+        "company": "Bambinos.live",
+        "role": "Inside Sales Specialist",
+        "loc": "Bengaluru, Karnataka, India",
+        "apply": "https://jobs.smartrecruiters.com/Bambinoslive/743999735707075-inside-sales-specialist",
+        "cat": "nonit",
+        "expYears": "0–1 year; freshers interested in sales are welcome",
+        "elig": "Bachelor’s degree or equivalent experience; the employer explicitly invites freshers interested in sales.",
+        "desc": "Speak with parents about extracurricular courses, understand their needs and follow up with interested prospects.",
+        "resp": [
+          "Contact parents to understand learning needs",
+          "Explain relevant courses and answer questions",
+          "Follow up with leads and prospect for new customers"
+        ],
+        "skills": [
+          "Sales communication",
+          "Lead follow-up",
+          "Customer engagement",
+          "Listening"
+        ],
+        "workMode": "Remote work allowed",
+        "salary": "Not Disclosed",
+        "batch": "Not Specified",
+        "postedDate": "Not Specified",
+        "sourceName": "Bambinos.live SmartRecruiters",
+        "field": "nonit",
+        "expType": "fresher",
+        "status": "unreviewed",
+        "jobId": "743999735707075"
+      }
+    },
+    {
+      "id": "744000129136899",
+      "slotType": "internship",
+      "company": "Applus IDIADA",
+      "role": "Homologation Intern",
+      "loc": "Gurugram, Haryana, India",
+      "apply": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000129136899-homologation-intern",
+      "cat": "internship",
+      "expYears": "Internship for current students or recent graduates",
+      "elig": "Pursuing or recently completed a bachelor’s degree or diploma in Automotive, Mechanical, Industrial Engineering or a related field as listed by the employer.",
+      "desc": "Support vehicle type approval, certification and regulatory compliance projects in the Homologation department.",
+      "resp": [
+        "Help assemble type-approval and compliance documents",
+        "Coordinate inputs from testing, engineering and quality teams",
+        "Prepare project status reports and presentations"
+      ],
+      "skills": [
+        "Vehicle systems",
+        "Regulatory research",
+        "Technical documentation",
+        "Reporting",
+        "Team coordination"
       ],
       "workMode": "Not Specified",
       "salary": "Not Disclosed",
       "batch": "Not Specified",
       "postedDate": "Not Specified",
-      "sourceName": "Target Careers",
+      "sourceName": "Applus IDIADA SmartRecruiters",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
+      "verificationReason": "Exact official listing and application evidence checked; repository availability and editorial preflight required.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Target listing links to the exact Workday application for R0000483032 and explicitly lists Bengaluru and apprenticeship duties."
+        "currentCheckAt": "2026-12-25T03:33:08Z",
+        "officialEvidence": "Exact posting and requisition-specific application link visible; employer lists Gurugram and current students or recent graduates."
       },
       "job": {
-        "company": "Target",
-        "role": "Apprentice – Technology",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://corporate.target.com/jobs/w30/32/apprentice-technology",
+        "company": "Applus IDIADA",
+        "role": "Homologation Intern",
+        "loc": "Gurugram, Haryana, India",
+        "apply": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000129136899-homologation-intern",
         "cat": "internship",
-        "expYears": "Apprenticeship for engineering students",
-        "elig": "Pursuing engineering in Computer Science, Information Technology or a circuit branch; meet the employer’s academic threshold with no active backlogs.",
-        "desc": "Work alongside Target Technology Services engineers on automation, debugging and support for retail systems.",
+        "expYears": "Internship for current students or recent graduates",
+        "elig": "Pursuing or recently completed a bachelor’s degree or diploma in Automotive, Mechanical, Industrial Engineering or a related field as listed by the employer.",
+        "desc": "Support vehicle type approval, certification and regulatory compliance projects in the Homologation department.",
         "resp": [
-          "Assist with design and evaluation of technical solutions",
-          "Support automation, testing and debugging",
-          "Help resolve routine issues and monitor systems"
+          "Help assemble type-approval and compliance documents",
+          "Coordinate inputs from testing, engineering and quality teams",
+          "Prepare project status reports and presentations"
         ],
         "skills": [
-          "Engineering fundamentals",
-          "Troubleshooting",
-          "Automation",
-          "Problem-solving",
-          "Teamwork"
+          "Vehicle systems",
+          "Regulatory research",
+          "Technical documentation",
+          "Reporting",
+          "Team coordination"
         ],
         "workMode": "Not Specified",
         "salary": "Not Disclosed",
         "batch": "Not Specified",
         "postedDate": "Not Specified",
-        "sourceName": "Target Careers",
+        "sourceName": "Applus IDIADA SmartRecruiters",
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed",
-        "jobId": "R0000483032"
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
-    },
-    {
-      "id": "1377334357",
-      "slotType": "internship",
-      "company": "HSBC",
-      "role": "Customer Service Apprentice (12 Months)",
-      "loc": "New Delhi, India",
-      "apply": "https://apply.careers.hsbc.com/job/New-Delhi-Customer-Service-Apprentice-(12-Months)-Nati-110001/1377334357/",
-      "cat": "internship",
-      "expYears": "12-month apprenticeship; graduate or postgraduate preferred",
-      "elig": "The posting prefers a graduate or postgraduate and calls for communication and MS Office skills. This is a one-year apprenticeship under the Apprenticeship Act.",
-      "desc": "Support customer service and investor transactions at HSBC Asset Management while learning the branch’s operating procedures.",
-      "resp": [
-        "Help respond to investor and distributor enquiries",
-        "Assist with service requests and transaction documentation",
-        "Coordinate follow-up with branch and operations teams"
-      ],
-      "skills": [
-        "Customer communication",
-        "MS Office",
-        "Documentation",
-        "Service request tracking"
-      ],
-      "workMode": "Not Specified",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "postedDate": "2026-12-11",
-      "sourceName": "HSBC Careers",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "HSBC’s exact Delhi posting shows an Apply control and confirms the 12-month apprenticeship."
-      },
-      "job": {
-        "company": "HSBC",
-        "role": "Customer Service Apprentice (12 Months)",
-        "loc": "New Delhi, India",
-        "apply": "https://apply.careers.hsbc.com/job/New-Delhi-Customer-Service-Apprentice-(12-Months)-Nati-110001/1377334357/",
-        "cat": "internship",
-        "expYears": "12-month apprenticeship; graduate or postgraduate preferred",
-        "elig": "The posting prefers a graduate or postgraduate and calls for communication and MS Office skills. This is a one-year apprenticeship under the Apprenticeship Act.",
-        "desc": "Support customer service and investor transactions at HSBC Asset Management while learning the branch’s operating procedures.",
-        "resp": [
-          "Help respond to investor and distributor enquiries",
-          "Assist with service requests and transaction documentation",
-          "Coordinate follow-up with branch and operations teams"
-        ],
-        "skills": [
-          "Customer communication",
-          "MS Office",
-          "Documentation",
-          "Service request tracking"
-        ],
-        "workMode": "Not Specified",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "postedDate": "2026-12-11",
-        "sourceName": "HSBC Careers",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed",
-        "jobId": "1377334357"
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Official page loaded but role/application evidence was insufficient",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
+        "jobId": "744000129136899"
+      }
     }
   ],
   "backup": [
     {
-      "id": "744000168163019",
+      "id": "744000094367443",
       "slotType": "nonit",
-      "company": "BETSOL",
-      "role": "Customer Support Executive",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://jobs.smartrecruiters.com/BETSOL/744000168163019-customer-support-executive",
+      "company": "CRUX",
+      "role": "HR – IT Recruiter Trainee",
+      "loc": "Chennai, Tamil Nadu, India",
+      "apply": "https://jobs.smartrecruiters.com/CRUX1/744000094367443",
       "cat": "nonit",
-      "expYears": "0–1 year; freshers expressly eligible",
-      "elig": "Graduate in any discipline; applicants with no experience are encouraged if they communicate well and are willing to learn. Must be willing to work US hours or rotational shifts.",
-      "desc": "Handle customer enquiries for US customers over voice and chat, documenting resolutions and escalating more complex issues.",
+      "expYears": "0–1 years; freshers welcome",
+      "elig": "Bachelor’s degree in Human Resources, Business Administration, Computer Science or a related field. Prior internships or basic IT/ITeS awareness are advantages only.",
+      "desc": "Assist the recruiting team with sourcing and screening candidates for IT roles, and coordinate communication through interviews.",
       "resp": [
-        "Respond to voice and chat enquiries",
-        "Document interactions and issue resolutions",
-        "Escalate complex cases and meet service targets"
+        "Source and screen candidates",
+        "Schedule interviews and keep candidates informed",
+        "Update recruiting records and coordinate with the hiring team"
       ],
       "skills": [
-        "English communication",
-        "Customer service",
-        "Troubleshooting",
-        "Case documentation"
+        "Recruitment fundamentals",
+        "Candidate sourcing",
+        "Communication",
+        "Interview coordination",
+        "Attention to detail"
       ],
       "workMode": "Not Specified",
-      "salary": "Not Disclosed",
+      "salary": "₹6,000 per month during the trainee period",
       "batch": "Not Specified",
       "postedDate": "Not Specified",
-      "sourceName": "BETSOL SmartRecruiters",
+      "sourceName": "CRUX SmartRecruiters",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application evidence reviewed; repository availability and editorial preflight still required.",
+      "verificationReason": "Exact official listing and application evidence checked; repository availability and editorial preflight required.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-24T03:37:50Z",
-        "officialEvidence": "Exact SmartRecruiters page showed the Bengaluru location, full-time status and an active requisition-bound application control."
+        "currentCheckAt": "2026-12-25T03:33:08Z",
+        "officialEvidence": "Exact SmartRecruiters application control visible; full-time Chennai trainee role explicitly welcomes freshers."
       },
       "job": {
-        "company": "BETSOL",
-        "role": "Customer Support Executive",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://jobs.smartrecruiters.com/BETSOL/744000168163019-customer-support-executive",
+        "company": "CRUX",
+        "role": "HR – IT Recruiter Trainee",
+        "loc": "Chennai, Tamil Nadu, India",
+        "apply": "https://jobs.smartrecruiters.com/CRUX1/744000094367443",
         "cat": "nonit",
-        "expYears": "0–1 year; freshers expressly eligible",
-        "elig": "Graduate in any discipline; applicants with no experience are encouraged if they communicate well and are willing to learn. Must be willing to work US hours or rotational shifts.",
-        "desc": "Handle customer enquiries for US customers over voice and chat, documenting resolutions and escalating more complex issues.",
+        "expYears": "0–1 years; freshers welcome",
+        "elig": "Bachelor’s degree in Human Resources, Business Administration, Computer Science or a related field. Prior internships or basic IT/ITeS awareness are advantages only.",
+        "desc": "Assist the recruiting team with sourcing and screening candidates for IT roles, and coordinate communication through interviews.",
         "resp": [
-          "Respond to voice and chat enquiries",
-          "Document interactions and issue resolutions",
-          "Escalate complex cases and meet service targets"
+          "Source and screen candidates",
+          "Schedule interviews and keep candidates informed",
+          "Update recruiting records and coordinate with the hiring team"
         ],
         "skills": [
-          "English communication",
-          "Customer service",
-          "Troubleshooting",
-          "Case documentation"
+          "Recruitment fundamentals",
+          "Candidate sourcing",
+          "Communication",
+          "Interview coordination",
+          "Attention to detail"
         ],
         "workMode": "Not Specified",
-        "salary": "Not Disclosed",
+        "salary": "₹6,000 per month during the trainee period",
         "batch": "Not Specified",
         "postedDate": "Not Specified",
-        "sourceName": "BETSOL SmartRecruiters",
+        "sourceName": "CRUX SmartRecruiters",
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed",
-        "jobId": "744000168163019"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2026-12-24T03:38:20.996481+00:00"
+        "jobId": "744000094367443"
+      }
     }
   ],
   "audit": {
-    "totalCandidates": 7,
-    "priorityCount": 5,
-    "backupCount": 2,
+    "totalCandidates": 5,
+    "priorityCount": 4,
+    "backupCount": 1,
     "categoryCounts": {
       "priority": {
-        "total": 5,
-        "fresherIT": 2,
-        "nonIT": 1,
-        "training": 2,
+        "total": 4,
+        "fresherIT": 1,
+        "nonIT": 2,
+        "training": 1,
         "shortfalls": {
-          "fresherIT": 4,
-          "nonIT": 1,
-          "training": 0
+          "fresherIT": 5,
+          "nonIT": 0,
+          "training": 1
         }
       },
       "backup": {
-        "total": 2,
+        "total": 1,
         "fresherIT": 0,
         "nonIT": 1,
-        "training": 1,
+        "training": 0,
         "shortfalls": {
           "fresherIT": 6,
           "nonIT": 1,
-          "training": 1
+          "training": 2
         }
       },
       "targetPerList": {
@@ -468,31 +386,12 @@
     },
     "watchlistCoverage": {
       "total": 87,
-      "visited": 68,
-      "notVisited": 19,
+      "visited": 57,
+      "notVisited": 30,
       "blocked": 0,
-      "unreadableOrInconclusive": [
-        "KPMG",
-        "NTT DATA",
-        "Zensar Technologies",
-        "Oracle",
-        "Qualcomm",
-        "Dell Technologies",
-        "HP Inc.",
-        "Hewlett Packard Enterprise (HPE)",
-        "Walmart Global Tech",
-        "JPMorgan Chase",
-        "American Express",
-        "BNY",
-        "Honeywell",
-        "Schneider Electric",
-        "Caterpillar",
-        "Landmark Group",
-        "IKEA"
-      ],
       "visitedEmployers": [
+        "Deloitte",
         "Accenture",
-        "Tata Consultancy Services (TCS)",
         "Infosys",
         "Wipro",
         "HCLTech",
@@ -500,8 +399,6 @@
         "PwC",
         "KPMG",
         "Cognizant",
-        "Capgemini",
-        "IBM",
         "NTT DATA",
         "CGI",
         "LTIMindtree",
@@ -510,156 +407,97 @@
         "Persistent Systems",
         "DXC Technology",
         "Genpact",
-        "Virtusa",
         "Zensar Technologies",
-        "Google",
-        "Microsoft",
         "Amazon",
         "Apple",
         "Adobe",
-        "Oracle",
         "SAP",
         "Salesforce",
         "Cisco",
+        "Intel",
         "Qualcomm",
-        "Dell Technologies",
         "HP Inc.",
         "Hewlett Packard Enterprise (HPE)",
         "ServiceNow",
-        "VMware",
         "Autodesk",
         "Atlassian",
         "Intuit",
         "PayPal",
-        "Uber",
         "Walmart Global Tech",
+        "Flipkart",
         "Meesho",
         "Zoho",
-        "Freshworks",
         "PhonePe",
         "JPMorgan Chase",
         "Goldman Sachs",
+        "Morgan Stanley",
         "Bank of America",
-        "Wells Fargo",
         "Citi",
         "HSBC",
+        "Deutsche Bank",
         "American Express",
-        "Visa",
+        "Mastercard",
         "BNY",
         "Standard Chartered",
+        "Bosch",
         "GE HealthCare",
         "Honeywell",
-        "Schneider Electric",
         "Caterpillar",
-        "Philips",
-        "Nokia",
+        "Ericsson",
         "Micron Technology",
-        "Target",
         "Landmark Group",
-        "IKEA",
-        "Deloitte",
-        "Bosch"
+        "IKEA"
       ],
-      "note": "Visited includes direct official-route attempts which returned unreadable content; no explicit bot block."
+      "note": "Direct official portal or posting attempts; not an exhaustive audit of each employer’s inventory."
     },
-    "fallbackEmployersVisited": 14,
-    "watchlistEmployersStaged": 3,
-    "fallbackEmployersStaged": 4,
-    "distinctEmployersStaged": 7,
-    "uniqueExactOfficialCandidateIdsFound": 8,
-    "duplicatePostingsExcluded": 11,
-    "sourceUnconfirmedOrExperiencedHeld": 12,
-    "expiredOrClosedExcluded": 6,
-    "ineligibleLocationExcluded": 5,
+    "watchlistEmployersStaged": 0,
+    "fallbackEmployersVisited": 19,
+    "fallbackEmployersStaged": 5,
+    "distinctEmployersStaged": 5,
+    "uniqueExactOfficialCandidateIdsFound": 5,
+    "duplicatePostingsExcluded": 9,
+    "sourceUnconfirmedOrExperiencedHeld": 17,
+    "expiredOrClosedExcluded": 2,
+    "ineligibleLocationExcluded": 3,
     "duplicateExclusions": [
-      "Fretron 743999812282138",
-      "AMG 84257438",
-      "Hevo Data 21fbe701-e71b-4f45-b865-a497a62a6482 (23 December historical exclusion)",
-      "SuperApp 8829824002",
-      "Celonis 8203121003",
-      "Greenland Investment Management 5498797008",
       "Deloitte 62568044 (prior review)",
-      "Google 122710813273137862",
-      "Qualcomm 3094023",
-      "Google 125423735539671750",
-      "Accenture AIOC-S01677550 — same employer and role already published under AIOC-S01672656"
+      "Fretron 743999812282138",
+      "Lokal 744000096104605",
+      "QAD 744000161284809",
+      "Paytm 572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "Enterpret 7847134003",
+      "Sprinto 856517f8-cc53-4d48-a5aa-137734e61489",
+      "WNS 744000111543195",
+      "Qualcomm 3094023"
     ],
     "heldCandidates": [
-      "Deloitte 62395644 — Apply redirected to generic careers home, degree eligibility not specified",
-      "Deloitte OGC/Legal — no exact official route verified",
-      "Capgemini 504565 — Apply redirected to generic careers home",
-      "NTT DATA R-153193 — route returned no current readable content; duties span functions",
-      "NTT DATA R-153106 — no current readable exact page",
-      "PwC DB_007473 — no current readable exact page",
-      "KPMG 30053091 — no current readable exact page",
-      "Oracle 352946 — no current readable exact page",
-      "SAP REF5572B — requires 1+ years",
-      "Caterpillar R0000409678 — requires at least two years",
-      "ION b4875cbe-2f8d-40cb-88b8-402a04c42993 — exact page inaccessible",
-      "Standard Chartered 60328 — no requisition-bound Apply control exposed"
+      "EY 1466948933 — Apply returns to career homepage",
+      "KPMG 30053091 — exact page unreadable",
+      "PwC DB_007473 — exact page unreadable",
+      "NTT DATA R-153191 — exact page unreadable",
+      "Zebra JR104100 — exact page unreadable",
+      "Weekday a86efff4-1c2e-43fc-8ecb-dc8f873db2f1 — posting unavailable to verification",
+      "Weekday d56737af-cbf0-4e8f-afcd-e30df76c092f — posting unavailable to verification",
+      "Konovo 5471523008 — 1–2 years",
+      "Konovo 5153247008 — 3–5 years",
+      "Allegis 744000159056369 — conflicting requirements including 1–4 years",
+      "CRUX 744000167632879 — conflicting experience ranges",
+      "HCLTech 165719 — generic trainee duties; no degree or batch details stated",
+      "Bosch 744000159889329 — India location not confirmed",
+      "AccionLabs 743999652289467 — India location not confirmed",
+      "Konovo 5473974008 — redirects to employer index; exact application unavailable",
+      "Zynga 6275160004 — redirects to employer index; exact application unavailable",
+      "Cloudflare 8392302 — redirects to employer index; exact application unavailable"
     ],
     "expiredOrClosedExclusions": [
-      "Deloitte 62590444",
-      "GE HealthCare R4050989",
-      "GE HealthCare R4050957 (employer route marked filled; not staged)",
-      "Konecranes 744000167858339",
-      "Frasers Group 744000165798375",
-      "PhonePe 1000000000006393"
+      "Deloitte 62659544 — filled",
+      "GE HealthCare R4050740 — filled"
     ],
     "ineligibleExclusions": [
-      "Bosch 744000160163259 — Vietnam",
-      "AECOM 900453ec-01a5-4f16-af73-ad68591ebcfe — Hong Kong",
-      "Eurofins 744000167308499 — Lancaster, Pennsylvania",
-      "Endava 744000165940049 — Vietnam",
-      "Sutherland 744000165539919 — Egypt"
+      "D3 4915295008 — United States",
+      "ID.me 8011095003 — United States",
+      "SimplifyNext 5031317007 — Singapore"
     ],
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
-    "note": "Searches were issued for the full watchlist; only direct source attempts counted as visits. This records the explicitly audited shortlist and exclusions, not every raw search hit."
-  },
-  "discoveryAudit": {
-    "priority": {
-      "size": 5,
-      "counts": {
-        "fresherIT": 1,
-        "nonIT": 1,
-        "training": 2,
-        "unclassified": 1
-      },
-      "shortfalls": {
-        "fresherIT": 5,
-        "nonIT": 1,
-        "training": 0
-      }
-    },
-    "backup": {
-      "size": 1,
-      "counts": {
-        "fresherIT": 0,
-        "nonIT": 1,
-        "training": 0,
-        "unclassified": 0
-      },
-      "shortfalls": {
-        "fresherIT": 6,
-        "nonIT": 1,
-        "training": 2
-      }
-    },
-    "target": {
-      "priority": 10,
-      "backup": 10
-    },
-    "remaining": 6,
-    "duplicateExclusions": [
-      {
-        "id": "5469564008",
-        "company": "Karya",
-        "reason": "previously_reviewed_official_requisition",
-        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
-      }
-    ],
-    "excludedCount": 1,
-    "needsFreshDiscovery": true,
-    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
+    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role"
   }
 }
