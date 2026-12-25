@@ -75,7 +75,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "113817553"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-25T03:33:23.828282+00:00"
     },
     {
       "id": "744000168682229",
@@ -143,7 +146,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "744000168682229"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-25T03:33:23.828282+00:00"
     },
     {
       "id": "743999735707075",
@@ -209,7 +215,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "743999735707075"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-25T03:33:23.828282+00:00"
     },
     {
       "id": "744000129136899",
@@ -277,7 +286,10 @@
         "expType": "internship",
         "status": "unreviewed",
         "jobId": "744000129136899"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-25T03:33:23.828282+00:00"
     }
   ],
   "backup": [
@@ -347,7 +359,10 @@
         "expType": "fresher",
         "status": "unreviewed",
         "jobId": "744000094367443"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-25T03:33:23.828282+00:00"
     }
   ],
   "audit": {
@@ -499,5 +514,44 @@
       "SimplifyNext 5031317007 — Singapore"
     ],
     "deloitteOutcome": "Deloitte: no new verified fresher-eligible role"
+  },
+  "discoveryAudit": {
+    "priority": {
+      "size": 4,
+      "counts": {
+        "fresherIT": 1,
+        "nonIT": 2,
+        "training": 1,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 5,
+        "nonIT": 0,
+        "training": 1
+      }
+    },
+    "backup": {
+      "size": 1,
+      "counts": {
+        "fresherIT": 0,
+        "nonIT": 1,
+        "training": 0,
+        "unclassified": 0
+      },
+      "shortfalls": {
+        "fresherIT": 6,
+        "nonIT": 1,
+        "training": 2
+      }
+    },
+    "target": {
+      "priority": 10,
+      "backup": 10
+    },
+    "remaining": 5,
+    "duplicateExclusions": [],
+    "excludedCount": 0,
+    "needsFreshDiscovery": true,
+    "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   }
 }
