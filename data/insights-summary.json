@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "24 December 2026",
-  "active": 338,
-  "employers": 208,
-  "freshers": 321,
+  "verifiedThrough": "25 December 2026",
+  "active": 342,
+  "employers": 212,
+  "freshers": 325,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 114
+      "count": 115
     },
     {
       "label": "Mumbai",
@@ -19,11 +19,11 @@
     },
     {
       "label": "Indore",
-      "count": 16
+      "count": 17
     },
     {
       "label": "Gurugram",
-      "count": 14
+      "count": 15
     },
     {
       "label": "Noida",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 114
+      "count": 115
     },
     {
       "city": "Mumbai",
@@ -61,13 +61,13 @@
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
-      "count": 16
+      "count": 17
     },
     {
       "city": "Gurugram",
       "lat": 28.4595,
       "lng": 77.0266,
-      "count": 14
+      "count": 15
     },
     {
       "city": "Noida",
@@ -217,7 +217,7 @@
     },
     {
       "label": "JavaScript",
-      "count": 35
+      "count": 36
     },
     {
       "label": "REST APIs",
@@ -259,15 +259,15 @@
   "categories": [
     {
       "label": "it",
-      "count": 167
+      "count": 168
     },
     {
       "label": "nonit",
-      "count": 84
+      "count": 86
     },
     {
       "label": "internship",
-      "count": 69
+      "count": 70
     },
     {
       "label": "apprenticeship",
@@ -562,6 +562,10 @@
     {
       "date": "2026-12-24",
       "count": 2
+    },
+    {
+      "date": "2026-12-25",
+      "count": 4
     }
   ]
 }
