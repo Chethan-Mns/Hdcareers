@@ -1445,13 +1445,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/bambinos-live-inside-sales-specialist.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51808254964",
       "at": "2026-12-25T15:37:29.051277+00:00",
       "telegramMessageId": 848,
       "telegramDeliveredAt": "2026-12-25T15:37:27.603767+00:00",
       "telegramDateIst": "2026-12-25",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psp93e5onkbizXw-14MBq53kiM_y2g-Arc",
+      "acceptedAt": "2026-12-25T15:37:35.648031+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
