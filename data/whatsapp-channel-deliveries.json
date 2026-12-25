@@ -1433,13 +1433,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/nielseniq-analyst-employee-experience.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51763960921",
       "at": "2026-12-25T09:37:09.280336+00:00",
       "telegramMessageId": 847,
       "telegramDeliveredAt": "2026-12-25T09:37:07.568042+00:00",
       "telegramDateIst": "2026-12-25",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psr9n423F3sLX0Q-100Bq53kiM_y2g-ArY",
+      "acceptedAt": "2026-12-25T09:37:16.239236+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
