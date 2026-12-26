@@ -1469,13 +1469,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/starclinch-python-django-developer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51891352692",
       "at": "2026-12-26T03:38:55.508852+00:00",
       "telegramMessageId": 850,
       "telegramDeliveredAt": "2026-12-26T03:38:53.277632+00:00",
       "telegramDateIst": "2026-12-26",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsovSYJfp2PxX3w-1_4Bq53kiM_y2g-Ark",
+      "acceptedAt": "2026-12-26T03:39:02.700392+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
