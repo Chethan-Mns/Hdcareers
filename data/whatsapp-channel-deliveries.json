@@ -1481,13 +1481,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/accor-guest-service-associate-f-b-service.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51929385422",
       "at": "2026-12-26T09:39:15.379442+00:00",
       "telegramMessageId": 851,
       "telegramDeliveredAt": "2026-12-26T09:39:13.746248+00:00",
       "telegramDateIst": "2026-12-26",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqrnrwCt_ojetA-1_0Bq53kiM_y2g-Aro",
+      "acceptedAt": "2026-12-26T09:39:22.200022+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
