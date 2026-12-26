@@ -3327,9 +3327,11 @@
     {
       "page": "jobs/accor-guest-service-associate-f-b-service.html",
       "batchId": "admin-51891352692",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-26T03:36:56.442773+00:00",
-      "dueAt": "2026-12-26T09:38:53.277632+00:00"
+      "dueAt": "2026-12-26T09:38:53.277632+00:00",
+      "claimId": "51929385422",
+      "claimedAt": "2026-12-26T09:39:10.990316+00:00"
     },
     {
       "page": "jobs/qad-talent-acquisition-intern.html",
