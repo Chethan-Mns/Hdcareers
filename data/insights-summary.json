@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "25 December 2026",
-  "active": 342,
-  "employers": 212,
-  "freshers": 325,
+  "verifiedThrough": "26 December 2026",
+  "active": 346,
+  "employers": 213,
+  "freshers": 329,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 115
+      "count": 116
     },
     {
       "label": "Mumbai",
@@ -26,16 +26,16 @@
       "count": 15
     },
     {
+      "label": "Pune",
+      "count": 12
+    },
+    {
       "label": "Noida",
       "count": 11
     },
     {
-      "label": "Pune",
-      "count": 11
-    },
-    {
       "label": "Chennai",
-      "count": 9
+      "count": 10
     }
   ],
   "cityPins": [
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 115
+      "count": 116
     },
     {
       "city": "Mumbai",
@@ -70,22 +70,28 @@
       "count": 15
     },
     {
+      "city": "Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "count": 12
+    },
+    {
       "city": "Noida",
       "lat": 28.5355,
       "lng": 77.391,
       "count": 11
     },
     {
-      "city": "Pune",
-      "lat": 18.5204,
-      "lng": 73.8567,
-      "count": 11
-    },
-    {
       "city": "Chennai",
       "lat": 13.0827,
       "lng": 80.2707,
-      "count": 9
+      "count": 10
+    },
+    {
+      "city": "Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "count": 7
     },
     {
       "city": "Kolkata",
@@ -97,12 +103,6 @@
       "city": "Navi Mumbai",
       "lat": 19.033,
       "lng": 73.0297,
-      "count": 6
-    },
-    {
-      "city": "Delhi",
-      "lat": 28.6139,
-      "lng": 77.209,
       "count": 6
     },
     {
@@ -201,7 +201,7 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 60
+      "count": 61
     },
     {
       "label": "SQL",
@@ -209,7 +209,7 @@
     },
     {
       "label": "Communication",
-      "count": 47
+      "count": 48
     },
     {
       "label": "Java",
@@ -217,11 +217,11 @@
     },
     {
       "label": "JavaScript",
-      "count": 36
+      "count": 37
     },
     {
       "label": "REST APIs",
-      "count": 29
+      "count": 30
     },
     {
       "label": "Problem solving",
@@ -232,12 +232,12 @@
       "count": 22
     },
     {
-      "label": "Documentation",
+      "label": "Excel",
       "count": 20
     },
     {
-      "label": "Excel",
-      "count": 19
+      "label": "Documentation",
+      "count": 20
     },
     {
       "label": "Linux",
@@ -259,15 +259,15 @@
   "categories": [
     {
       "label": "it",
-      "count": 168
+      "count": 169
     },
     {
       "label": "nonit",
-      "count": 86
+      "count": 87
     },
     {
       "label": "internship",
-      "count": 70
+      "count": 72
     },
     {
       "label": "apprenticeship",
@@ -565,6 +565,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 4
+    },
+    {
+      "date": "2026-12-26",
       "count": 4
     }
   ]
