@@ -73,7 +73,10 @@
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     },
     {
       "id": "743999709552795",
@@ -143,7 +146,10 @@
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     },
     {
       "id": "744000167602149",
@@ -209,7 +215,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     },
     {
       "id": "744000161996480",
@@ -275,7 +284,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     },
     {
       "id": "213870db-ddfd-4519-9a57-54691d89cca5",
@@ -343,7 +355,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     }
   ],
   "backup": [
@@ -411,7 +426,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-26T03:36:16.067005+00:00"
     }
   ],
   "audit": {
