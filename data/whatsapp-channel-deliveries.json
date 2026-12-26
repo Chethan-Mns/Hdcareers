@@ -1493,13 +1493,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/qad-talent-acquisition-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "51969501324",
       "at": "2026-12-26T15:39:36.553690+00:00",
       "telegramMessageId": 852,
       "telegramDeliveredAt": "2026-12-26T15:39:34.762924+00:00",
       "telegramDateIst": "2026-12-26",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspYYuk_n1E_NlQ-18gBq53kiM_y2g-Ars",
+      "acceptedAt": "2026-12-26T15:39:43.934401+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
