@@ -3368,9 +3368,11 @@
     {
       "page": "jobs/accenture-customer-contact-comms-new-associate.html",
       "batchId": "admin-52051511960",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-27T03:36:29.153602+00:00",
-      "dueAt": "2026-12-27T09:37:33.167938+00:00"
+      "dueAt": "2026-12-27T09:37:33.167938+00:00",
+      "claimId": "52089201521",
+      "claimedAt": "2026-12-27T09:37:52.900949+00:00"
     },
     {
       "page": "jobs/hammoq-sales-representative.html",
