@@ -1529,13 +1529,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/accenture-customer-contact-comms-new-associate.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52089201521",
       "at": "2026-12-27T09:37:58.453196+00:00",
       "telegramMessageId": 855,
       "telegramDeliveredAt": "2026-12-27T09:37:56.914896+00:00",
       "telegramDateIst": "2026-12-27",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psoztx_5w4q8IH8-1yUBq53kiM_y2g-Ar4",
+      "acceptedAt": "2026-12-27T09:38:05.273389+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
