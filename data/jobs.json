@@ -4710,12 +4710,20 @@
       "Record keeping"
     ],
     "sourceName": "Avery Dennison SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "01 Dec 2026",
     "who": "Applicants meeting the employer's stated eligibility: Graduate in any discipline; freshers are accepted and no prior experience is required.",
     "workMode": "On-site",
     "publishedAt": "2026-12-01T03:36:38Z",
-    "id": 433
+    "id": 433,
+    "availabilityCheck": {
+      "id": 433,
+      "url": "https://jobs.smartrecruiters.com/AveryDennison/744000158204269",
+      "checkedAt": "2026-12-27T09:26:05.105365+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-27T09:26:05.340416+00:00"
   },
   {
     "apply": "https://jobs.smartrecruiters.com/playtolabs/744000162251452-business-development-associate-freshers-",
