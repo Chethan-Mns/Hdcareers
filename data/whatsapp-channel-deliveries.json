@@ -1541,13 +1541,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/hammoq-sales-representative.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52131449194",
       "at": "2026-12-27T15:38:19.950391+00:00",
       "telegramMessageId": 856,
       "telegramDeliveredAt": "2026-12-27T15:38:18.291485+00:00",
       "telegramDateIst": "2026-12-27",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsohdkzdaQu1zGM-100Bq53kiM_y2g-Ar8",
+      "acceptedAt": "2026-12-27T15:38:26.618902+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
