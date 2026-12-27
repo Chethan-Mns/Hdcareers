@@ -1,25 +1,25 @@
 {
-  "verifiedThrough": "26 December 2026",
-  "active": 346,
-  "employers": 213,
-  "freshers": 329,
+  "verifiedThrough": "27 December 2026",
+  "active": 351,
+  "employers": 216,
+  "freshers": 334,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 116
+      "count": 117
     },
     {
       "label": "Mumbai",
-      "count": 27
+      "count": 28
     },
     {
       "label": "Hyderabad",
-      "count": 23
+      "count": 24
     },
     {
       "label": "Indore",
-      "count": 17
+      "count": 18
     },
     {
       "label": "Gurugram",
@@ -43,25 +43,25 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 116
+      "count": 117
     },
     {
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 27
+      "count": 28
     },
     {
       "city": "Hyderabad",
       "lat": 17.385,
       "lng": 78.4867,
-      "count": 23
+      "count": 24
     },
     {
       "city": "Indore",
       "lat": 22.7196,
       "lng": 75.8577,
-      "count": 17
+      "count": 18
     },
     {
       "city": "Gurugram",
@@ -143,6 +143,11 @@
       "logo": "assets/company-approved/amazon-owner-20261019.png"
     },
     {
+      "name": "Accenture",
+      "count": 12,
+      "logo": "assets/company-icons/accenture-05dffab.png"
+    },
+    {
       "name": "Deloitte",
       "count": 12,
       "logo": "assets/company-icons/deloitte-b9f6b19.png"
@@ -153,13 +158,8 @@
       "logo": "assets/company-approved/ey.webp"
     },
     {
-      "name": "Accenture",
-      "count": 11,
-      "logo": "assets/company-icons/accenture-05dffab.png"
-    },
-    {
       "name": "Endeavor IT Solution",
-      "count": 10,
+      "count": 11,
       "logo": "assets/company-owner/endeavor-it-solution.png"
     },
     {
@@ -225,7 +225,7 @@
     },
     {
       "label": "Problem solving",
-      "count": 27
+      "count": 28
     },
     {
       "label": "Git",
@@ -259,15 +259,15 @@
   "categories": [
     {
       "label": "it",
-      "count": 169
+      "count": 170
     },
     {
       "label": "nonit",
-      "count": 87
+      "count": 89
     },
     {
       "label": "internship",
-      "count": 72
+      "count": 74
     },
     {
       "label": "apprenticeship",
@@ -570,6 +570,10 @@
     {
       "date": "2026-12-26",
       "count": 4
+    },
+    {
+      "date": "2026-12-27",
+      "count": 5
     }
   ]
 }
