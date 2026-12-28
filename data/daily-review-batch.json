@@ -65,7 +65,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-28T03:39:17.849330+00:00"
     },
     {
       "id": "744000149871570",
@@ -131,75 +134,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
-    },
-    {
-      "id": "5469564008",
-      "slotType": "internship",
-      "company": "Karya",
-      "role": "Research Engineering Intern — AI Evaluations",
-      "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-      "cat": "internship",
-      "elig": "Pursuing or recently completed a bachelor’s or master’s in computer science, machine learning, NLP or a related field. Strong Python and basic statistics required.",
-      "desc": "Help build and run AI evaluations for languages and contexts that are underrepresented in standard benchmarks.",
-      "resp": [
-        "Prepare datasets and run inference through model APIs",
-        "Monitor annotation workflows and run data quality checks",
-        "Analyze evaluation results and maintain reproducible tooling"
-      ],
-      "skills": [
-        "Python",
-        "Pandas",
-        "Model evaluation",
-        "Statistics",
-        "Data quality"
-      ],
-      "workMode": "Not Specified",
-      "salary": "Not Disclosed",
-      "batch": "Not Specified",
-      "postedDate": "Not Specified",
-      "expYears": "Internship; prior employment not required",
-      "sourceName": "Karya Greenhouse",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official posting and application route checked; automated repository preflight required.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "currentCheckAt": "2026-12-28T03:38:23Z",
-        "officialEvidence": "Exact Bengaluru posting includes its application form and explicitly accepts current or recent degree students."
       },
-      "job": {
-        "company": "Karya",
-        "role": "Research Engineering Intern — AI Evaluations",
-        "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
-        "cat": "internship",
-        "elig": "Pursuing or recently completed a bachelor’s or master’s in computer science, machine learning, NLP or a related field. Strong Python and basic statistics required.",
-        "desc": "Help build and run AI evaluations for languages and contexts that are underrepresented in standard benchmarks.",
-        "resp": [
-          "Prepare datasets and run inference through model APIs",
-          "Monitor annotation workflows and run data quality checks",
-          "Analyze evaluation results and maintain reproducible tooling"
-        ],
-        "skills": [
-          "Python",
-          "Pandas",
-          "Model evaluation",
-          "Statistics",
-          "Data quality"
-        ],
-        "workMode": "Not Specified",
-        "salary": "Not Disclosed",
-        "batch": "Not Specified",
-        "postedDate": "Not Specified",
-        "expYears": "Internship; prior employment not required",
-        "sourceName": "Karya Greenhouse",
-        "jobId": "5469564008",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed"
-      }
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-28T03:39:17.849330+00:00"
     },
     {
       "id": "6272361004",
@@ -265,7 +203,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-28T03:39:17.849330+00:00"
     }
   ],
   "backup": [
@@ -333,22 +274,25 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-28T03:39:17.849330+00:00"
     }
   ],
   "discoveryAudit": {
     "priority": {
-      "size": 4,
+      "size": 3,
       "counts": {
         "fresherIT": 0,
         "nonIT": 2,
-        "training": 2,
+        "training": 1,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
         "nonIT": 0,
-        "training": 0
+        "training": 1
       }
     },
     "backup": {
@@ -369,9 +313,16 @@
       "priority": 10,
       "backup": 10
     },
-    "remaining": 5,
-    "duplicateExclusions": [],
-    "excludedCount": 0,
+    "remaining": 4,
+    "duplicateExclusions": [
+      {
+        "id": "5469564008",
+        "company": "Karya",
+        "reason": "previously_reviewed_official_requisition",
+        "officialUrl": "https://job-boards.greenhouse.io/karya/jobs/5469564008"
+      }
+    ],
+    "excludedCount": 1,
     "needsFreshDiscovery": true,
     "note": "Incomplete shortlists are reported, never padded with duplicate or unverified jobs."
   },
