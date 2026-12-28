@@ -1565,13 +1565,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/vroutes-marketing-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52218373695",
       "at": "2026-12-28T03:39:04.765883+00:00",
       "telegramMessageId": 858,
       "telegramDeliveredAt": "2026-12-28T03:39:03.180234+00:00",
       "telegramDateIst": "2026-12-28",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrxPjum_JwFZWs-14YBq53kiM_y2g-AsE",
+      "acceptedAt": "2026-12-28T03:39:11.952652+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
