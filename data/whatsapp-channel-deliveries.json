@@ -1577,13 +1577,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/accenture-claims-management-new-associate.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52268007030",
       "at": "2026-12-28T09:39:25.200413+00:00",
       "telegramMessageId": 859,
       "telegramDeliveredAt": "2026-12-28T09:39:23.425715+00:00",
       "telegramDateIst": "2026-12-28",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspzJFxUcX8Qbf4-18oBq53kiM_y2g-AsI",
+      "acceptedAt": "2026-12-28T09:39:31.914772+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
