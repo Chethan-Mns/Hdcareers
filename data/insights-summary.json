@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "27 December 2026",
-  "active": 351,
+  "verifiedThrough": "28 December 2026",
+  "active": 354,
   "employers": 216,
-  "freshers": 334,
+  "freshers": 337,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 117
+      "count": 119
     },
     {
       "label": "Mumbai",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 117
+      "count": 119
     },
     {
       "city": "Mumbai",
@@ -91,7 +91,7 @@
       "city": "Delhi",
       "lat": 28.6139,
       "lng": 77.209,
-      "count": 7
+      "count": 8
     },
     {
       "city": "Kolkata",
@@ -138,14 +138,14 @@
   ],
   "topCompanies": [
     {
+      "name": "Accenture",
+      "count": 13,
+      "logo": "assets/company-icons/accenture-05dffab.png"
+    },
+    {
       "name": "Amazon",
       "count": 13,
       "logo": "assets/company-approved/amazon-owner-20261019.png"
-    },
-    {
-      "name": "Accenture",
-      "count": 12,
-      "logo": "assets/company-icons/accenture-05dffab.png"
     },
     {
       "name": "Deloitte",
@@ -209,7 +209,7 @@
     },
     {
       "label": "Communication",
-      "count": 48
+      "count": 49
     },
     {
       "label": "Java",
@@ -232,12 +232,12 @@
       "count": 22
     },
     {
-      "label": "Excel",
+      "label": "Documentation",
       "count": 20
     },
     {
-      "label": "Documentation",
-      "count": 20
+      "label": "Excel",
+      "count": 19
     },
     {
       "label": "Linux",
@@ -252,7 +252,7 @@
       "count": 15
     },
     {
-      "label": "English communication",
+      "label": "Attention to detail",
       "count": 14
     }
   ],
@@ -263,11 +263,11 @@
     },
     {
       "label": "nonit",
-      "count": 89
+      "count": 91
     },
     {
       "label": "internship",
-      "count": 74
+      "count": 75
     },
     {
       "label": "apprenticeship",
@@ -469,7 +469,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 10
+      "count": 9
     },
     {
       "date": "2026-12-02",
@@ -574,6 +574,10 @@
     {
       "date": "2026-12-27",
       "count": 5
+    },
+    {
+      "date": "2026-12-28",
+      "count": 4
     }
   ]
 }
