@@ -1601,13 +1601,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/cloudsek-product-specialist-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52391238488",
       "at": "2026-12-28T21:40:25.927950+00:00",
       "telegramMessageId": 861,
       "telegramDeliveredAt": "2026-12-28T21:40:24.032209+00:00",
       "telegramDateIst": "2026-12-29",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsomeV6FddiJAfM-1xMBq53kiM_y2g-AsQ",
+      "acceptedAt": "2026-12-28T21:40:31.947982+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
