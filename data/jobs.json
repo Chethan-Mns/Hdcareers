@@ -3193,13 +3193,21 @@
       "MS Office"
     ],
     "sourceName": "Turner & Townsend SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "06 Dec 2026",
     "who": "Applicants meeting the employer's stated eligibility: Graduate with strong communication and commercial skills; 0–2 years of relevant experience.",
     "workMode": "On-site",
     "publishedAt": "2026-12-06T03:33:52Z",
     "id": 457,
-    "logoPath": "assets/company-owner/turner-townsend-owner-20261024.webp"
+    "logoPath": "assets/company-owner/turner-townsend-owner-20261024.webp",
+    "availabilityCheck": {
+      "id": 457,
+      "url": "https://jobs.smartrecruiters.com/turnertownsend/744000143750410",
+      "checkedAt": "2026-12-28T23:57:33.119322+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-28T23:57:33.394706+00:00"
   },
   {
     "apply": "https://jobs.smartrecruiters.com/WCube/743999778342501-category-sourcing-executive",
@@ -5366,12 +5374,20 @@
       "CI/CD"
     ],
     "sourceName": "QAD SmartRecruiters",
-    "status": "active",
+    "status": "expired",
     "verifiedDate": "29 Nov 2026",
     "who": "Applicants meeting the employer's stated eligibility: Recent graduate in computer science, IT or a related discipline with foundational programming and database knowledge; fresher apprenticeship.",
     "workMode": "Hybrid",
     "publishedAt": "2026-11-29T03:34:57Z",
-    "id": 421
+    "id": 421,
+    "availabilityCheck": {
+      "id": 421,
+      "url": "https://jobs.smartrecruiters.com/QADInc/744000161284809-apprentice-engineer",
+      "checkedAt": "2026-12-28T23:57:58.194419+00:00",
+      "state": "expired",
+      "reason": "SmartRecruiters public posting inventory marks the exact job inactive"
+    },
+    "closedAt": "2026-12-28T23:57:58.484925+00:00"
   },
   {
     "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01674390_en",
