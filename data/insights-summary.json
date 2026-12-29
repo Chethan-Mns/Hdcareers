@@ -1,17 +1,17 @@
 {
-  "verifiedThrough": "28 December 2026",
-  "active": 354,
-  "employers": 216,
-  "freshers": 337,
+  "verifiedThrough": "29 December 2026",
+  "active": 355,
+  "employers": 217,
+  "freshers": 338,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 119
+      "count": 120
     },
     {
       "label": "Mumbai",
-      "count": 28
+      "count": 26
     },
     {
       "label": "Hyderabad",
@@ -43,13 +43,13 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 119
+      "count": 120
     },
     {
       "city": "Mumbai",
       "lat": 19.076,
       "lng": 72.8777,
-      "count": 28
+      "count": 26
     },
     {
       "city": "Hyderabad",
@@ -91,7 +91,7 @@
       "city": "Delhi",
       "lat": 28.6139,
       "lng": 77.209,
-      "count": 8
+      "count": 9
     },
     {
       "city": "Kolkata",
@@ -201,11 +201,11 @@
   "topSkills": [
     {
       "label": "Python",
-      "count": 61
+      "count": 60
     },
     {
       "label": "SQL",
-      "count": 55
+      "count": 54
     },
     {
       "label": "Communication",
@@ -213,11 +213,11 @@
     },
     {
       "label": "Java",
-      "count": 39
+      "count": 38
     },
     {
       "label": "JavaScript",
-      "count": 37
+      "count": 36
     },
     {
       "label": "REST APIs",
@@ -241,7 +241,11 @@
     },
     {
       "label": "Linux",
-      "count": 18
+      "count": 17
+    },
+    {
+      "label": "Attention to detail",
+      "count": 15
     },
     {
       "label": "HTML",
@@ -250,10 +254,6 @@
     {
       "label": "C++",
       "count": 15
-    },
-    {
-      "label": "Attention to detail",
-      "count": 14
     }
   ],
   "categories": [
@@ -267,11 +267,11 @@
     },
     {
       "label": "internship",
-      "count": 75
+      "count": 77
     },
     {
       "label": "apprenticeship",
-      "count": 10
+      "count": 9
     },
     {
       "label": "experienced",
@@ -461,7 +461,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-11-30",
@@ -489,7 +489,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-12-07",
@@ -578,6 +578,10 @@
     {
       "date": "2026-12-28",
       "count": 4
+    },
+    {
+      "date": "2026-12-29",
+      "count": 3
     }
   ]
 }
