@@ -1637,13 +1637,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/paytm-money-business-growth-intern-broking.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52554247103",
       "at": "2026-12-29T15:37:31.213005+00:00",
       "telegramMessageId": 864,
       "telegramDeliveredAt": "2026-12-29T15:37:29.606770+00:00",
       "telegramDateIst": "2026-12-29",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspTVWdt0Q_MQNQ-14MBq53kiM_y2g-Asc",
+      "acceptedAt": "2026-12-29T15:37:38.507311+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
