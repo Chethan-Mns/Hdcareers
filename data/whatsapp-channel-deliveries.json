@@ -1649,13 +1649,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/weekday-data-entry-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52619174841",
       "at": "2026-12-29T21:40:57.102759+00:00",
       "telegramMessageId": 865,
       "telegramDeliveredAt": "2026-12-29T21:40:55.039298+00:00",
       "telegramDateIst": "2026-12-30",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PspD5fsFGn0mPfs-17wBq53kiM_y2g-Asg",
+      "acceptedAt": "2026-12-29T21:41:03.624035+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
