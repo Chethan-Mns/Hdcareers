@@ -3510,9 +3510,11 @@
     {
       "page": "jobs/weekday-sdr-intern.html",
       "batchId": "admin-52672446089",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-30T03:37:47.985058+00:00",
-      "dueAt": "2026-12-30T21:39:50.015480+00:00"
+      "dueAt": "2026-12-30T21:39:50.015480+00:00",
+      "claimId": "52845452865",
+      "claimedAt": "2026-12-30T21:40:09.455293+00:00"
     }
   ]
 }
