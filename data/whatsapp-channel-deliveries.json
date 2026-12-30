@@ -1673,13 +1673,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/accenture-customer-service-new-associate.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52723035940",
       "at": "2026-12-30T09:39:30.751911+00:00",
       "telegramMessageId": 867,
       "telegramDeliveredAt": "2026-12-30T09:39:29.195659+00:00",
       "telegramDateIst": "2026-12-30",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrRKi8o7jjJEqc-188Bq53kiM_y2g-Aso",
+      "acceptedAt": "2026-12-30T09:39:37.712796+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
