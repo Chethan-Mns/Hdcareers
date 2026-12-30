@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "29 December 2026",
-  "active": 355,
-  "employers": 217,
-  "freshers": 338,
+  "verifiedThrough": "30 December 2026",
+  "active": 359,
+  "employers": 218,
+  "freshers": 342,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 120
+      "count": 121
     },
     {
       "label": "Mumbai",
@@ -27,14 +27,14 @@
     },
     {
       "label": "Pune",
-      "count": 12
+      "count": 13
     },
     {
       "label": "Noida",
       "count": 11
     },
     {
-      "label": "Chennai",
+      "label": "Delhi",
       "count": 10
     }
   ],
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 120
+      "count": 121
     },
     {
       "city": "Mumbai",
@@ -73,7 +73,7 @@
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
-      "count": 12
+      "count": 13
     },
     {
       "city": "Noida",
@@ -82,16 +82,16 @@
       "count": 11
     },
     {
+      "city": "Delhi",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "count": 10
+    },
+    {
       "city": "Chennai",
       "lat": 13.0827,
       "lng": 80.2707,
       "count": 10
-    },
-    {
-      "city": "Delhi",
-      "lat": 28.6139,
-      "lng": 77.209,
-      "count": 9
     },
     {
       "city": "Kolkata",
@@ -139,7 +139,7 @@
   "topCompanies": [
     {
       "name": "Accenture",
-      "count": 13,
+      "count": 14,
       "logo": "assets/company-icons/accenture-05dffab.png"
     },
     {
@@ -188,14 +188,14 @@
       "logo": "assets/company-icons/cognizant-8d169ac.png"
     },
     {
+      "name": "Weekday",
+      "count": 4,
+      "logo": ""
+    },
+    {
       "name": "Hevo Data",
       "count": 4,
       "logo": "assets/company-icons/hevo-data-998c6b2.png"
-    },
-    {
-      "name": "Instawork",
-      "count": 4,
-      "logo": "assets/company-icons/instawork-1354fb3-766611ddc5.png"
     }
   ],
   "topSkills": [
@@ -209,7 +209,7 @@
     },
     {
       "label": "Communication",
-      "count": 49
+      "count": 51
     },
     {
       "label": "Java",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Documentation",
-      "count": 20
+      "count": 21
     },
     {
       "label": "Excel",
@@ -259,15 +259,15 @@
   "categories": [
     {
       "label": "it",
-      "count": 170
+      "count": 171
     },
     {
       "label": "nonit",
-      "count": 91
+      "count": 93
     },
     {
       "label": "internship",
-      "count": 77
+      "count": 78
     },
     {
       "label": "apprenticeship",
@@ -582,6 +582,10 @@
     {
       "date": "2026-12-29",
       "count": 3
+    },
+    {
+      "date": "2026-12-30",
+      "count": 4
     }
   ]
 }
