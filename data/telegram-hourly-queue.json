@@ -3490,9 +3490,11 @@
     {
       "page": "jobs/accenture-customer-service-new-associate.html",
       "batchId": "admin-52672446089",
-      "status": "pending",
+      "status": "sending",
       "queuedAt": "2026-12-30T03:37:47.985058+00:00",
-      "dueAt": "2026-12-30T09:39:09.721855+00:00"
+      "dueAt": "2026-12-30T09:39:09.721855+00:00",
+      "claimId": "52723035940",
+      "claimedAt": "2026-12-30T09:39:24.381386+00:00"
     },
     {
       "page": "jobs/radisson-hotel-group-human-resources-associate.html",
