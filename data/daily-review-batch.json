@@ -67,7 +67,10 @@
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-30T03:37:06.760316+00:00"
     },
     {
       "id": "AIOC-S01681261",
@@ -133,7 +136,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Browser-compatible official-page render is active (Exact role and application call-to-action found on official URL)",
+      "precheckCheckedAt": "2026-12-30T03:37:06.760316+00:00"
     },
     {
       "id": "744000162000619",
@@ -199,7 +205,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-30T03:37:06.760316+00:00"
     },
     {
       "id": "ed366116-2c23-48a9-9c8f-a6d46686ee67",
@@ -265,7 +274,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Lever public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2026-12-30T03:37:06.760316+00:00"
     }
   ],
   "backup": [],
