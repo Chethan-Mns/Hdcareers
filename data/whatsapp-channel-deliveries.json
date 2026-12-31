@@ -1721,13 +1721,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/prometteur-solutions-field-sales-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52941798059",
       "at": "2026-12-31T09:43:23.937748+00:00",
       "telegramMessageId": 871,
       "telegramDeliveredAt": "2026-12-31T09:43:22.327402+00:00",
       "telegramDateIst": "2026-12-31",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "Psp.wQm6N_dWkBo-1wMBq53kiM_y2g-As4",
+      "acceptedAt": "2026-12-31T09:43:30.671919+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
