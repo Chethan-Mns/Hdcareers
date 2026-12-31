@@ -1733,13 +1733,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/scopely-intern-art-royal-lounge-casino.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52992941101",
       "at": "2026-12-31T15:43:43.125499+00:00",
       "telegramMessageId": 872,
       "telegramDeliveredAt": "2026-12-31T15:43:41.262186+00:00",
       "telegramDateIst": "2026-12-31",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrJfGeuElJ3H8k-1_UBq53kiM_y2g-As8",
+      "acceptedAt": "2026-12-31T15:43:50.407606+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
