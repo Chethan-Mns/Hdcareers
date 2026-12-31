@@ -1709,13 +1709,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/accor-general-maintenance-technician-chemical-engineer.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "52895690693",
       "at": "2026-12-31T03:43:04.065136+00:00",
       "telegramMessageId": 870,
       "telegramDeliveredAt": "2026-12-31T03:43:01.806436+00:00",
       "telegramDateIst": "2026-12-31",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsoEEN2TH58Zrqw-17QBq53kiM_y2g-As0",
+      "acceptedAt": "2026-12-31T03:43:11.549140+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
