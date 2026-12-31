@@ -3520,20 +3520,25 @@
     {
       "page": "jobs/accor-general-maintenance-technician-chemical-engineer.html",
       "batchId": "admin-52895690693",
-      "status": "pending",
-      "queuedAt": "2026-12-31T03:41:46.567865+00:00"
+      "status": "sending",
+      "queuedAt": "2026-12-31T03:41:46.567865+00:00",
+      "dueAt": "2026-12-31T03:41:46.567865+00:00",
+      "claimId": "52895690693",
+      "claimedAt": "2026-12-31T03:42:27.846714+00:00"
     },
     {
       "page": "jobs/prometteur-solutions-field-sales-intern.html",
       "batchId": "admin-52895690693",
       "status": "pending",
-      "queuedAt": "2026-12-31T03:41:46.567865+00:00"
+      "queuedAt": "2026-12-31T03:41:46.567865+00:00",
+      "dueAt": "2026-12-31T04:41:46.567865+00:00"
     },
     {
       "page": "jobs/scopely-intern-art-royal-lounge-casino.html",
       "batchId": "admin-52895690693",
       "status": "pending",
-      "queuedAt": "2026-12-31T03:41:46.567865+00:00"
+      "queuedAt": "2026-12-31T03:41:46.567865+00:00",
+      "dueAt": "2026-12-31T05:41:46.567865+00:00"
     }
   ]
 }
