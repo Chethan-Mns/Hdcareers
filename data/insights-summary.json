@@ -1,13 +1,13 @@
 {
-  "verifiedThrough": "30 December 2026",
-  "active": 359,
-  "employers": 218,
-  "freshers": 342,
+  "verifiedThrough": "31 December 2026",
+  "active": 362,
+  "employers": 219,
+  "freshers": 345,
   "experienced": 15,
   "locations": [
     {
       "label": "Bengaluru",
-      "count": 121
+      "count": 122
     },
     {
       "label": "Mumbai",
@@ -27,7 +27,7 @@
     },
     {
       "label": "Pune",
-      "count": 13
+      "count": 14
     },
     {
       "label": "Noida",
@@ -43,7 +43,7 @@
       "city": "Bengaluru",
       "lat": 12.9716,
       "lng": 77.5946,
-      "count": 121
+      "count": 122
     },
     {
       "city": "Mumbai",
@@ -73,7 +73,7 @@
       "city": "Pune",
       "lat": 18.5204,
       "lng": 73.8567,
-      "count": 13
+      "count": 14
     },
     {
       "city": "Noida",
@@ -209,7 +209,7 @@
     },
     {
       "label": "Communication",
-      "count": 51
+      "count": 52
     },
     {
       "label": "Java",
@@ -237,7 +237,7 @@
     },
     {
       "label": "Excel",
-      "count": 19
+      "count": 20
     },
     {
       "label": "Linux",
@@ -259,7 +259,7 @@
   "categories": [
     {
       "label": "it",
-      "count": 171
+      "count": 172
     },
     {
       "label": "nonit",
@@ -267,7 +267,7 @@
     },
     {
       "label": "internship",
-      "count": 78
+      "count": 80
     },
     {
       "label": "apprenticeship",
@@ -586,6 +586,10 @@
     {
       "date": "2026-12-30",
       "count": 4
+    },
+    {
+      "date": "2026-12-31",
+      "count": 3
     }
   ]
 }
