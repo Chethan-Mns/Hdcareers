@@ -1757,13 +1757,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/hammoq-creative-interns.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "53119931084",
       "at": "2027-01-01T09:33:52.429760+00:00",
       "telegramMessageId": 874,
       "telegramDeliveredAt": "2027-01-01T09:33:50.761346+00:00",
       "telegramDateIst": "2027-01-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsqtNr4P1wL6ymU-1.8Bq53kiM_y2g-AtE",
+      "acceptedAt": "2027-01-01T09:33:59.006836+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
