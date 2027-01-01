@@ -71,7 +71,10 @@
         "field": "nonit",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
+      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
     },
     {
       "id": "6130499004",
@@ -137,7 +140,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
     },
     {
       "id": "744000167422370",
@@ -203,7 +209,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
     }
   ],
   "backup": [
@@ -271,7 +280,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
     },
     {
       "id": "6115382004",
@@ -337,7 +349,10 @@
         "field": "internship",
         "expType": "internship",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "source-active",
+      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
+      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
     }
   ],
   "discoveryAudit": {
