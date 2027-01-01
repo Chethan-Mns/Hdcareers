@@ -1745,13 +1745,16 @@
       "provider": "Whapi.Cloud"
     },
     "jobs/fresh-prints-inside-sales-intern.html": {
-      "status": "sending",
+      "status": "provider_accepted",
       "claimId": "53082704956",
       "at": "2027-01-01T03:33:39.264458+00:00",
       "telegramMessageId": 873,
       "telegramDeliveredAt": "2027-01-01T03:33:37.564110+00:00",
       "telegramDateIst": "2027-01-01",
-      "channelId": "120363419928883930@newsletter"
+      "channelId": "120363419928883930@newsletter",
+      "providerMessageId": "PsrnGMAZ.311IAM-1_MBq53kiM_y2g-AtA",
+      "acceptedAt": "2027-01-01T03:33:45.928663+00:00",
+      "provider": "Whapi.Cloud"
     }
   }
 }
