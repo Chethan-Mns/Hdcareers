@@ -73,7 +73,10 @@
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "Official page loaded but role/application evidence was insufficient",
+      "precheckCheckedAt": "2027-01-02T03:37:27.462331+00:00"
     },
     {
       "id": "JR0288952",
@@ -141,7 +144,10 @@
         "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      }
+      },
+      "precheckStatus": "unsure",
+      "precheckReason": "HTTP 429; availability unconfirmed",
+      "precheckCheckedAt": "2027-01-02T03:37:27.462331+00:00"
     }
   ],
   "backup": [],
