@@ -1,394 +1,184 @@
 {
-  "batchId": "2027-01-01-daily-fresher-auto-20270101033111",
-  "generatedAt": "2027-01-01T03:31:11Z",
-  "updatedAt": "2027-01-01T03:31:11Z",
+  "batchId": "2027-01-02-daily-fresher-auto-20270102033702",
+  "generatedAt": "2027-01-02T03:37:02Z",
+  "updatedAt": "2027-01-02T03:37:02Z",
   "timezone": "Asia/Kolkata",
   "status": "reviewing",
   "policyVersion": "2026-11-28-owner-verified-auto-publish",
-  "sourcePolicy": "Exact live official postings only; automated preflight supplies source-active verdict. No owner decision is set.",
+  "sourcePolicy": "Official exact postings; automated source evidence supplied by rank workflow. No owner decisions are set.",
   "priority": [
     {
-      "id": "261009440",
-      "slotType": "nonit",
-      "company": "Citi",
-      "role": "Tax Analyst",
-      "loc": "Mumbai, Maharashtra, India",
-      "apply": "https://jobs.citi.com/job/mumbai/tax-analyst/287/103413795776",
-      "cat": "nonit",
-      "elig": "Bachelor’s degree; 0–2 years of experience. No graduation year specified.",
-      "desc": "Support tax compliance, filing and financial reporting while reviewing tax data and processes.",
+      "id": "115364",
+      "slotType": "it",
+      "company": "Deloitte",
+      "role": "Consultant — SAP EPM Group Reporting and Consolidation",
+      "loc": "Ahmedabad, Gujarat, India",
+      "apply": "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-EPM-GR-Consol-Ahmedabad-Finance-Transformation-Business-Finance/61493144/",
+      "cat": "it",
+      "elig": "The full-time Consultant posting explicitly welcomes newly qualified CAs with zero years of experience. It seeks a bachelor’s or master’s degree and strong accounting and consolidation fundamentals. SAP exposure is preferred, not mandatory for freshers.",
+      "desc": "Support SAP finance transformation engagements by configuring group reporting tools, reconciling financial data, and testing consolidation processes.",
       "resp": [
-        "Support tax accounting and filings",
-        "Review data for inconsistencies",
-        "Document process and control improvements"
+        "Assist with SAP Group Reporting and SAP BPC configuration",
+        "Reconcile financial data and validate consolidation results",
+        "Prepare and execute test cases and document defects"
       ],
       "skills": [
-        "Tax compliance",
-        "Financial reporting",
-        "Data review",
-        "Process documentation"
+        "SAP Group Reporting",
+        "SAP BPC",
+        "Financial consolidation",
+        "Reconciliation",
+        "Test documentation"
       ],
-      "sourceName": "Citi Careers",
+      "sourceName": "Deloitte South Asia Careers",
       "salary": "Not Disclosed",
-      "workMode": "Hybrid",
+      "workMode": "Not Specified",
       "batch": "Not Specified",
-      "postedDate": "2026-11-17",
+      "postedDate": "Not Specified",
       "expYears": "Fresher; zero experience accepted",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official listing and requisition-bound application route inspected; independent automated preflight pending.",
+      "verificationReason": "Exact official posting and requisition-bound application route inspected; independent automated source preflight pending.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "recordedAt": "2027-01-01T03:31:11Z",
-        "officialEvidence": "The official full-time listing accepts zero years; the exact Workday route opened the Tax Analyst application for 261009440."
+        "recordedAt": "2027-01-02T03:37:02Z",
+        "officialEvidence": "Official posting 61493144 explicitly describes its CA-fresher track and is full-time; the SAP SuccessFactors application sign-in retained exact employer requisition 115364."
       },
       "job": {
-        "company": "Citi",
-        "role": "Tax Analyst",
-        "loc": "Mumbai, Maharashtra, India",
-        "apply": "https://jobs.citi.com/job/mumbai/tax-analyst/287/103413795776",
-        "cat": "nonit",
-        "elig": "Bachelor’s degree; 0–2 years of experience. No graduation year specified.",
-        "desc": "Support tax compliance, filing and financial reporting while reviewing tax data and processes.",
+        "company": "Deloitte",
+        "role": "Consultant — SAP EPM Group Reporting and Consolidation",
+        "loc": "Ahmedabad, Gujarat, India",
+        "apply": "https://southasiacareers.deloitte.com/job/Ahmedabad-Consultant-SAP-EPM-GR-Consol-Ahmedabad-Finance-Transformation-Business-Finance/61493144/",
+        "cat": "it",
+        "elig": "The full-time Consultant posting explicitly welcomes newly qualified CAs with zero years of experience. It seeks a bachelor’s or master’s degree and strong accounting and consolidation fundamentals. SAP exposure is preferred, not mandatory for freshers.",
+        "desc": "Support SAP finance transformation engagements by configuring group reporting tools, reconciling financial data, and testing consolidation processes.",
         "resp": [
-          "Support tax accounting and filings",
-          "Review data for inconsistencies",
-          "Document process and control improvements"
+          "Assist with SAP Group Reporting and SAP BPC configuration",
+          "Reconcile financial data and validate consolidation results",
+          "Prepare and execute test cases and document defects"
         ],
         "skills": [
-          "Tax compliance",
-          "Financial reporting",
-          "Data review",
-          "Process documentation"
+          "SAP Group Reporting",
+          "SAP BPC",
+          "Financial consolidation",
+          "Reconciliation",
+          "Test documentation"
         ],
-        "sourceName": "Citi Careers",
+        "sourceName": "Deloitte South Asia Careers",
         "salary": "Not Disclosed",
-        "workMode": "Hybrid",
+        "workMode": "Not Specified",
         "batch": "Not Specified",
-        "postedDate": "2026-11-17",
+        "postedDate": "Not Specified",
         "expYears": "Fresher; zero experience accepted",
-        "jobId": "261009440",
-        "field": "nonit",
+        "jobId": "115364",
+        "field": "it",
         "expType": "fresher",
         "status": "unreviewed"
-      },
-      "precheckStatus": "unsure",
-      "precheckReason": "Exact official JobPosting structured data exists, but a live application route is still required",
-      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
+      }
     },
     {
-      "id": "6130499004",
-      "slotType": "internship",
-      "company": "Fresh Prints",
-      "role": "Inside Sales Intern",
-      "loc": "Remote, India",
-      "apply": "https://job-boards.greenhouse.io/freshprints/jobs/6130499004",
-      "cat": "internship",
-      "elig": "Students in any year of study, including final-year students. Available 7:30 PM–2:00 AM IST on weekdays and for at least three weeks.",
-      "desc": "Work with US customers on inbound custom-apparel sales and manage leads from first call through follow-up.",
-      "resp": [
-        "Handle warm inbound leads",
-        "Follow up on accounts and manage the sales pipeline",
-        "Learn product sourcing and client negotiation from sales managers"
-      ],
-      "skills": [
-        "Spoken English",
-        "Client communication",
-        "Sales pipeline management",
-        "Negotiation"
-      ],
-      "sourceName": "Fresh Prints Greenhouse",
-      "salary": "Not Disclosed",
-      "workMode": "Remote",
-      "batch": "Not Specified",
-      "postedDate": "Not Specified",
-      "expYears": "Fresher-eligible internship; no prior employment required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official listing and requisition-bound application route inspected; independent automated preflight pending.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "recordedAt": "2027-01-01T03:31:11Z",
-        "officialEvidence": "The exact official India Remote posting includes an embedded candidate form and explicitly accepts students from all years."
-      },
-      "job": {
-        "company": "Fresh Prints",
-        "role": "Inside Sales Intern",
-        "loc": "Remote, India",
-        "apply": "https://job-boards.greenhouse.io/freshprints/jobs/6130499004",
-        "cat": "internship",
-        "elig": "Students in any year of study, including final-year students. Available 7:30 PM–2:00 AM IST on weekdays and for at least three weeks.",
-        "desc": "Work with US customers on inbound custom-apparel sales and manage leads from first call through follow-up.",
-        "resp": [
-          "Handle warm inbound leads",
-          "Follow up on accounts and manage the sales pipeline",
-          "Learn product sourcing and client negotiation from sales managers"
-        ],
-        "skills": [
-          "Spoken English",
-          "Client communication",
-          "Sales pipeline management",
-          "Negotiation"
-        ],
-        "sourceName": "Fresh Prints Greenhouse",
-        "salary": "Not Disclosed",
-        "workMode": "Remote",
-        "batch": "Not Specified",
-        "postedDate": "Not Specified",
-        "expYears": "Fresher-eligible internship; no prior employment required",
-        "jobId": "6130499004",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
-    },
-    {
-      "id": "744000167422370",
-      "slotType": "internship",
-      "company": "HAMMOQ",
-      "role": "Creative Interns",
-      "loc": "Ujjain, Madhya Pradesh, India",
-      "apply": "https://jobs.smartrecruiters.com/HAMMOQ/744000167422370-creative-interns",
-      "cat": "internship",
-      "elig": "Freshers and students with relevant creative interests are eligible. No specific degree or graduation year is stated.",
-      "desc": "Assist the creative team in one of the listed tracks: graphic design, content creation, video editing or videography.",
-      "resp": [
-        "Create visual or short-form content in the assigned track",
-        "Edit or refine assets with feedback",
-        "Coordinate with the creative team on briefs and delivery"
-      ],
-      "skills": [
-        "Graphic design",
-        "Content creation",
-        "Video editing",
-        "Videography"
-      ],
-      "sourceName": "HAMMOQ SmartRecruiters",
-      "salary": "Not Disclosed",
-      "workMode": "Not Specified",
-      "batch": "Not Specified",
-      "postedDate": "Not Specified",
-      "expYears": "Fresher-eligible internship; no prior employment required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official listing and requisition-bound application route inspected; independent automated preflight pending.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "recordedAt": "2027-01-01T03:31:11Z",
-        "officialEvidence": "The official listing specifies a full-time internship in Ujjain and the exact Easy Apply form showed candidate information fields."
-      },
-      "job": {
-        "company": "HAMMOQ",
-        "role": "Creative Interns",
-        "loc": "Ujjain, Madhya Pradesh, India",
-        "apply": "https://jobs.smartrecruiters.com/HAMMOQ/744000167422370-creative-interns",
-        "cat": "internship",
-        "elig": "Freshers and students with relevant creative interests are eligible. No specific degree or graduation year is stated.",
-        "desc": "Assist the creative team in one of the listed tracks: graphic design, content creation, video editing or videography.",
-        "resp": [
-          "Create visual or short-form content in the assigned track",
-          "Edit or refine assets with feedback",
-          "Coordinate with the creative team on briefs and delivery"
-        ],
-        "skills": [
-          "Graphic design",
-          "Content creation",
-          "Video editing",
-          "Videography"
-        ],
-        "sourceName": "HAMMOQ SmartRecruiters",
-        "salary": "Not Disclosed",
-        "workMode": "Not Specified",
-        "batch": "Not Specified",
-        "postedDate": "Not Specified",
-        "expYears": "Fresher-eligible internship; no prior employment required",
-        "jobId": "744000167422370",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
-    }
-  ],
-  "backup": [
-    {
-      "id": "88781680",
-      "slotType": "internship",
-      "company": "Whirlwind",
-      "role": "Digital Marketing Intern / Fresher",
-      "loc": "Vadodara, Gujarat, India",
-      "apply": "https://jobs.smartrecruiters.com/Whirlwind/88781680-seo-intern",
-      "cat": "internship",
-      "elig": "Current university student or recent graduate; marketing preferred. No related experience required. Must be able to commit for three to six months.",
-      "desc": "Support digital marketing and SEO work through research, reporting, and campaign assistance.",
-      "resp": [
-        "Research keywords and competitors",
-        "Assist with SEO and online marketing tasks",
-        "Track and organise campaign information"
-      ],
-      "skills": [
-        "SEO fundamentals",
-        "Keyword research",
-        "Written English",
-        "Digital marketing"
-      ],
-      "sourceName": "Whirlwind SmartRecruiters",
-      "salary": "Not Disclosed",
-      "workMode": "Not Specified",
-      "batch": "Not Specified",
-      "postedDate": "Not Specified",
-      "expYears": "Fresher-eligible internship; no prior employment required",
-      "reviewedStatus": "unreviewed",
-      "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official listing and requisition-bound application route inspected; independent automated preflight pending.",
-      "sourceEvidence": {
-        "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "recordedAt": "2027-01-01T03:31:11Z",
-        "officialEvidence": "The official posting states zero experience is accepted; the exact role’s Easy Apply page showed candidate information fields."
-      },
-      "job": {
-        "company": "Whirlwind",
-        "role": "Digital Marketing Intern / Fresher",
-        "loc": "Vadodara, Gujarat, India",
-        "apply": "https://jobs.smartrecruiters.com/Whirlwind/88781680-seo-intern",
-        "cat": "internship",
-        "elig": "Current university student or recent graduate; marketing preferred. No related experience required. Must be able to commit for three to six months.",
-        "desc": "Support digital marketing and SEO work through research, reporting, and campaign assistance.",
-        "resp": [
-          "Research keywords and competitors",
-          "Assist with SEO and online marketing tasks",
-          "Track and organise campaign information"
-        ],
-        "skills": [
-          "SEO fundamentals",
-          "Keyword research",
-          "Written English",
-          "Digital marketing"
-        ],
-        "sourceName": "Whirlwind SmartRecruiters",
-        "salary": "Not Disclosed",
-        "workMode": "Not Specified",
-        "batch": "Not Specified",
-        "postedDate": "Not Specified",
-        "expYears": "Fresher-eligible internship; no prior employment required",
-        "jobId": "88781680",
-        "field": "internship",
-        "expType": "internship",
-        "status": "unreviewed"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "SmartRecruiters public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
-    },
-    {
-      "id": "6115382004",
-      "slotType": "internship",
-      "company": "CloudSEK",
-      "role": "Security Consultant Intern",
+      "id": "JR0288952",
+      "slotType": "it",
+      "company": "Intel",
+      "role": "SoC Functional Validation Engineer",
       "loc": "Bengaluru, Karnataka, India",
-      "apply": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004",
-      "cat": "internship",
-      "elig": "Current student or recent graduate in Computer Science, Information Security or a related field. Foundational security knowledge and communication skills are required; no minimum years of employment are listed.",
-      "desc": "Support security consulting and threat intelligence research, and help prepare summaries for clients and internal product teams.",
+      "apply": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952",
+      "cat": "it",
+      "elig": "Bachelor’s degree in Electronics, Electrical, or Computer Engineering or a related field with 0–1 years in validation, test development or debugging; or a relevant master’s degree with no prior professional experience. No graduation year specified.",
+      "desc": "Build and run post-silicon tests to validate integrated system-on-chip components and investigate hardware and software interactions.",
       "resp": [
-        "Review and prioritise security findings",
-        "Document findings for client and internal reports",
-        "Share research observations with the product team"
+        "Develop post-silicon validation plans",
+        "Write directed test cases and automate test execution",
+        "Analyse failures and coordinate coverage improvements with hardware and firmware teams"
       ],
       "skills": [
-        "Security fundamentals",
-        "Threat intelligence",
-        "Technical writing",
-        "Client communication"
+        "Python",
+        "C or C++",
+        "SoC validation",
+        "Hardware and software debugging",
+        "Test automation"
       ],
-      "sourceName": "CloudSEK Greenhouse",
+      "sourceName": "Intel Workday",
       "salary": "Not Disclosed",
       "workMode": "Not Specified",
       "batch": "Not Specified",
       "postedDate": "Not Specified",
-      "expYears": "Fresher-eligible internship; no prior employment required",
+      "expYears": "Fresher; zero experience accepted",
       "reviewedStatus": "unreviewed",
       "verificationVerdict": "pending_source_preflight",
-      "verificationReason": "Exact official listing and requisition-bound application route inspected; independent automated preflight pending.",
+      "verificationReason": "Exact official posting and requisition-bound application route inspected; independent automated source preflight pending.",
       "sourceEvidence": {
         "currentVerdict": "exact_official_route_seen_pending_automated_preflight",
-        "recordedAt": "2027-01-01T03:31:11Z",
-        "officialEvidence": "The exact Bengaluru internship posting has an embedded candidate form and accepts current students and recent graduates."
+        "recordedAt": "2027-01-02T03:37:02Z",
+        "officialEvidence": "The exact official listing showed JR0288952, Bengaluru and full-time employment, and its Apply control opened Start Your Application."
       },
       "job": {
-        "company": "CloudSEK",
-        "role": "Security Consultant Intern",
+        "company": "Intel",
+        "role": "SoC Functional Validation Engineer",
         "loc": "Bengaluru, Karnataka, India",
-        "apply": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004",
-        "cat": "internship",
-        "elig": "Current student or recent graduate in Computer Science, Information Security or a related field. Foundational security knowledge and communication skills are required; no minimum years of employment are listed.",
-        "desc": "Support security consulting and threat intelligence research, and help prepare summaries for clients and internal product teams.",
+        "apply": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952",
+        "cat": "it",
+        "elig": "Bachelor’s degree in Electronics, Electrical, or Computer Engineering or a related field with 0–1 years in validation, test development or debugging; or a relevant master’s degree with no prior professional experience. No graduation year specified.",
+        "desc": "Build and run post-silicon tests to validate integrated system-on-chip components and investigate hardware and software interactions.",
         "resp": [
-          "Review and prioritise security findings",
-          "Document findings for client and internal reports",
-          "Share research observations with the product team"
+          "Develop post-silicon validation plans",
+          "Write directed test cases and automate test execution",
+          "Analyse failures and coordinate coverage improvements with hardware and firmware teams"
         ],
         "skills": [
-          "Security fundamentals",
-          "Threat intelligence",
-          "Technical writing",
-          "Client communication"
+          "Python",
+          "C or C++",
+          "SoC validation",
+          "Hardware and software debugging",
+          "Test automation"
         ],
-        "sourceName": "CloudSEK Greenhouse",
+        "sourceName": "Intel Workday",
         "salary": "Not Disclosed",
         "workMode": "Not Specified",
         "batch": "Not Specified",
         "postedDate": "Not Specified",
-        "expYears": "Fresher-eligible internship; no prior employment required",
-        "jobId": "6115382004",
-        "field": "internship",
-        "expType": "internship",
+        "expYears": "Fresher; zero experience accepted",
+        "jobId": "JR0288952",
+        "field": "it",
+        "expType": "fresher",
         "status": "unreviewed"
-      },
-      "precheckStatus": "source-active",
-      "precheckReason": "Greenhouse public posting inventory contains the exact published job",
-      "precheckCheckedAt": "2027-01-01T03:31:56.645941+00:00"
+      }
     }
   ],
+  "backup": [],
   "discoveryAudit": {
     "priority": {
-      "size": 3,
+      "size": 2,
       "counts": {
-        "fresherIT": 0,
-        "nonIT": 1,
-        "training": 2,
+        "fresherIT": 2,
+        "nonIT": 0,
+        "training": 0,
         "unclassified": 0
       },
       "shortfalls": {
-        "fresherIT": 6,
-        "nonIT": 1,
-        "training": 0
+        "fresherIT": 4,
+        "nonIT": 2,
+        "training": 2
       }
     },
     "backup": {
-      "size": 2,
+      "size": 0,
       "counts": {
         "fresherIT": 0,
         "nonIT": 0,
-        "training": 2,
+        "training": 0,
         "unclassified": 0
       },
       "shortfalls": {
         "fresherIT": 6,
         "nonIT": 2,
-        "training": 0
+        "training": 2
       }
     },
     "target": {
       "priority": 10,
       "backup": 10
     },
-    "remaining": 5,
+    "remaining": 2,
     "duplicateExclusions": [],
     "excludedCount": 0,
     "needsFreshDiscovery": true,
@@ -401,109 +191,97 @@
       "visited": 69,
       "notVisited": 18,
       "blocked": 0,
-      "note": "Includes Amazon exact posting sourced separately from its unreadable portal; readable official pages are not proof of exhaustive inventory coverage."
+      "note": "68 readable main portals plus Intel's exact official Workday posting. Other unreadable portals were not counted as checked."
     },
-    "totalCandidates": 5,
-    "uniqueExactOfficialCandidateIdsFound": 5,
-    "duplicatePostingsExcluded": 32,
+    "totalCandidates": 2,
+    "uniqueExactOfficialCandidateIdsFound": 2,
+    "duplicatePostingsExcluded": 31,
     "duplicateExclusions": [
-      "Deloitte 60941544 archived",
-      "EY 1466003933 archived",
-      "EY 1445885733 previously listed",
+      "Deloitte 60941544 previously reviewed",
+      "EY 1466003933 previously reviewed",
+      "Accenture AIOC-S01678448 same HR Service Delivery role",
       "Accenture AIOC-S01681261 previously listed",
-      "Accenture AIOC-S01681790 same employer and role",
-      "Accenture AIOC-S01678747 same employer and role",
-      "Accenture AIOC-S01642067 same employer and role",
-      "Accenture AIOC-S01681708 same employer and role",
-      "Accenture AIOC-S01673926 same procurement role",
+      "Accenture AIOC-S01641896 same Order-to-Cash role",
+      "Accenture AIOC-S01681708 same Business Advisory role",
+      "Accenture AIOC-S01675981 same IT Customer Service role",
+      "Accenture AIOC-S01677767 same Customer Contact role",
+      "Wayground bceb284f-56bd-48a1-9c46-dec05d28dc18 previously reviewed",
+      "Paytm Money e3c540e6-83f6-442e-a8ad-4943d0e49aba listed",
+      "Prometteur 744000139226380 published",
+      "Whirlwind 88781680 previously reviewed",
+      "Binance 5002743101 previously reviewed",
+      "KredX 744000123904890 same corporate sales trainee role",
+      "JAT Global 91116586 listed",
+      "IELTSMaterial 744000000086545 listed",
+      "Pitney Bowes R22357 listed",
+      "Enterpret 7847134003 and 7723230003 listed",
+      "Greenland 5498797008 listed",
+      "Karya 5469564008 previously reviewed",
+      "Instawork 4686783006 listed",
       "BETSOL 744000159888330 same support role",
-      "BETSOL 744000159698729 same technical support role",
-      "Endeavor 743999657741390 same Java fresher role",
-      "Endeavor 743999658848597 published",
-      "Endeavor 109077867 published",
-      "Radisson 744000162000619 published",
-      "Accor 744000167602149 published",
-      "Accor 744000162039900 published",
-      "Sutherland 744000132395690 published",
-      "WNS 743999928318017 same role",
-      "Wabtec 5381 same trainee role",
-      "Amazon 10517894 published",
-      "Amazon 10572995 same internship role",
-      "Instawork 4686783006 published",
-      "Greenland 5498797008 published",
-      "Enterpret 7847134003 published",
-      "Weekday 1fc8b30b-8e31-41f0-a449-5c7f25577a3a published",
-      "Paytm Payments 72d00195-7eeb-41df-8d67-e438c898fd92 published",
-      "Paytm Money e3c540e6-83f6-442e-a8ad-4943d0e49aba published",
-      "Binance 5002743101 previously staged",
-      "ReliaQuest R15032 published",
-      "Lennox Junior Software Engineer published",
-      "KredX 744000129726402 same sales trainee role"
+      "CRUX 744000163388419 and 744000163388442 previously reviewed or listed",
+      "NielsenIQ 744000168682229 listed",
+      "Endeavor 743999653242484 and 743999651526185 listed",
+      "Paytm Payments 72d00195-7eeb-41df-8d67-e438c898fd92 listed",
+      "Weekday 1fc8b30b-8e31-41f0-a449-5c7f25577a3a and ed366116-2c23-48a9-9c8f-a6d46686ee67 listed"
     ],
-    "sourceUnconfirmedOrExperiencedHeld": 19,
+    "sourceUnconfirmedOrExperiencedHeld": 18,
     "heldCandidates": [
-      "EY 1449884933 application route unresolved",
-      "EY 1465789233 application route unresolved",
-      "EY 1455351833 fresher eligibility not established",
-      "Citi 104916525504 exact source unreadable",
-      "Citi 102885357664 exact source unreadable",
-      "GE HealthCare R4047701 exact source unreadable",
-      "Big Rattle Automation Test Engineer role form behind unverified Google sign-in",
-      "Silox 24 full-time status not established",
-      "Oceaneering 12116 exact source unreadable",
-      "Intel JR0287360 exact source unreadable",
-      "Priceline R5885 exact source unreadable",
-      "Fam 213870db-ddfd-4519-9a57-54691d89cca5 exact route not verified",
-      "Merkle Science 20675d00-156c-4f3f-a9bf-4cacee176bc2 exact route unreadable",
-      "Sprinto 856517f8-cc53-4d48-a5aa-137734e61489 exact route unreadable",
-      "Weekday 45ae5b7a-776c-4d95-95cb-466ea050d221 exact route not verified",
-      "Blueberry Labs 91846460 exact application form not independently verified",
-      "Cloudflare 8392302 exact route redirects to general careers",
-      "Cisco 2017487 eligibility not established",
-      "Cisco 2030943 eligibility not established"
+      "Deloitte 113914 management and team experience ambiguous; one Deloitte slot",
+      "EY 1455351833 eligibility unconfirmed",
+      "EY 1449884933 and 1465789233 apply route unconfirmed",
+      "Bosch 744000032313024 requires 1–3 years",
+      "Binance 5085260101 requires 1–2 years",
+      "Hevo 6cbbe304-e065-4711-bf3e-756795d2bc2a exact page unreadable",
+      "Dentsu R1128610 exact page unreadable",
+      "American Express 26017273 exact details/apply not verified",
+      "Weekday 45ae5b7a-776c-4d95-95cb-466ea050d221 and d56737af-cbf0-4e8f-afcd-e30df76c092f exact routes unverified",
+      "Jobs for Humanity 744000073733685 listing title, role text and employer ambiguous",
+      "Infiweb 743999814958455 application form explicitly unavailable",
+      "Zewia 743999664181309 training program terms and actual internship application unverified",
+      "Fam 213870db-ddfd-4519-9a57-54691d89cca5 exact route unverified",
+      "Citi 104916525504 and 104998494288 exact eligibility/application not established",
+      "Endeavor 743999657743895 generic training description; distinct full-time role not established"
     ],
-    "expiredOrClosedExcluded": 8,
+    "expiredOrClosedExcluded": 5,
     "expiredOrClosedExclusions": [
-      "Deloitte 62630144 filled",
+      "Deloitte 60524644 filled",
       "Avery Dennison 744000158204269 expired",
-      "Logisoft QA Automation Engineer expired 31 December",
-      "Wabtec 5381 expired",
-      "Zyphra 185247000002369565 no longer accepting applications",
-      "Renesas 744000140755095 expired",
-      "Western Digital 744000166589929 expired",
-      "GE HealthCare R4050957-1 exact job page no longer exists"
+      "Endava 744000158003839 expired",
+      "TransUnion 19043015 exact page no longer exists",
+      "Illumina 43668-JOB exact page no longer exists"
     ],
-    "deloitteOutcome": "Deloitte: no new verified fresher-eligible role",
+    "deloitteOutcome": "One verified new full-time technical requisition, 115364, reserved in Priority.",
     "categoryCounts": {
       "priority": {
-        "size": 3,
+        "size": 2,
         "counts": {
-          "fresherIT": 0,
-          "nonIT": 1,
-          "training": 2,
+          "fresherIT": 2,
+          "nonIT": 0,
+          "training": 0,
           "unclassified": 0
         },
         "shortfalls": {
-          "fresherIT": 6,
-          "nonIT": 1,
-          "training": 0
+          "fresherIT": 4,
+          "nonIT": 2,
+          "training": 2
         }
       },
       "backup": {
-        "size": 2,
+        "size": 0,
         "counts": {
           "fresherIT": 0,
           "nonIT": 0,
-          "training": 2,
+          "training": 0,
           "unclassified": 0
         },
         "shortfalls": {
           "fresherIT": 6,
           "nonIT": 2,
-          "training": 0
+          "training": 2
         }
       }
     },
-    "dedupeNotes": "Independent repository scrub checked 515 saved jobs, 77 distinct current/historical batch IDs, owner verdicts and review queue. Telegram/WhatsApp and publish receipts/queue checked separately."
+    "dedupeNotes": "Repository scrub executed against 517 saved jobs, 78 current/historical batches and review queue; owner decisions, Telegram, WhatsApp and publishing records checked."
   }
 }
